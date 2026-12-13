@@ -1,0 +1,30 @@
+name: Update league site
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/15 17-23 * * 0,6"
+    - cron: "*/15 0-5 * * 0,1,2,5"
+    - cron: "17 11 * * *"
+
+concurrency:
+  group: league-site
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Pull ESPN, rebuild the page, upload to Netlify
+        run: python update_league.py
+        env:
+          ESPN_S2: ${{ secrets.ESPN_S2 }}
+          ESPN_SWID: ${{ secrets.ESPN_SWID }}
+          NETLIFY_TOKEN: ${{ secrets.NETLIFY_TOKEN }}
