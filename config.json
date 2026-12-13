@@ -1,0 +1,15 @@
+{
+  "league_id": 578805,
+  "season": 2026,
+  "start_year": 2018,
+  "espn_s2": "set as the ESPN_S2 secret on GitHub",
+  "swid": "set as the ESPN_SWID secret on GitHub",
+  "league_name": "Straight Cruisin'",
+  "name_fixes": {
+    "Jesse Wright / Crystal Wright": "Jesse Wright",
+    "zach edenfield": "Zach Edenfield",
+    "Unknown (SCLSU Mud Dogs)": "Jason Overfield"
+  },
+  "netlify_token": "",
+  "netlify_site_id": "symphonious-kulfi-59688d.netlify.app"
+}

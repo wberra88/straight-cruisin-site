@@ -1,0 +1,10 @@
+year,reg_season_count,veto_votes_required,team_count,playoff_team_count,keeper_count,trade_deadline,name,tie_rule,playoff_tie_rule,playoff_matchup_period_length,playoff_seed_tie_rule,scoring_type,median_scoring,faab,acquisition_budget,acquisition_limit,matchup_acquisition_limit,matchup_limit_per_scoring_period,minimum_bid,waiver_process_hour,trade_revision_hours
+2018,12,4,10,4,0,1542790800000,Straight Cruisin,NONE,NONE,2,TOTAL_POINTS_SCORED,H2H_POINTS,False,False,100,-1,0.0,False,1,11,24
+2019,12,4,10,4,3,1574409600000,Straight Cruisin,NONE,NONE,2,TOTAL_POINTS_SCORED,H2H_POINTS,False,False,100,-1,0.0,False,1,11,24
+2020,12,4,10,4,3,1606464000000,Straight Cruisin,NONE,NONE,2,TOTAL_POINTS_SCORED,H2H_POINTS,False,False,100,-1,0.0,False,1,11,24
+2021,14,4,10,6,3,1638518400000,Straight Cruisin,NONE,NONE,1,TOTAL_POINTS_SCORED,H2H_POINTS,False,False,100,-1,0.0,False,1,11,24
+2022,15,4,10,6,3,1669968000000,Straight Cruisin,NONE,NONE,1,TOTAL_POINTS_SCORED,H2H_POINTS,False,False,100,-1,0.0,False,1,11,0
+2023,14,4,10,6,3,1701417600000,Straight Cruisin,NONE,NONE,1,TOTAL_POINTS_SCORED,H2H_POINTS,True,False,100,-1,0.0,False,1,11,0
+2024,14,4,10,6,3,1732867200000,Straight Cruisin,NONE,NONE,1,TOTAL_POINTS_SCORED,H2H_POINTS,True,False,100,-1,0.0,False,1,11,24
+2025,14,4,10,6,3,1764316800000,Straight Cruisin,NONE,NONE,1,TOTAL_POINTS_SCORED,H2H_POINTS,True,False,100,-1,0.0,False,1,11,24
+2026,14,4,10,6,3,1796371200000,Straight Cruisin,NONE,NONE,1,TOTAL_POINTS_SCORED,H2H_POINTS,True,False,100,-1,0.0,False,1,11,24

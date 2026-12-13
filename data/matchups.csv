@@ -1,0 +1,1421 @@
+year,week,team_name,owner,opponent,opponent_owner,score,opponent_score,outcome
+2018,1,NoBell SurPrize,Kip Hoppe,Berlin Silly Nannies,Ryan Levick,205.72,117.28,W
+2018,2,NoBell SurPrize,Kip Hoppe,1.21 GigaWatts,Tyler Edenfield,129.86,201.72,L
+2018,3,NoBell SurPrize,Kip Hoppe,BigBerthaBakers BrownieBungalow,Billy Crowder,126.42,144.8,L
+2018,4,NoBell SurPrize,Kip Hoppe,Orange Julios,Joseph Krezo,118.28,165.66,L
+2018,5,NoBell SurPrize,Kip Hoppe,Penny 4 Your Todds,Jesse Wright,170.98,135.7,W
+2018,6,NoBell SurPrize,Kip Hoppe,A Kupp of Funchess of Oat,Chas Hoppe,190.72,129.76,W
+2018,7,NoBell SurPrize,Kip Hoppe,Kerryon My  Wayward Son,zach edenfield,193.7,93.42,W
+2018,8,NoBell SurPrize,Kip Hoppe,Fig Newtons,Mark Spear,142.36,128.86,W
+2018,9,NoBell SurPrize,Kip Hoppe,Injuries Everywhere,Coleman Berra,195.96,111.78,W
+2018,10,NoBell SurPrize,Kip Hoppe,Berlin Silly Nannies,Ryan Levick,122.66,148.88,L
+2018,11,NoBell SurPrize,Kip Hoppe,1.21 GigaWatts,Tyler Edenfield,144.54,174.92,L
+2018,12,NoBell SurPrize,Kip Hoppe,BigBerthaBakers BrownieBungalow,Billy Crowder,115.86,189.14,L
+2018,13,NoBell SurPrize,Kip Hoppe,Fig Newtons,Mark Spear,237.9,286.72,L
+2018,14,NoBell SurPrize,Kip Hoppe,Kerryon My  Wayward Son,zach edenfield,258.14,228.86,W
+2018,1,A Kupp of Funchess of Oat,Chas Hoppe,Penny 4 Your Todds,Jesse Wright,102.02,126.84,L
+2018,2,A Kupp of Funchess of Oat,Chas Hoppe,Kerryon My  Wayward Son,zach edenfield,129.68,142.44,L
+2018,3,A Kupp of Funchess of Oat,Chas Hoppe,Injuries Everywhere,Coleman Berra,114.06,133.72,L
+2018,4,A Kupp of Funchess of Oat,Chas Hoppe,1.21 GigaWatts,Tyler Edenfield,152.44,211.74,L
+2018,5,A Kupp of Funchess of Oat,Chas Hoppe,Orange Julios,Joseph Krezo,146.58,138.66,W
+2018,6,A Kupp of Funchess of Oat,Chas Hoppe,NoBell SurPrize,Kip Hoppe,129.76,190.72,L
+2018,7,A Kupp of Funchess of Oat,Chas Hoppe,Fig Newtons,Mark Spear,118.4,142.1,L
+2018,8,A Kupp of Funchess of Oat,Chas Hoppe,Berlin Silly Nannies,Ryan Levick,122.42,158.08,L
+2018,9,A Kupp of Funchess of Oat,Chas Hoppe,BigBerthaBakers BrownieBungalow,Billy Crowder,117.5,162.78,L
+2018,10,A Kupp of Funchess of Oat,Chas Hoppe,Penny 4 Your Todds,Jesse Wright,116.86,136.72,L
+2018,11,A Kupp of Funchess of Oat,Chas Hoppe,Kerryon My  Wayward Son,zach edenfield,127.08,183.42,L
+2018,12,A Kupp of Funchess of Oat,Chas Hoppe,Injuries Everywhere,Coleman Berra,122.74,99.92,W
+2018,13,A Kupp of Funchess of Oat,Chas Hoppe,Injuries Everywhere,Coleman Berra,248.28,230.7,W
+2018,14,A Kupp of Funchess of Oat,Chas Hoppe,Injuries Everywhere,Coleman Berra,305.34,232.5,W
+2018,1,Penny 4 Your Todds,Jesse Wright,A Kupp of Funchess of Oat,Chas Hoppe,126.84,102.02,W
+2018,2,Penny 4 Your Todds,Jesse Wright,Fig Newtons,Mark Spear,198.3,131.14,W
+2018,3,Penny 4 Your Todds,Jesse Wright,Berlin Silly Nannies,Ryan Levick,190.22,118.34,W
+2018,4,Penny 4 Your Todds,Jesse Wright,BigBerthaBakers BrownieBungalow,Billy Crowder,161.96,156.46,W
+2018,5,Penny 4 Your Todds,Jesse Wright,NoBell SurPrize,Kip Hoppe,135.7,170.98,L
+2018,6,Penny 4 Your Todds,Jesse Wright,Kerryon My  Wayward Son,zach edenfield,150.94,142.42,W
+2018,7,Penny 4 Your Todds,Jesse Wright,Injuries Everywhere,Coleman Berra,154.88,98.52,W
+2018,8,Penny 4 Your Todds,Jesse Wright,1.21 GigaWatts,Tyler Edenfield,164.04,132.56,W
+2018,9,Penny 4 Your Todds,Jesse Wright,Orange Julios,Joseph Krezo,103.72,106.9,L
+2018,10,Penny 4 Your Todds,Jesse Wright,A Kupp of Funchess of Oat,Chas Hoppe,136.72,116.86,W
+2018,11,Penny 4 Your Todds,Jesse Wright,Fig Newtons,Mark Spear,137.98,136.32,W
+2018,12,Penny 4 Your Todds,Jesse Wright,Berlin Silly Nannies,Ryan Levick,138.98,118.08,W
+2018,13,Penny 4 Your Todds,Jesse Wright,Berlin Silly Nannies,Ryan Levick,234.06,237.02,L
+2018,14,Penny 4 Your Todds,Jesse Wright,BigBerthaBakers BrownieBungalow,Billy Crowder,329.62,262.36,W
+2018,1,Berlin Silly Nannies,Ryan Levick,NoBell SurPrize,Kip Hoppe,117.28,205.72,L
+2018,2,Berlin Silly Nannies,Ryan Levick,BigBerthaBakers BrownieBungalow,Billy Crowder,112.7,143.32,L
+2018,3,Berlin Silly Nannies,Ryan Levick,Penny 4 Your Todds,Jesse Wright,118.34,190.22,L
+2018,4,Berlin Silly Nannies,Ryan Levick,Kerryon My  Wayward Son,zach edenfield,152.58,149.0,W
+2018,5,Berlin Silly Nannies,Ryan Levick,Injuries Everywhere,Coleman Berra,131.78,115.28,W
+2018,6,Berlin Silly Nannies,Ryan Levick,1.21 GigaWatts,Tyler Edenfield,152.92,149.2,W
+2018,7,Berlin Silly Nannies,Ryan Levick,Orange Julios,Joseph Krezo,147.3,133.8,W
+2018,8,Berlin Silly Nannies,Ryan Levick,A Kupp of Funchess of Oat,Chas Hoppe,158.08,122.42,W
+2018,9,Berlin Silly Nannies,Ryan Levick,Fig Newtons,Mark Spear,114.74,109.7,W
+2018,10,Berlin Silly Nannies,Ryan Levick,NoBell SurPrize,Kip Hoppe,148.88,122.66,W
+2018,11,Berlin Silly Nannies,Ryan Levick,BigBerthaBakers BrownieBungalow,Billy Crowder,145.68,110.08,W
+2018,12,Berlin Silly Nannies,Ryan Levick,Penny 4 Your Todds,Jesse Wright,118.08,138.98,L
+2018,13,Berlin Silly Nannies,Ryan Levick,Penny 4 Your Todds,Jesse Wright,237.02,234.06,W
+2018,14,Berlin Silly Nannies,Ryan Levick,1.21 GigaWatts,Tyler Edenfield,208.88,244.86,L
+2018,1,1.21 GigaWatts,Tyler Edenfield,Injuries Everywhere,Coleman Berra,179.34,135.66,W
+2018,2,1.21 GigaWatts,Tyler Edenfield,NoBell SurPrize,Kip Hoppe,201.72,129.86,W
+2018,3,1.21 GigaWatts,Tyler Edenfield,Orange Julios,Joseph Krezo,173.86,152.28,W
+2018,4,1.21 GigaWatts,Tyler Edenfield,A Kupp of Funchess of Oat,Chas Hoppe,211.74,152.44,W
+2018,5,1.21 GigaWatts,Tyler Edenfield,Fig Newtons,Mark Spear,104.12,137.14,L
+2018,6,1.21 GigaWatts,Tyler Edenfield,Berlin Silly Nannies,Ryan Levick,149.2,152.92,L
+2018,7,1.21 GigaWatts,Tyler Edenfield,BigBerthaBakers BrownieBungalow,Billy Crowder,133.02,111.06,W
+2018,8,1.21 GigaWatts,Tyler Edenfield,Penny 4 Your Todds,Jesse Wright,132.56,164.04,L
+2018,9,1.21 GigaWatts,Tyler Edenfield,Kerryon My  Wayward Son,zach edenfield,157.34,154.64,W
+2018,10,1.21 GigaWatts,Tyler Edenfield,Injuries Everywhere,Coleman Berra,154.08,130.96,W
+2018,11,1.21 GigaWatts,Tyler Edenfield,NoBell SurPrize,Kip Hoppe,174.92,144.54,W
+2018,12,1.21 GigaWatts,Tyler Edenfield,Orange Julios,Joseph Krezo,150.34,167.22,L
+2018,13,1.21 GigaWatts,Tyler Edenfield,BigBerthaBakers BrownieBungalow,Billy Crowder,302.86,285.02,W
+2018,14,1.21 GigaWatts,Tyler Edenfield,Berlin Silly Nannies,Ryan Levick,244.86,208.88,W
+2018,1,Orange Julios,Joseph Krezo,Kerryon My  Wayward Son,zach edenfield,163.12,132.08,W
+2018,2,Orange Julios,Joseph Krezo,Injuries Everywhere,Coleman Berra,154.42,152.94,W
+2018,3,Orange Julios,Joseph Krezo,1.21 GigaWatts,Tyler Edenfield,152.28,173.86,L
+2018,4,Orange Julios,Joseph Krezo,NoBell SurPrize,Kip Hoppe,165.66,118.28,W
+2018,5,Orange Julios,Joseph Krezo,A Kupp of Funchess of Oat,Chas Hoppe,138.66,146.58,L
+2018,6,Orange Julios,Joseph Krezo,Fig Newtons,Mark Spear,167.22,102.98,W
+2018,7,Orange Julios,Joseph Krezo,Berlin Silly Nannies,Ryan Levick,133.8,147.3,L
+2018,8,Orange Julios,Joseph Krezo,BigBerthaBakers BrownieBungalow,Billy Crowder,149.36,152.8,L
+2018,9,Orange Julios,Joseph Krezo,Penny 4 Your Todds,Jesse Wright,106.9,103.72,W
+2018,10,Orange Julios,Joseph Krezo,Kerryon My  Wayward Son,zach edenfield,131.72,144.72,L
+2018,11,Orange Julios,Joseph Krezo,Injuries Everywhere,Coleman Berra,185.06,70.68,W
+2018,12,Orange Julios,Joseph Krezo,1.21 GigaWatts,Tyler Edenfield,167.22,150.34,W
+2018,13,Orange Julios,Joseph Krezo,Kerryon My  Wayward Son,zach edenfield,215.06,243.26,W
+2018,14,Orange Julios,Joseph Krezo,Fig Newtons,Mark Spear,204.08,244.92,L
+2018,1,BigBerthaBakers BrownieBungalow,Billy Crowder,Fig Newtons,Mark Spear,104.68,124.5,L
+2018,2,BigBerthaBakers BrownieBungalow,Billy Crowder,Berlin Silly Nannies,Ryan Levick,143.32,112.7,W
+2018,3,BigBerthaBakers BrownieBungalow,Billy Crowder,NoBell SurPrize,Kip Hoppe,144.8,126.42,W
+2018,4,BigBerthaBakers BrownieBungalow,Billy Crowder,Penny 4 Your Todds,Jesse Wright,156.46,161.96,L
+2018,5,BigBerthaBakers BrownieBungalow,Billy Crowder,Kerryon My  Wayward Son,zach edenfield,140.16,131.12,W
+2018,6,BigBerthaBakers BrownieBungalow,Billy Crowder,Injuries Everywhere,Coleman Berra,134.72,84.64,W
+2018,7,BigBerthaBakers BrownieBungalow,Billy Crowder,1.21 GigaWatts,Tyler Edenfield,111.06,133.02,L
+2018,8,BigBerthaBakers BrownieBungalow,Billy Crowder,Orange Julios,Joseph Krezo,152.8,149.36,W
+2018,9,BigBerthaBakers BrownieBungalow,Billy Crowder,A Kupp of Funchess of Oat,Chas Hoppe,162.78,117.5,W
+2018,10,BigBerthaBakers BrownieBungalow,Billy Crowder,Fig Newtons,Mark Spear,177.32,137.74,W
+2018,11,BigBerthaBakers BrownieBungalow,Billy Crowder,Berlin Silly Nannies,Ryan Levick,110.08,145.68,L
+2018,12,BigBerthaBakers BrownieBungalow,Billy Crowder,NoBell SurPrize,Kip Hoppe,189.14,115.86,W
+2018,13,BigBerthaBakers BrownieBungalow,Billy Crowder,1.21 GigaWatts,Tyler Edenfield,285.02,302.86,L
+2018,14,BigBerthaBakers BrownieBungalow,Billy Crowder,Penny 4 Your Todds,Jesse Wright,262.36,329.62,L
+2018,1,Injuries Everywhere,Coleman Berra,1.21 GigaWatts,Tyler Edenfield,135.66,179.34,L
+2018,2,Injuries Everywhere,Coleman Berra,Orange Julios,Joseph Krezo,152.94,154.42,L
+2018,3,Injuries Everywhere,Coleman Berra,A Kupp of Funchess of Oat,Chas Hoppe,133.72,114.06,W
+2018,4,Injuries Everywhere,Coleman Berra,Fig Newtons,Mark Spear,80.22,162.88,L
+2018,5,Injuries Everywhere,Coleman Berra,Berlin Silly Nannies,Ryan Levick,115.28,131.78,L
+2018,6,Injuries Everywhere,Coleman Berra,BigBerthaBakers BrownieBungalow,Billy Crowder,84.64,134.72,L
+2018,7,Injuries Everywhere,Coleman Berra,Penny 4 Your Todds,Jesse Wright,98.52,154.88,L
+2018,8,Injuries Everywhere,Coleman Berra,Kerryon My  Wayward Son,zach edenfield,174.82,136.38,W
+2018,9,Injuries Everywhere,Coleman Berra,NoBell SurPrize,Kip Hoppe,111.78,195.96,L
+2018,10,Injuries Everywhere,Coleman Berra,1.21 GigaWatts,Tyler Edenfield,130.96,154.08,L
+2018,11,Injuries Everywhere,Coleman Berra,Orange Julios,Joseph Krezo,70.68,185.06,L
+2018,12,Injuries Everywhere,Coleman Berra,A Kupp of Funchess of Oat,Chas Hoppe,99.92,122.74,L
+2018,13,Injuries Everywhere,Coleman Berra,A Kupp of Funchess of Oat,Chas Hoppe,230.7,248.28,L
+2018,14,Injuries Everywhere,Coleman Berra,A Kupp of Funchess of Oat,Chas Hoppe,232.5,305.34,L
+2018,1,Fig Newtons,Mark Spear,BigBerthaBakers BrownieBungalow,Billy Crowder,124.5,104.68,W
+2018,2,Fig Newtons,Mark Spear,Penny 4 Your Todds,Jesse Wright,131.14,198.3,L
+2018,3,Fig Newtons,Mark Spear,Kerryon My  Wayward Son,zach edenfield,136.34,115.16,W
+2018,4,Fig Newtons,Mark Spear,Injuries Everywhere,Coleman Berra,162.88,80.22,W
+2018,5,Fig Newtons,Mark Spear,1.21 GigaWatts,Tyler Edenfield,137.14,104.12,W
+2018,6,Fig Newtons,Mark Spear,Orange Julios,Joseph Krezo,102.98,167.22,L
+2018,7,Fig Newtons,Mark Spear,A Kupp of Funchess of Oat,Chas Hoppe,142.1,118.4,W
+2018,8,Fig Newtons,Mark Spear,NoBell SurPrize,Kip Hoppe,128.86,142.36,L
+2018,9,Fig Newtons,Mark Spear,Berlin Silly Nannies,Ryan Levick,109.7,114.74,L
+2018,10,Fig Newtons,Mark Spear,BigBerthaBakers BrownieBungalow,Billy Crowder,137.74,177.32,L
+2018,11,Fig Newtons,Mark Spear,Penny 4 Your Todds,Jesse Wright,136.32,137.98,L
+2018,12,Fig Newtons,Mark Spear,Kerryon My  Wayward Son,zach edenfield,150.64,136.88,W
+2018,13,Fig Newtons,Mark Spear,NoBell SurPrize,Kip Hoppe,286.72,237.9,W
+2018,14,Fig Newtons,Mark Spear,Orange Julios,Joseph Krezo,244.92,204.08,W
+2018,1,Kerryon My  Wayward Son,zach edenfield,Orange Julios,Joseph Krezo,132.08,163.12,L
+2018,2,Kerryon My  Wayward Son,zach edenfield,A Kupp of Funchess of Oat,Chas Hoppe,142.44,129.68,W
+2018,3,Kerryon My  Wayward Son,zach edenfield,Fig Newtons,Mark Spear,115.16,136.34,L
+2018,4,Kerryon My  Wayward Son,zach edenfield,Berlin Silly Nannies,Ryan Levick,149.0,152.58,L
+2018,5,Kerryon My  Wayward Son,zach edenfield,BigBerthaBakers BrownieBungalow,Billy Crowder,131.12,140.16,L
+2018,6,Kerryon My  Wayward Son,zach edenfield,Penny 4 Your Todds,Jesse Wright,142.42,150.94,L
+2018,7,Kerryon My  Wayward Son,zach edenfield,NoBell SurPrize,Kip Hoppe,93.42,193.7,L
+2018,8,Kerryon My  Wayward Son,zach edenfield,Injuries Everywhere,Coleman Berra,136.38,174.82,L
+2018,9,Kerryon My  Wayward Son,zach edenfield,1.21 GigaWatts,Tyler Edenfield,154.64,157.34,L
+2018,10,Kerryon My  Wayward Son,zach edenfield,Orange Julios,Joseph Krezo,144.72,131.72,W
+2018,11,Kerryon My  Wayward Son,zach edenfield,A Kupp of Funchess of Oat,Chas Hoppe,183.42,127.08,W
+2018,12,Kerryon My  Wayward Son,zach edenfield,Fig Newtons,Mark Spear,136.88,150.64,L
+2018,13,Kerryon My  Wayward Son,zach edenfield,Orange Julios,Joseph Krezo,243.26,215.06,L
+2018,14,Kerryon My  Wayward Son,zach edenfield,NoBell SurPrize,Kip Hoppe,228.86,258.14,L
+2019,1,Inglorious Staffords,Kip Hoppe,The Mannschaft,Ryan Levick,143.88,136.18,W
+2019,2,Inglorious Staffords,Kip Hoppe,Ol' Grilled Cheese,Chas Hoppe,100.34,178.48,L
+2019,3,Inglorious Staffords,Kip Hoppe,Ol’ Hair,Coleman Berra,166.62,140.74,W
+2019,4,Inglorious Staffords,Kip Hoppe,Calvin's Got a Job,Jesse Wright,156.38,179.1,L
+2019,5,Inglorious Staffords,Kip Hoppe,Discount Double Billacheck,Billy Crowder,158.56,193.76,L
+2019,6,Inglorious Staffords,Kip Hoppe,Half  Chubb,zach edenfield,179.18,119.34,W
+2019,7,Inglorious Staffords,Kip Hoppe,Secret Garden,Joseph Krezo,96.24,116.88,L
+2019,8,Inglorious Staffords,Kip Hoppe,This Gurleys On Fire,Mark Spear,165.58,122.06,W
+2019,9,Inglorious Staffords,Kip Hoppe,Breezin’ Past Mahomies,Tyler Edenfield,156.6,152.26,W
+2019,10,Inglorious Staffords,Kip Hoppe,The Mannschaft,Ryan Levick,147.6,142.88,W
+2019,11,Inglorious Staffords,Kip Hoppe,Ol' Grilled Cheese,Chas Hoppe,135.96,139.6,L
+2019,12,Inglorious Staffords,Kip Hoppe,Ol’ Hair,Coleman Berra,199.86,88.78,W
+2019,13,Inglorious Staffords,Kip Hoppe,Breezin’ Past Mahomies,Tyler Edenfield,311.1,242.74,W
+2019,14,Inglorious Staffords,Kip Hoppe,Ol' Grilled Cheese,Chas Hoppe,320.64,276.2,W
+2019,1,Ol' Grilled Cheese,Chas Hoppe,Ol’ Hair,Coleman Berra,135.26,123.54,W
+2019,2,Ol' Grilled Cheese,Chas Hoppe,Inglorious Staffords,Kip Hoppe,178.48,100.34,W
+2019,3,Ol' Grilled Cheese,Chas Hoppe,Calvin's Got a Job,Jesse Wright,152.42,138.74,W
+2019,4,Ol' Grilled Cheese,Chas Hoppe,Discount Double Billacheck,Billy Crowder,133.08,145.48,L
+2019,5,Ol' Grilled Cheese,Chas Hoppe,Half  Chubb,zach edenfield,146.46,123.08,W
+2019,6,Ol' Grilled Cheese,Chas Hoppe,Secret Garden,Joseph Krezo,138.04,112.74,W
+2019,7,Ol' Grilled Cheese,Chas Hoppe,This Gurleys On Fire,Mark Spear,128.86,118.2,W
+2019,8,Ol' Grilled Cheese,Chas Hoppe,Breezin’ Past Mahomies,Tyler Edenfield,142.8,157.6,L
+2019,9,Ol' Grilled Cheese,Chas Hoppe,The Mannschaft,Ryan Levick,169.94,133.42,W
+2019,10,Ol' Grilled Cheese,Chas Hoppe,Ol’ Hair,Coleman Berra,151.6,111.04,W
+2019,11,Ol' Grilled Cheese,Chas Hoppe,Inglorious Staffords,Kip Hoppe,139.6,135.96,W
+2019,12,Ol' Grilled Cheese,Chas Hoppe,Calvin's Got a Job,Jesse Wright,124.46,115.48,W
+2019,13,Ol' Grilled Cheese,Chas Hoppe,Discount Double Billacheck,Billy Crowder,274.2,241.82,W
+2019,14,Ol' Grilled Cheese,Chas Hoppe,Inglorious Staffords,Kip Hoppe,276.2,320.64,L
+2019,1,Calvin's Got a Job,Jesse Wright,Breezin’ Past Mahomies,Tyler Edenfield,178.16,198.22,L
+2019,2,Calvin's Got a Job,Jesse Wright,The Mannschaft,Ryan Levick,145.16,154.78,L
+2019,3,Calvin's Got a Job,Jesse Wright,Ol' Grilled Cheese,Chas Hoppe,138.74,152.42,L
+2019,4,Calvin's Got a Job,Jesse Wright,Inglorious Staffords,Kip Hoppe,179.1,156.38,W
+2019,5,Calvin's Got a Job,Jesse Wright,Ol’ Hair,Coleman Berra,142.08,93.76,W
+2019,6,Calvin's Got a Job,Jesse Wright,Discount Double Billacheck,Billy Crowder,175.18,91.46,W
+2019,7,Calvin's Got a Job,Jesse Wright,Half  Chubb,zach edenfield,177.26,187.28,L
+2019,8,Calvin's Got a Job,Jesse Wright,Secret Garden,Joseph Krezo,117.74,101.32,W
+2019,9,Calvin's Got a Job,Jesse Wright,This Gurleys On Fire,Mark Spear,107.5,147.18,L
+2019,10,Calvin's Got a Job,Jesse Wright,Breezin’ Past Mahomies,Tyler Edenfield,114.64,179.22,L
+2019,11,Calvin's Got a Job,Jesse Wright,The Mannschaft,Ryan Levick,102.08,93.26,W
+2019,12,Calvin's Got a Job,Jesse Wright,Ol' Grilled Cheese,Chas Hoppe,115.48,124.46,L
+2019,13,Calvin's Got a Job,Jesse Wright,The Mannschaft,Ryan Levick,153.74,125.7,W
+2019,14,Calvin's Got a Job,Jesse Wright,Secret Garden,Joseph Krezo,190.54,287.6,L
+2019,1,The Mannschaft,Ryan Levick,Inglorious Staffords,Kip Hoppe,136.18,143.88,L
+2019,2,The Mannschaft,Ryan Levick,Calvin's Got a Job,Jesse Wright,154.78,145.16,W
+2019,3,The Mannschaft,Ryan Levick,Discount Double Billacheck,Billy Crowder,163.86,151.04,W
+2019,4,The Mannschaft,Ryan Levick,Half  Chubb,zach edenfield,112.68,148.8,L
+2019,5,The Mannschaft,Ryan Levick,Secret Garden,Joseph Krezo,170.22,128.92,W
+2019,6,The Mannschaft,Ryan Levick,This Gurleys On Fire,Mark Spear,111.98,152.52,L
+2019,7,The Mannschaft,Ryan Levick,Breezin’ Past Mahomies,Tyler Edenfield,132.08,101.5,W
+2019,8,The Mannschaft,Ryan Levick,Ol’ Hair,Coleman Berra,141.54,117.24,W
+2019,9,The Mannschaft,Ryan Levick,Ol' Grilled Cheese,Chas Hoppe,133.42,169.94,L
+2019,10,The Mannschaft,Ryan Levick,Inglorious Staffords,Kip Hoppe,142.88,147.6,L
+2019,11,The Mannschaft,Ryan Levick,Calvin's Got a Job,Jesse Wright,93.26,102.08,L
+2019,12,The Mannschaft,Ryan Levick,Discount Double Billacheck,Billy Crowder,172.76,97.56,W
+2019,13,The Mannschaft,Ryan Levick,Calvin's Got a Job,Jesse Wright,125.7,153.74,L
+2019,14,The Mannschaft,Ryan Levick,Half  Chubb,zach edenfield,287.38,257.92,W
+2019,1,Breezin’ Past Mahomies,Tyler Edenfield,Calvin's Got a Job,Jesse Wright,198.22,178.16,W
+2019,2,Breezin’ Past Mahomies,Tyler Edenfield,Discount Double Billacheck,Billy Crowder,141.74,101.6,W
+2019,3,Breezin’ Past Mahomies,Tyler Edenfield,Half  Chubb,zach edenfield,167.4,155.36,W
+2019,4,Breezin’ Past Mahomies,Tyler Edenfield,Secret Garden,Joseph Krezo,146.44,59.14,W
+2019,5,Breezin’ Past Mahomies,Tyler Edenfield,This Gurleys On Fire,Mark Spear,120.1,184.5,L
+2019,6,Breezin’ Past Mahomies,Tyler Edenfield,Ol’ Hair,Coleman Berra,105.32,150.0,L
+2019,7,Breezin’ Past Mahomies,Tyler Edenfield,The Mannschaft,Ryan Levick,101.5,132.08,L
+2019,8,Breezin’ Past Mahomies,Tyler Edenfield,Ol' Grilled Cheese,Chas Hoppe,157.6,142.8,W
+2019,9,Breezin’ Past Mahomies,Tyler Edenfield,Inglorious Staffords,Kip Hoppe,152.26,156.6,L
+2019,10,Breezin’ Past Mahomies,Tyler Edenfield,Calvin's Got a Job,Jesse Wright,179.22,114.64,W
+2019,11,Breezin’ Past Mahomies,Tyler Edenfield,Discount Double Billacheck,Billy Crowder,145.5,143.16,W
+2019,12,Breezin’ Past Mahomies,Tyler Edenfield,Half  Chubb,zach edenfield,137.58,105.94,W
+2019,13,Breezin’ Past Mahomies,Tyler Edenfield,Inglorious Staffords,Kip Hoppe,242.74,311.1,L
+2019,14,Breezin’ Past Mahomies,Tyler Edenfield,Discount Double Billacheck,Billy Crowder,275.78,229.06,W
+2019,1,Secret Garden,Joseph Krezo,Half  Chubb,zach edenfield,140.5,114.84,W
+2019,2,Secret Garden,Joseph Krezo,Ol’ Hair,Coleman Berra,133.94,122.04,W
+2019,3,Secret Garden,Joseph Krezo,This Gurleys On Fire,Mark Spear,146.68,125.84,W
+2019,4,Secret Garden,Joseph Krezo,Breezin’ Past Mahomies,Tyler Edenfield,59.14,146.44,L
+2019,5,Secret Garden,Joseph Krezo,The Mannschaft,Ryan Levick,128.92,170.22,L
+2019,6,Secret Garden,Joseph Krezo,Ol' Grilled Cheese,Chas Hoppe,112.74,138.04,L
+2019,7,Secret Garden,Joseph Krezo,Inglorious Staffords,Kip Hoppe,116.88,96.24,W
+2019,8,Secret Garden,Joseph Krezo,Calvin's Got a Job,Jesse Wright,101.32,117.74,L
+2019,9,Secret Garden,Joseph Krezo,Discount Double Billacheck,Billy Crowder,104.46,152.12,L
+2019,10,Secret Garden,Joseph Krezo,Half  Chubb,zach edenfield,134.96,120.52,W
+2019,11,Secret Garden,Joseph Krezo,Ol’ Hair,Coleman Berra,148.3,117.02,W
+2019,12,Secret Garden,Joseph Krezo,This Gurleys On Fire,Mark Spear,123.92,121.68,W
+2019,13,Secret Garden,Joseph Krezo,Half  Chubb,zach edenfield,100.06,89.34,W
+2019,14,Secret Garden,Joseph Krezo,Calvin's Got a Job,Jesse Wright,287.6,190.54,W
+2019,1,Discount Double Billacheck,Billy Crowder,This Gurleys On Fire,Mark Spear,131.98,103.74,W
+2019,2,Discount Double Billacheck,Billy Crowder,Breezin’ Past Mahomies,Tyler Edenfield,101.6,141.74,L
+2019,3,Discount Double Billacheck,Billy Crowder,The Mannschaft,Ryan Levick,151.04,163.86,L
+2019,4,Discount Double Billacheck,Billy Crowder,Ol' Grilled Cheese,Chas Hoppe,145.48,133.08,W
+2019,5,Discount Double Billacheck,Billy Crowder,Inglorious Staffords,Kip Hoppe,193.76,158.56,W
+2019,6,Discount Double Billacheck,Billy Crowder,Calvin's Got a Job,Jesse Wright,91.46,175.18,L
+2019,7,Discount Double Billacheck,Billy Crowder,Ol’ Hair,Coleman Berra,109.46,97.62,W
+2019,8,Discount Double Billacheck,Billy Crowder,Half  Chubb,zach edenfield,184.58,132.0,W
+2019,9,Discount Double Billacheck,Billy Crowder,Secret Garden,Joseph Krezo,152.12,104.46,W
+2019,10,Discount Double Billacheck,Billy Crowder,This Gurleys On Fire,Mark Spear,138.04,134.56,W
+2019,11,Discount Double Billacheck,Billy Crowder,Breezin’ Past Mahomies,Tyler Edenfield,143.16,145.5,L
+2019,12,Discount Double Billacheck,Billy Crowder,The Mannschaft,Ryan Levick,97.56,172.76,L
+2019,13,Discount Double Billacheck,Billy Crowder,Ol' Grilled Cheese,Chas Hoppe,241.82,274.2,L
+2019,14,Discount Double Billacheck,Billy Crowder,Breezin’ Past Mahomies,Tyler Edenfield,229.06,275.78,L
+2019,1,Ol’ Hair,Coleman Berra,Ol' Grilled Cheese,Chas Hoppe,123.54,135.26,L
+2019,2,Ol’ Hair,Coleman Berra,Secret Garden,Joseph Krezo,122.04,133.94,L
+2019,3,Ol’ Hair,Coleman Berra,Inglorious Staffords,Kip Hoppe,140.74,166.62,L
+2019,4,Ol’ Hair,Coleman Berra,This Gurleys On Fire,Mark Spear,92.64,98.66,L
+2019,5,Ol’ Hair,Coleman Berra,Calvin's Got a Job,Jesse Wright,93.76,142.08,L
+2019,6,Ol’ Hair,Coleman Berra,Breezin’ Past Mahomies,Tyler Edenfield,150.0,105.32,W
+2019,7,Ol’ Hair,Coleman Berra,Discount Double Billacheck,Billy Crowder,97.62,109.46,L
+2019,8,Ol’ Hair,Coleman Berra,The Mannschaft,Ryan Levick,117.24,141.54,L
+2019,9,Ol’ Hair,Coleman Berra,Half  Chubb,zach edenfield,120.1,92.54,W
+2019,10,Ol’ Hair,Coleman Berra,Ol' Grilled Cheese,Chas Hoppe,111.04,151.6,L
+2019,11,Ol’ Hair,Coleman Berra,Secret Garden,Joseph Krezo,117.02,148.3,L
+2019,12,Ol’ Hair,Coleman Berra,Inglorious Staffords,Kip Hoppe,88.78,199.86,L
+2019,13,Ol’ Hair,Coleman Berra,This Gurleys On Fire,Mark Spear,128.14,159.92,L
+2019,14,Ol’ Hair,Coleman Berra,This Gurleys On Fire,Mark Spear,276.72,275.92,W
+2019,1,This Gurleys On Fire,Mark Spear,Discount Double Billacheck,Billy Crowder,103.74,131.98,L
+2019,2,This Gurleys On Fire,Mark Spear,Half  Chubb,zach edenfield,111.18,121.26,L
+2019,3,This Gurleys On Fire,Mark Spear,Secret Garden,Joseph Krezo,125.84,146.68,L
+2019,4,This Gurleys On Fire,Mark Spear,Ol’ Hair,Coleman Berra,98.66,92.64,W
+2019,5,This Gurleys On Fire,Mark Spear,Breezin’ Past Mahomies,Tyler Edenfield,184.5,120.1,W
+2019,6,This Gurleys On Fire,Mark Spear,The Mannschaft,Ryan Levick,152.52,111.98,W
+2019,7,This Gurleys On Fire,Mark Spear,Ol' Grilled Cheese,Chas Hoppe,118.2,128.86,L
+2019,8,This Gurleys On Fire,Mark Spear,Inglorious Staffords,Kip Hoppe,122.06,165.58,L
+2019,9,This Gurleys On Fire,Mark Spear,Calvin's Got a Job,Jesse Wright,147.18,107.5,W
+2019,10,This Gurleys On Fire,Mark Spear,Discount Double Billacheck,Billy Crowder,134.56,138.04,L
+2019,11,This Gurleys On Fire,Mark Spear,Half  Chubb,zach edenfield,116.2,135.16,L
+2019,12,This Gurleys On Fire,Mark Spear,Secret Garden,Joseph Krezo,121.68,123.92,L
+2019,13,This Gurleys On Fire,Mark Spear,Ol’ Hair,Coleman Berra,159.92,128.14,W
+2019,14,This Gurleys On Fire,Mark Spear,Ol’ Hair,Coleman Berra,275.92,276.72,L
+2019,1,Half  Chubb,zach edenfield,Secret Garden,Joseph Krezo,114.84,140.5,L
+2019,2,Half  Chubb,zach edenfield,This Gurleys On Fire,Mark Spear,121.26,111.18,W
+2019,3,Half  Chubb,zach edenfield,Breezin’ Past Mahomies,Tyler Edenfield,155.36,167.4,L
+2019,4,Half  Chubb,zach edenfield,The Mannschaft,Ryan Levick,148.8,112.68,W
+2019,5,Half  Chubb,zach edenfield,Ol' Grilled Cheese,Chas Hoppe,123.08,146.46,L
+2019,6,Half  Chubb,zach edenfield,Inglorious Staffords,Kip Hoppe,119.34,179.18,L
+2019,7,Half  Chubb,zach edenfield,Calvin's Got a Job,Jesse Wright,187.28,177.26,W
+2019,8,Half  Chubb,zach edenfield,Discount Double Billacheck,Billy Crowder,132.0,184.58,L
+2019,9,Half  Chubb,zach edenfield,Ol’ Hair,Coleman Berra,92.54,120.1,L
+2019,10,Half  Chubb,zach edenfield,Secret Garden,Joseph Krezo,120.52,134.96,L
+2019,11,Half  Chubb,zach edenfield,This Gurleys On Fire,Mark Spear,135.16,116.2,W
+2019,12,Half  Chubb,zach edenfield,Breezin’ Past Mahomies,Tyler Edenfield,105.94,137.58,L
+2019,13,Half  Chubb,zach edenfield,Secret Garden,Joseph Krezo,89.34,100.06,L
+2019,14,Half  Chubb,zach edenfield,The Mannschaft,Ryan Levick,257.92,287.38,L
+2020,1,"Go DJ, that's my TJ",Kip Hoppe,We've Gone Full Chubb,zach edenfield,114.14,144.66,L
+2020,2,"Go DJ, that's my TJ",Kip Hoppe,Seven Dingletary,Billy Crowder,155.08,134.4,W
+2020,3,"Go DJ, that's my TJ",Kip Hoppe,The Mannschaft,Ryan Levick,139.52,90.02,W
+2020,4,"Go DJ, that's my TJ",Kip Hoppe,So Good It Ertz,Chas Hoppe,177.5,163.16,W
+2020,5,"Go DJ, that's my TJ",Kip Hoppe,Breezin’ Past Mahomies,Tyler Edenfield,155.64,168.88,L
+2020,6,"Go DJ, that's my TJ",Kip Hoppe,Breesing  Through 2020,Jason Overfield,158.38,122.96,W
+2020,7,"Go DJ, that's my TJ",Kip Hoppe,Heres to you Mr.'s Robinson,Joseph Krezo,168.46,154.66,W
+2020,8,"Go DJ, that's my TJ",Kip Hoppe,Brady Bunch,Coleman Berra,100.44,119.38,L
+2020,9,"Go DJ, that's my TJ",Kip Hoppe,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,109.84,140.14,L
+2020,10,"Go DJ, that's my TJ",Kip Hoppe,We've Gone Full Chubb,zach edenfield,112.0,109.98,W
+2020,11,"Go DJ, that's my TJ",Kip Hoppe,Seven Dingletary,Billy Crowder,151.38,138.58,W
+2020,12,"Go DJ, that's my TJ",Kip Hoppe,The Mannschaft,Ryan Levick,151.82,106.8,W
+2020,13,"Go DJ, that's my TJ",Kip Hoppe,Breezin’ Past Mahomies,Tyler Edenfield,229.36,393.32,L
+2020,14,"Go DJ, that's my TJ",Kip Hoppe,We've Gone Full Chubb,zach edenfield,229.8,285.1,L
+2020,1,So Good It Ertz,Chas Hoppe,Heres to you Mr.'s Robinson,Joseph Krezo,181.96,166.58,W
+2020,2,So Good It Ertz,Chas Hoppe,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,130.7,134.08,L
+2020,3,So Good It Ertz,Chas Hoppe,Seven Dingletary,Billy Crowder,147.98,159.64,L
+2020,4,So Good It Ertz,Chas Hoppe,"Go DJ, that's my TJ",Kip Hoppe,163.16,177.5,L
+2020,5,So Good It Ertz,Chas Hoppe,Brady Bunch,Coleman Berra,118.24,128.18,L
+2020,6,So Good It Ertz,Chas Hoppe,We've Gone Full Chubb,zach edenfield,110.42,114.4,L
+2020,7,So Good It Ertz,Chas Hoppe,Breesing  Through 2020,Jason Overfield,137.84,135.08,W
+2020,8,So Good It Ertz,Chas Hoppe,The Mannschaft,Ryan Levick,151.8,105.98,W
+2020,9,So Good It Ertz,Chas Hoppe,Breezin’ Past Mahomies,Tyler Edenfield,158.64,172.88,L
+2020,10,So Good It Ertz,Chas Hoppe,Heres to you Mr.'s Robinson,Joseph Krezo,137.18,140.22,L
+2020,11,So Good It Ertz,Chas Hoppe,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,150.42,140.46,W
+2020,12,So Good It Ertz,Chas Hoppe,Seven Dingletary,Billy Crowder,89.72,139.68,L
+2020,13,So Good It Ertz,Chas Hoppe,Heres to you Mr.'s Robinson,Joseph Krezo,152.0,165.1,L
+2020,14,So Good It Ertz,Chas Hoppe,Brady Bunch,Coleman Berra,268.48,360.56,L
+2020,1,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,Breezin’ Past Mahomies,Tyler Edenfield,137.28,158.04,L
+2020,2,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,So Good It Ertz,Chas Hoppe,134.08,130.7,W
+2020,3,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,Heres to you Mr.'s Robinson,Joseph Krezo,169.96,191.0,L
+2020,4,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,The Mannschaft,Ryan Levick,108.7,119.84,L
+2020,5,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,Breesing  Through 2020,Jason Overfield,154.78,124.36,W
+2020,6,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,Seven Dingletary,Billy Crowder,101.74,171.26,L
+2020,7,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,Brady Bunch,Coleman Berra,156.22,168.34,L
+2020,8,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,We've Gone Full Chubb,zach edenfield,76.04,131.5,L
+2020,9,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,"Go DJ, that's my TJ",Kip Hoppe,140.14,109.84,W
+2020,10,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,Breezin’ Past Mahomies,Tyler Edenfield,124.16,85.76,W
+2020,11,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,So Good It Ertz,Chas Hoppe,140.46,150.42,L
+2020,12,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,Heres to you Mr.'s Robinson,Joseph Krezo,119.0,162.96,L
+2020,13,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,Brady Bunch,Coleman Berra,141.18,129.46,W
+2020,14,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,Heres to you Mr.'s Robinson,Joseph Krezo,235.78,335.0,L
+2020,1,The Mannschaft,Ryan Levick,Breesing  Through 2020,Jason Overfield,127.4,81.3,W
+2020,2,The Mannschaft,Ryan Levick,We've Gone Full Chubb,zach edenfield,171.68,208.62,L
+2020,3,The Mannschaft,Ryan Levick,"Go DJ, that's my TJ",Kip Hoppe,90.02,139.52,L
+2020,4,The Mannschaft,Ryan Levick,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,119.84,108.7,W
+2020,5,The Mannschaft,Ryan Levick,Seven Dingletary,Billy Crowder,106.14,159.5,L
+2020,6,The Mannschaft,Ryan Levick,Heres to you Mr.'s Robinson,Joseph Krezo,85.16,118.82,L
+2020,7,The Mannschaft,Ryan Levick,Breezin’ Past Mahomies,Tyler Edenfield,97.92,130.92,L
+2020,8,The Mannschaft,Ryan Levick,So Good It Ertz,Chas Hoppe,105.98,151.8,L
+2020,9,The Mannschaft,Ryan Levick,Brady Bunch,Coleman Berra,119.5,101.8,W
+2020,10,The Mannschaft,Ryan Levick,Breesing  Through 2020,Jason Overfield,104.14,93.32,W
+2020,11,The Mannschaft,Ryan Levick,We've Gone Full Chubb,zach edenfield,119.2,139.84,L
+2020,12,The Mannschaft,Ryan Levick,"Go DJ, that's my TJ",Kip Hoppe,106.8,151.82,L
+2020,13,The Mannschaft,Ryan Levick,Breesing  Through 2020,Jason Overfield,193.72,243.98,L
+2020,14,The Mannschaft,Ryan Levick,Breesing  Through 2020,Jason Overfield,219.9,220.78,L
+2020,1,Breezin’ Past Mahomies,Tyler Edenfield,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,158.04,137.28,W
+2020,2,Breezin’ Past Mahomies,Tyler Edenfield,Heres to you Mr.'s Robinson,Joseph Krezo,193.56,154.44,W
+2020,3,Breezin’ Past Mahomies,Tyler Edenfield,Breesing  Through 2020,Jason Overfield,146.78,131.16,W
+2020,4,Breezin’ Past Mahomies,Tyler Edenfield,We've Gone Full Chubb,zach edenfield,158.38,147.42,W
+2020,5,Breezin’ Past Mahomies,Tyler Edenfield,"Go DJ, that's my TJ",Kip Hoppe,168.88,155.64,W
+2020,6,Breezin’ Past Mahomies,Tyler Edenfield,Brady Bunch,Coleman Berra,134.18,143.56,L
+2020,7,Breezin’ Past Mahomies,Tyler Edenfield,The Mannschaft,Ryan Levick,130.92,97.92,W
+2020,8,Breezin’ Past Mahomies,Tyler Edenfield,Seven Dingletary,Billy Crowder,153.48,96.8,W
+2020,9,Breezin’ Past Mahomies,Tyler Edenfield,So Good It Ertz,Chas Hoppe,172.88,158.64,W
+2020,10,Breezin’ Past Mahomies,Tyler Edenfield,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,85.76,124.16,L
+2020,11,Breezin’ Past Mahomies,Tyler Edenfield,Heres to you Mr.'s Robinson,Joseph Krezo,151.62,126.36,W
+2020,12,Breezin’ Past Mahomies,Tyler Edenfield,Breesing  Through 2020,Jason Overfield,133.28,149.32,L
+2020,13,Breezin’ Past Mahomies,Tyler Edenfield,"Go DJ, that's my TJ",Kip Hoppe,393.32,229.36,W
+2020,14,Breezin’ Past Mahomies,Tyler Edenfield,Seven Dingletary,Billy Crowder,336.54,320.2,W
+2020,1,Heres to you Mr.'s Robinson,Joseph Krezo,So Good It Ertz,Chas Hoppe,166.58,181.96,L
+2020,2,Heres to you Mr.'s Robinson,Joseph Krezo,Breezin’ Past Mahomies,Tyler Edenfield,154.44,193.56,L
+2020,3,Heres to you Mr.'s Robinson,Joseph Krezo,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,191.0,169.96,W
+2020,4,Heres to you Mr.'s Robinson,Joseph Krezo,Brady Bunch,Coleman Berra,180.08,132.16,W
+2020,5,Heres to you Mr.'s Robinson,Joseph Krezo,We've Gone Full Chubb,zach edenfield,129.7,168.62,L
+2020,6,Heres to you Mr.'s Robinson,Joseph Krezo,The Mannschaft,Ryan Levick,118.82,85.16,W
+2020,7,Heres to you Mr.'s Robinson,Joseph Krezo,"Go DJ, that's my TJ",Kip Hoppe,154.66,168.46,L
+2020,8,Heres to you Mr.'s Robinson,Joseph Krezo,Breesing  Through 2020,Jason Overfield,141.6,137.4,W
+2020,9,Heres to you Mr.'s Robinson,Joseph Krezo,Seven Dingletary,Billy Crowder,120.18,121.64,L
+2020,10,Heres to you Mr.'s Robinson,Joseph Krezo,So Good It Ertz,Chas Hoppe,140.22,137.18,W
+2020,11,Heres to you Mr.'s Robinson,Joseph Krezo,Breezin’ Past Mahomies,Tyler Edenfield,126.36,151.62,L
+2020,12,Heres to you Mr.'s Robinson,Joseph Krezo,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,162.96,119.0,W
+2020,13,Heres to you Mr.'s Robinson,Joseph Krezo,So Good It Ertz,Chas Hoppe,165.1,152.0,W
+2020,14,Heres to you Mr.'s Robinson,Joseph Krezo,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,335.0,235.78,W
+2020,1,Seven Dingletary,Billy Crowder,Brady Bunch,Coleman Berra,135.86,111.62,W
+2020,2,Seven Dingletary,Billy Crowder,"Go DJ, that's my TJ",Kip Hoppe,134.4,155.08,L
+2020,3,Seven Dingletary,Billy Crowder,So Good It Ertz,Chas Hoppe,159.64,147.98,W
+2020,4,Seven Dingletary,Billy Crowder,Breesing  Through 2020,Jason Overfield,142.22,128.54,W
+2020,5,Seven Dingletary,Billy Crowder,The Mannschaft,Ryan Levick,159.5,106.14,W
+2020,6,Seven Dingletary,Billy Crowder,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,171.26,101.74,W
+2020,7,Seven Dingletary,Billy Crowder,We've Gone Full Chubb,zach edenfield,199.42,93.3,W
+2020,8,Seven Dingletary,Billy Crowder,Breezin’ Past Mahomies,Tyler Edenfield,96.8,153.48,L
+2020,9,Seven Dingletary,Billy Crowder,Heres to you Mr.'s Robinson,Joseph Krezo,121.64,120.18,W
+2020,10,Seven Dingletary,Billy Crowder,Brady Bunch,Coleman Berra,163.36,153.12,W
+2020,11,Seven Dingletary,Billy Crowder,"Go DJ, that's my TJ",Kip Hoppe,138.58,151.38,L
+2020,12,Seven Dingletary,Billy Crowder,So Good It Ertz,Chas Hoppe,139.68,89.72,W
+2020,13,Seven Dingletary,Billy Crowder,We've Gone Full Chubb,zach edenfield,288.52,277.48,W
+2020,14,Seven Dingletary,Billy Crowder,Breezin’ Past Mahomies,Tyler Edenfield,320.2,336.54,L
+2020,1,Brady Bunch,Coleman Berra,Seven Dingletary,Billy Crowder,111.62,135.86,L
+2020,2,Brady Bunch,Coleman Berra,Breesing  Through 2020,Jason Overfield,126.92,82.58,W
+2020,3,Brady Bunch,Coleman Berra,We've Gone Full Chubb,zach edenfield,118.08,174.24,L
+2020,4,Brady Bunch,Coleman Berra,Heres to you Mr.'s Robinson,Joseph Krezo,132.16,180.08,L
+2020,5,Brady Bunch,Coleman Berra,So Good It Ertz,Chas Hoppe,128.18,118.24,W
+2020,6,Brady Bunch,Coleman Berra,Breezin’ Past Mahomies,Tyler Edenfield,143.56,134.18,W
+2020,7,Brady Bunch,Coleman Berra,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,168.34,156.22,W
+2020,8,Brady Bunch,Coleman Berra,"Go DJ, that's my TJ",Kip Hoppe,119.38,100.44,W
+2020,9,Brady Bunch,Coleman Berra,The Mannschaft,Ryan Levick,101.8,119.5,L
+2020,10,Brady Bunch,Coleman Berra,Seven Dingletary,Billy Crowder,153.12,163.36,L
+2020,11,Brady Bunch,Coleman Berra,Breesing  Through 2020,Jason Overfield,133.94,125.66,W
+2020,12,Brady Bunch,Coleman Berra,We've Gone Full Chubb,zach edenfield,139.14,116.1,W
+2020,13,Brady Bunch,Coleman Berra,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,129.46,141.18,L
+2020,14,Brady Bunch,Coleman Berra,So Good It Ertz,Chas Hoppe,360.56,268.48,W
+2020,1,Breesing  Through 2020,Jason Overfield,The Mannschaft,Ryan Levick,81.3,127.4,L
+2020,2,Breesing  Through 2020,Jason Overfield,Brady Bunch,Coleman Berra,82.58,126.92,L
+2020,3,Breesing  Through 2020,Jason Overfield,Breezin’ Past Mahomies,Tyler Edenfield,131.16,146.78,L
+2020,4,Breesing  Through 2020,Jason Overfield,Seven Dingletary,Billy Crowder,128.54,142.22,L
+2020,5,Breesing  Through 2020,Jason Overfield,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,124.36,154.78,L
+2020,6,Breesing  Through 2020,Jason Overfield,"Go DJ, that's my TJ",Kip Hoppe,122.96,158.38,L
+2020,7,Breesing  Through 2020,Jason Overfield,So Good It Ertz,Chas Hoppe,135.08,137.84,L
+2020,8,Breesing  Through 2020,Jason Overfield,Heres to you Mr.'s Robinson,Joseph Krezo,137.4,141.6,L
+2020,9,Breesing  Through 2020,Jason Overfield,We've Gone Full Chubb,zach edenfield,120.86,175.8,L
+2020,10,Breesing  Through 2020,Jason Overfield,The Mannschaft,Ryan Levick,93.32,104.14,L
+2020,11,Breesing  Through 2020,Jason Overfield,Brady Bunch,Coleman Berra,125.66,133.94,L
+2020,12,Breesing  Through 2020,Jason Overfield,Breezin’ Past Mahomies,Tyler Edenfield,149.32,133.28,W
+2020,13,Breesing  Through 2020,Jason Overfield,The Mannschaft,Ryan Levick,243.98,193.72,W
+2020,14,Breesing  Through 2020,Jason Overfield,The Mannschaft,Ryan Levick,220.78,219.9,W
+2020,1,We've Gone Full Chubb,zach edenfield,"Go DJ, that's my TJ",Kip Hoppe,144.66,114.14,W
+2020,2,We've Gone Full Chubb,zach edenfield,The Mannschaft,Ryan Levick,208.62,171.68,W
+2020,3,We've Gone Full Chubb,zach edenfield,Brady Bunch,Coleman Berra,174.24,118.08,W
+2020,4,We've Gone Full Chubb,zach edenfield,Breezin’ Past Mahomies,Tyler Edenfield,147.42,158.38,L
+2020,5,We've Gone Full Chubb,zach edenfield,Heres to you Mr.'s Robinson,Joseph Krezo,168.62,129.7,W
+2020,6,We've Gone Full Chubb,zach edenfield,So Good It Ertz,Chas Hoppe,114.4,110.42,W
+2020,7,We've Gone Full Chubb,zach edenfield,Seven Dingletary,Billy Crowder,93.3,199.42,L
+2020,8,We've Gone Full Chubb,zach edenfield,What on Todd's Green Earth?,Jesse Wright / Crystal Wright,131.5,76.04,W
+2020,9,We've Gone Full Chubb,zach edenfield,Breesing  Through 2020,Jason Overfield,175.8,120.86,W
+2020,10,We've Gone Full Chubb,zach edenfield,"Go DJ, that's my TJ",Kip Hoppe,109.98,112.0,L
+2020,11,We've Gone Full Chubb,zach edenfield,The Mannschaft,Ryan Levick,139.84,119.2,W
+2020,12,We've Gone Full Chubb,zach edenfield,Brady Bunch,Coleman Berra,116.1,139.14,L
+2020,13,We've Gone Full Chubb,zach edenfield,Seven Dingletary,Billy Crowder,277.48,288.52,L
+2020,14,We've Gone Full Chubb,zach edenfield,"Go DJ, that's my TJ",Kip Hoppe,285.1,229.8,W
+2021,1,"Go DJ, that's my TJ",Kip Hoppe,Herbert Vikings ,Coleman Berra,149.22,160.58,L
+2021,2,"Go DJ, that's my TJ",Kip Hoppe,The Mannschaft,Ryan Levick,141.42,145.28,L
+2021,3,"Go DJ, that's my TJ",Kip Hoppe,We're Still Chubbing,zach edenfield,154.66,151.84,W
+2021,4,"Go DJ, that's my TJ",Kip Hoppe,SCLSU Mud Dogs,,160.68,130.22,W
+2021,5,"Go DJ, that's my TJ",Kip Hoppe,The Walking Dead,Joseph Krezo,73.3,171.66,L
+2021,6,"Go DJ, that's my TJ",Kip Hoppe,"100% , JK",Billy Crowder,104.98,145.44,L
+2021,7,"Go DJ, that's my TJ",Kip Hoppe,American Najee Warrior,Tyler Edenfield,111.66,110.06,W
+2021,8,"Go DJ, that's my TJ",Kip Hoppe,The Adams Framily,Jesse Wright / Crystal Wright,130.22,116.72,W
+2021,9,"Go DJ, that's my TJ",Kip Hoppe,Joey's Butt Pustules,Chas Hoppe,134.62,137.62,L
+2021,10,"Go DJ, that's my TJ",Kip Hoppe,Herbert Vikings ,Coleman Berra,114.42,127.62,L
+2021,11,"Go DJ, that's my TJ",Kip Hoppe,The Mannschaft,Ryan Levick,119.06,135.3,L
+2021,12,"Go DJ, that's my TJ",Kip Hoppe,We're Still Chubbing,zach edenfield,141.26,138.38,W
+2021,13,"Go DJ, that's my TJ",Kip Hoppe,SCLSU Mud Dogs,,125.12,194.98,L
+2021,14,"Go DJ, that's my TJ",Kip Hoppe,The Walking Dead,Joseph Krezo,137.8,116.48,W
+2021,15,"Go DJ, that's my TJ",Kip Hoppe,The Mannschaft,Ryan Levick,108.18,135.12,L
+2021,16,"Go DJ, that's my TJ",Kip Hoppe,"100% , JK",Billy Crowder,128.54,125.64,W
+2021,17,"Go DJ, that's my TJ",Kip Hoppe,"100% , JK",Billy Crowder,280.44,302.14,L
+2021,1,Joey's Butt Pustules,Chas Hoppe,The Adams Framily,Jesse Wright / Crystal Wright,171.32,130.42,W
+2021,2,Joey's Butt Pustules,Chas Hoppe,American Najee Warrior,Tyler Edenfield,125.64,129.42,L
+2021,3,Joey's Butt Pustules,Chas Hoppe,Herbert Vikings ,Coleman Berra,158.4,124.58,W
+2021,4,Joey's Butt Pustules,Chas Hoppe,The Mannschaft,Ryan Levick,141.66,138.58,W
+2021,5,Joey's Butt Pustules,Chas Hoppe,We're Still Chubbing,zach edenfield,223.06,170.4,W
+2021,6,Joey's Butt Pustules,Chas Hoppe,SCLSU Mud Dogs,,113.28,123.44,L
+2021,7,Joey's Butt Pustules,Chas Hoppe,The Walking Dead,Joseph Krezo,223.86,118.12,W
+2021,8,Joey's Butt Pustules,Chas Hoppe,"100% , JK",Billy Crowder,123.88,111.6,W
+2021,9,Joey's Butt Pustules,Chas Hoppe,"Go DJ, that's my TJ",Kip Hoppe,137.62,134.62,W
+2021,10,Joey's Butt Pustules,Chas Hoppe,The Adams Framily,Jesse Wright / Crystal Wright,120.36,127.94,L
+2021,11,Joey's Butt Pustules,Chas Hoppe,American Najee Warrior,Tyler Edenfield,124.78,111.8,W
+2021,12,Joey's Butt Pustules,Chas Hoppe,Herbert Vikings ,Coleman Berra,82.0,164.14,L
+2021,13,Joey's Butt Pustules,Chas Hoppe,The Mannschaft,Ryan Levick,95.84,126.6,L
+2021,14,Joey's Butt Pustules,Chas Hoppe,We're Still Chubbing,zach edenfield,124.32,150.9,L
+2021,15,Joey's Butt Pustules,Chas Hoppe,SCLSU Mud Dogs,,74.04,93.38,L
+2021,16,Joey's Butt Pustules,Chas Hoppe,The Mannschaft,Ryan Levick,119.8,120.02,L
+2021,17,Joey's Butt Pustules,Chas Hoppe,American Najee Warrior,Tyler Edenfield,178.82,137.86,W
+2021,1,The Adams Framily,Jesse Wright / Crystal Wright,Joey's Butt Pustules,Chas Hoppe,130.42,171.32,L
+2021,2,The Adams Framily,Jesse Wright / Crystal Wright,Herbert Vikings ,Coleman Berra,145.9,111.52,W
+2021,3,The Adams Framily,Jesse Wright / Crystal Wright,The Mannschaft,Ryan Levick,167.88,110.64,W
+2021,4,The Adams Framily,Jesse Wright / Crystal Wright,We're Still Chubbing,zach edenfield,119.64,134.82,L
+2021,5,The Adams Framily,Jesse Wright / Crystal Wright,SCLSU Mud Dogs,,169.36,162.46,W
+2021,6,The Adams Framily,Jesse Wright / Crystal Wright,The Walking Dead,Joseph Krezo,165.1,180.72,L
+2021,7,The Adams Framily,Jesse Wright / Crystal Wright,"100% , JK",Billy Crowder,122.5,113.42,W
+2021,8,The Adams Framily,Jesse Wright / Crystal Wright,"Go DJ, that's my TJ",Kip Hoppe,116.72,130.22,L
+2021,9,The Adams Framily,Jesse Wright / Crystal Wright,American Najee Warrior,Tyler Edenfield,92.38,84.78,W
+2021,10,The Adams Framily,Jesse Wright / Crystal Wright,Joey's Butt Pustules,Chas Hoppe,127.94,120.36,W
+2021,11,The Adams Framily,Jesse Wright / Crystal Wright,Herbert Vikings ,Coleman Berra,195.24,171.86,W
+2021,12,The Adams Framily,Jesse Wright / Crystal Wright,The Mannschaft,Ryan Levick,182.2,92.74,W
+2021,13,The Adams Framily,Jesse Wright / Crystal Wright,We're Still Chubbing,zach edenfield,114.9,129.2,L
+2021,14,The Adams Framily,Jesse Wright / Crystal Wright,SCLSU Mud Dogs,,163.28,182.04,L
+2021,15,The Adams Framily,Jesse Wright / Crystal Wright,The Walking Dead,Joseph Krezo,101.1,95.5,W
+2021,16,The Adams Framily,Jesse Wright / Crystal Wright,Herbert Vikings ,Coleman Berra,156.68,136.9,W
+2021,17,The Adams Framily,Jesse Wright / Crystal Wright,We're Still Chubbing,zach edenfield,119.32,144.26,L
+2021,1,The Mannschaft,Ryan Levick,"100% , JK",Billy Crowder,137.36,166.2,L
+2021,2,The Mannschaft,Ryan Levick,"Go DJ, that's my TJ",Kip Hoppe,145.28,141.42,W
+2021,3,The Mannschaft,Ryan Levick,The Adams Framily,Jesse Wright / Crystal Wright,110.64,167.88,L
+2021,4,The Mannschaft,Ryan Levick,Joey's Butt Pustules,Chas Hoppe,138.58,141.66,L
+2021,5,The Mannschaft,Ryan Levick,Herbert Vikings ,Coleman Berra,100.4,180.34,L
+2021,6,The Mannschaft,Ryan Levick,American Najee Warrior,Tyler Edenfield,124.2,159.02,L
+2021,7,The Mannschaft,Ryan Levick,We're Still Chubbing,zach edenfield,122.72,133.36,L
+2021,8,The Mannschaft,Ryan Levick,SCLSU Mud Dogs,,114.92,127.4,L
+2021,9,The Mannschaft,Ryan Levick,The Walking Dead,Joseph Krezo,136.62,89.74,W
+2021,10,The Mannschaft,Ryan Levick,"100% , JK",Billy Crowder,127.5,91.08,W
+2021,11,The Mannschaft,Ryan Levick,"Go DJ, that's my TJ",Kip Hoppe,135.3,119.06,W
+2021,12,The Mannschaft,Ryan Levick,The Adams Framily,Jesse Wright / Crystal Wright,92.74,182.2,L
+2021,13,The Mannschaft,Ryan Levick,Joey's Butt Pustules,Chas Hoppe,126.6,95.84,W
+2021,14,The Mannschaft,Ryan Levick,Herbert Vikings ,Coleman Berra,123.88,178.7,L
+2021,15,The Mannschaft,Ryan Levick,"Go DJ, that's my TJ",Kip Hoppe,135.12,108.18,W
+2021,16,The Mannschaft,Ryan Levick,Joey's Butt Pustules,Chas Hoppe,120.02,119.8,W
+2021,17,The Mannschaft,Ryan Levick,The Walking Dead,Joseph Krezo,128.8,177.26,L
+2021,1,American Najee Warrior,Tyler Edenfield,SCLSU Mud Dogs,,141.8,121.28,W
+2021,2,American Najee Warrior,Tyler Edenfield,Joey's Butt Pustules,Chas Hoppe,129.42,125.64,W
+2021,3,American Najee Warrior,Tyler Edenfield,The Walking Dead,Joseph Krezo,114.54,130.68,L
+2021,4,American Najee Warrior,Tyler Edenfield,Herbert Vikings ,Coleman Berra,138.14,137.66,W
+2021,5,American Najee Warrior,Tyler Edenfield,"100% , JK",Billy Crowder,119.42,128.84,L
+2021,6,American Najee Warrior,Tyler Edenfield,The Mannschaft,Ryan Levick,159.02,124.2,W
+2021,7,American Najee Warrior,Tyler Edenfield,"Go DJ, that's my TJ",Kip Hoppe,110.06,111.66,L
+2021,8,American Najee Warrior,Tyler Edenfield,We're Still Chubbing,zach edenfield,122.0,177.06,L
+2021,9,American Najee Warrior,Tyler Edenfield,The Adams Framily,Jesse Wright / Crystal Wright,84.78,92.38,L
+2021,10,American Najee Warrior,Tyler Edenfield,SCLSU Mud Dogs,,138.78,125.24,W
+2021,11,American Najee Warrior,Tyler Edenfield,Joey's Butt Pustules,Chas Hoppe,111.8,124.78,L
+2021,12,American Najee Warrior,Tyler Edenfield,The Walking Dead,Joseph Krezo,115.12,136.18,L
+2021,13,American Najee Warrior,Tyler Edenfield,Herbert Vikings ,Coleman Berra,115.62,171.84,L
+2021,14,American Najee Warrior,Tyler Edenfield,"100% , JK",Billy Crowder,148.04,129.62,W
+2021,15,American Najee Warrior,Tyler Edenfield,"100% , JK",Billy Crowder,131.54,120.24,W
+2021,16,American Najee Warrior,Tyler Edenfield,The Walking Dead,Joseph Krezo,121.76,179.3,L
+2021,17,American Najee Warrior,Tyler Edenfield,Joey's Butt Pustules,Chas Hoppe,137.86,178.82,L
+2021,1,The Walking Dead,Joseph Krezo,We're Still Chubbing,zach edenfield,75.76,162.74,L
+2021,2,The Walking Dead,Joseph Krezo,SCLSU Mud Dogs,,159.8,129.14,W
+2021,3,The Walking Dead,Joseph Krezo,American Najee Warrior,Tyler Edenfield,130.68,114.54,W
+2021,4,The Walking Dead,Joseph Krezo,"100% , JK",Billy Crowder,170.62,149.26,W
+2021,5,The Walking Dead,Joseph Krezo,"Go DJ, that's my TJ",Kip Hoppe,171.66,73.3,W
+2021,6,The Walking Dead,Joseph Krezo,The Adams Framily,Jesse Wright / Crystal Wright,180.72,165.1,W
+2021,7,The Walking Dead,Joseph Krezo,Joey's Butt Pustules,Chas Hoppe,118.12,223.86,L
+2021,8,The Walking Dead,Joseph Krezo,Herbert Vikings ,Coleman Berra,106.98,111.34,L
+2021,9,The Walking Dead,Joseph Krezo,The Mannschaft,Ryan Levick,89.74,136.62,L
+2021,10,The Walking Dead,Joseph Krezo,We're Still Chubbing,zach edenfield,107.82,145.66,L
+2021,11,The Walking Dead,Joseph Krezo,SCLSU Mud Dogs,,125.08,130.12,L
+2021,12,The Walking Dead,Joseph Krezo,American Najee Warrior,Tyler Edenfield,136.18,115.12,W
+2021,13,The Walking Dead,Joseph Krezo,"100% , JK",Billy Crowder,117.38,152.48,L
+2021,14,The Walking Dead,Joseph Krezo,"Go DJ, that's my TJ",Kip Hoppe,116.48,137.8,L
+2021,15,The Walking Dead,Joseph Krezo,The Adams Framily,Jesse Wright / Crystal Wright,95.5,101.1,L
+2021,16,The Walking Dead,Joseph Krezo,American Najee Warrior,Tyler Edenfield,179.3,121.76,W
+2021,17,The Walking Dead,Joseph Krezo,The Mannschaft,Ryan Levick,177.26,128.8,W
+2021,1,"100% , JK",Billy Crowder,The Mannschaft,Ryan Levick,166.2,137.36,W
+2021,2,"100% , JK",Billy Crowder,We're Still Chubbing,zach edenfield,145.84,163.48,L
+2021,3,"100% , JK",Billy Crowder,SCLSU Mud Dogs,,107.7,181.48,L
+2021,4,"100% , JK",Billy Crowder,The Walking Dead,Joseph Krezo,149.26,170.62,L
+2021,5,"100% , JK",Billy Crowder,American Najee Warrior,Tyler Edenfield,128.84,119.42,W
+2021,6,"100% , JK",Billy Crowder,"Go DJ, that's my TJ",Kip Hoppe,145.44,104.98,W
+2021,7,"100% , JK",Billy Crowder,The Adams Framily,Jesse Wright / Crystal Wright,113.42,122.5,L
+2021,8,"100% , JK",Billy Crowder,Joey's Butt Pustules,Chas Hoppe,111.6,123.88,L
+2021,9,"100% , JK",Billy Crowder,Herbert Vikings ,Coleman Berra,109.76,128.22,L
+2021,10,"100% , JK",Billy Crowder,The Mannschaft,Ryan Levick,91.08,127.5,L
+2021,11,"100% , JK",Billy Crowder,We're Still Chubbing,zach edenfield,119.8,151.4,L
+2021,12,"100% , JK",Billy Crowder,SCLSU Mud Dogs,,154.6,99.26,W
+2021,13,"100% , JK",Billy Crowder,The Walking Dead,Joseph Krezo,152.48,117.38,W
+2021,14,"100% , JK",Billy Crowder,American Najee Warrior,Tyler Edenfield,129.62,148.04,L
+2021,15,"100% , JK",Billy Crowder,American Najee Warrior,Tyler Edenfield,120.24,131.54,L
+2021,16,"100% , JK",Billy Crowder,"Go DJ, that's my TJ",Kip Hoppe,125.64,128.54,L
+2021,17,"100% , JK",Billy Crowder,"Go DJ, that's my TJ",Kip Hoppe,302.14,280.44,W
+2021,1,Herbert Vikings ,Coleman Berra,"Go DJ, that's my TJ",Kip Hoppe,160.58,149.22,W
+2021,2,Herbert Vikings ,Coleman Berra,The Adams Framily,Jesse Wright / Crystal Wright,111.52,145.9,L
+2021,3,Herbert Vikings ,Coleman Berra,Joey's Butt Pustules,Chas Hoppe,124.58,158.4,L
+2021,4,Herbert Vikings ,Coleman Berra,American Najee Warrior,Tyler Edenfield,137.66,138.14,L
+2021,5,Herbert Vikings ,Coleman Berra,The Mannschaft,Ryan Levick,180.34,100.4,W
+2021,6,Herbert Vikings ,Coleman Berra,We're Still Chubbing,zach edenfield,140.2,176.86,L
+2021,7,Herbert Vikings ,Coleman Berra,SCLSU Mud Dogs,,116.32,111.44,W
+2021,8,Herbert Vikings ,Coleman Berra,The Walking Dead,Joseph Krezo,111.34,106.98,W
+2021,9,Herbert Vikings ,Coleman Berra,"100% , JK",Billy Crowder,128.22,109.76,W
+2021,10,Herbert Vikings ,Coleman Berra,"Go DJ, that's my TJ",Kip Hoppe,127.62,114.42,W
+2021,11,Herbert Vikings ,Coleman Berra,The Adams Framily,Jesse Wright / Crystal Wright,171.86,195.24,L
+2021,12,Herbert Vikings ,Coleman Berra,Joey's Butt Pustules,Chas Hoppe,164.14,82.0,W
+2021,13,Herbert Vikings ,Coleman Berra,American Najee Warrior,Tyler Edenfield,171.84,115.62,W
+2021,14,Herbert Vikings ,Coleman Berra,The Mannschaft,Ryan Levick,178.7,123.88,W
+2021,15,Herbert Vikings ,Coleman Berra,Herbert Vikings ,Coleman Berra,117.08,117.08,U
+2021,16,Herbert Vikings ,Coleman Berra,The Adams Framily,Jesse Wright / Crystal Wright,136.9,156.68,L
+2021,17,Herbert Vikings ,Coleman Berra,SCLSU Mud Dogs,,92.14,120.1,L
+2021,1,SCLSU Mud Dogs,,American Najee Warrior,Tyler Edenfield,121.28,141.8,L
+2021,2,SCLSU Mud Dogs,,The Walking Dead,Joseph Krezo,129.14,159.8,L
+2021,3,SCLSU Mud Dogs,,"100% , JK",Billy Crowder,181.48,107.7,W
+2021,4,SCLSU Mud Dogs,,"Go DJ, that's my TJ",Kip Hoppe,130.22,160.68,L
+2021,5,SCLSU Mud Dogs,,The Adams Framily,Jesse Wright / Crystal Wright,162.46,169.36,L
+2021,6,SCLSU Mud Dogs,,Joey's Butt Pustules,Chas Hoppe,123.44,113.28,W
+2021,7,SCLSU Mud Dogs,,Herbert Vikings ,Coleman Berra,111.44,116.32,L
+2021,8,SCLSU Mud Dogs,,The Mannschaft,Ryan Levick,127.4,114.92,W
+2021,9,SCLSU Mud Dogs,,We're Still Chubbing,zach edenfield,122.84,151.54,L
+2021,10,SCLSU Mud Dogs,,American Najee Warrior,Tyler Edenfield,125.24,138.78,L
+2021,11,SCLSU Mud Dogs,,The Walking Dead,Joseph Krezo,130.12,125.08,W
+2021,12,SCLSU Mud Dogs,,"100% , JK",Billy Crowder,99.26,154.6,L
+2021,13,SCLSU Mud Dogs,,"Go DJ, that's my TJ",Kip Hoppe,194.98,125.12,W
+2021,14,SCLSU Mud Dogs,,The Adams Framily,Jesse Wright / Crystal Wright,182.04,163.28,W
+2021,15,SCLSU Mud Dogs,,Joey's Butt Pustules,Chas Hoppe,93.38,74.04,W
+2021,16,SCLSU Mud Dogs,,We're Still Chubbing,zach edenfield,130.28,154.34,L
+2021,17,SCLSU Mud Dogs,,Herbert Vikings ,Coleman Berra,120.1,92.14,W
+2021,1,We're Still Chubbing,zach edenfield,The Walking Dead,Joseph Krezo,162.74,75.76,W
+2021,2,We're Still Chubbing,zach edenfield,"100% , JK",Billy Crowder,163.48,145.84,W
+2021,3,We're Still Chubbing,zach edenfield,"Go DJ, that's my TJ",Kip Hoppe,151.84,154.66,L
+2021,4,We're Still Chubbing,zach edenfield,The Adams Framily,Jesse Wright / Crystal Wright,134.82,119.64,W
+2021,5,We're Still Chubbing,zach edenfield,Joey's Butt Pustules,Chas Hoppe,170.4,223.06,L
+2021,6,We're Still Chubbing,zach edenfield,Herbert Vikings ,Coleman Berra,176.86,140.2,W
+2021,7,We're Still Chubbing,zach edenfield,The Mannschaft,Ryan Levick,133.36,122.72,W
+2021,8,We're Still Chubbing,zach edenfield,American Najee Warrior,Tyler Edenfield,177.06,122.0,W
+2021,9,We're Still Chubbing,zach edenfield,SCLSU Mud Dogs,,151.54,122.84,W
+2021,10,We're Still Chubbing,zach edenfield,The Walking Dead,Joseph Krezo,145.66,107.82,W
+2021,11,We're Still Chubbing,zach edenfield,"100% , JK",Billy Crowder,151.4,119.8,W
+2021,12,We're Still Chubbing,zach edenfield,"Go DJ, that's my TJ",Kip Hoppe,138.38,141.26,L
+2021,13,We're Still Chubbing,zach edenfield,The Adams Framily,Jesse Wright / Crystal Wright,129.2,114.9,W
+2021,14,We're Still Chubbing,zach edenfield,Joey's Butt Pustules,Chas Hoppe,150.9,124.32,W
+2021,15,We're Still Chubbing,zach edenfield,We're Still Chubbing,zach edenfield,162.46,162.46,U
+2021,16,We're Still Chubbing,zach edenfield,SCLSU Mud Dogs,,154.34,130.28,W
+2021,17,We're Still Chubbing,zach edenfield,The Adams Framily,Jesse Wright / Crystal Wright,144.26,119.32,W
+2022,1,Forget about Trey,Kip Hoppe,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,121.44,119.76,W
+2022,2,Forget about Trey,Kip Hoppe,In Godwin We trust,Joseph Krezo,91.2,208.42,L
+2022,3,Forget about Trey,Kip Hoppe,DAL ///M Tat Gang,Matthew Fouch,110.28,139.64,L
+2022,4,Forget about Trey,Kip Hoppe,Sakuonathan Barcolemeux III,Billy Crowder,159.6,187.74,L
+2022,5,Forget about Trey,Kip Hoppe,The Mixon  Administration,Chas Hoppe,114.66,136.18,L
+2022,6,Forget about Trey,Kip Hoppe,Najee And The Pusícats,Tyler Edenfield,109.8,88.54,W
+2022,7,Forget about Trey,Kip Hoppe,"Lights, Kamara, ACTION!",zach edenfield,76.6,148.1,L
+2022,8,Forget about Trey,Kip Hoppe,Jefferson Airplane,Coleman Berra,154.64,132.56,W
+2022,9,Forget about Trey,Kip Hoppe,The Mannschaft,Ryan Levick,70.8,141.76,L
+2022,10,Forget about Trey,Kip Hoppe,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,153.72,104.02,W
+2022,11,Forget about Trey,Kip Hoppe,In Godwin We trust,Joseph Krezo,138.74,119.58,W
+2022,12,Forget about Trey,Kip Hoppe,DAL ///M Tat Gang,Matthew Fouch,135.06,137.02,L
+2022,13,Forget about Trey,Kip Hoppe,Sakuonathan Barcolemeux III,Billy Crowder,118.92,147.42,L
+2022,14,Forget about Trey,Kip Hoppe,The Mixon  Administration,Chas Hoppe,144.98,128.54,W
+2022,15,Forget about Trey,Kip Hoppe,The Mixon  Administration,Chas Hoppe,114.0,126.54,L
+2022,16,Forget about Trey,Kip Hoppe,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,112.84,127.7,L
+2022,17,Forget about Trey,Kip Hoppe,Najee And The Pusícats,Tyler Edenfield,170.9,108.86,W
+2022,18,Forget about Trey,Kip Hoppe,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,91.28,111.2,L
+2022,1,The Mixon  Administration,Chas Hoppe,Sakuonathan Barcolemeux III,Billy Crowder,165.36,139.22,W
+2022,2,The Mixon  Administration,Chas Hoppe,Jefferson Airplane,Coleman Berra,115.14,160.08,L
+2022,3,The Mixon  Administration,Chas Hoppe,Najee And The Pusícats,Tyler Edenfield,107.88,139.48,L
+2022,4,The Mixon  Administration,Chas Hoppe,"Lights, Kamara, ACTION!",zach edenfield,123.06,175.98,L
+2022,5,The Mixon  Administration,Chas Hoppe,Forget about Trey,Kip Hoppe,136.18,114.66,W
+2022,6,The Mixon  Administration,Chas Hoppe,The Mannschaft,Ryan Levick,158.26,124.02,W
+2022,7,The Mixon  Administration,Chas Hoppe,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,143.9,128.66,W
+2022,8,The Mixon  Administration,Chas Hoppe,In Godwin We trust,Joseph Krezo,172.5,93.62,W
+2022,9,The Mixon  Administration,Chas Hoppe,DAL ///M Tat Gang,Matthew Fouch,166.26,146.72,W
+2022,10,The Mixon  Administration,Chas Hoppe,Sakuonathan Barcolemeux III,Billy Crowder,103.92,147.72,L
+2022,11,The Mixon  Administration,Chas Hoppe,Jefferson Airplane,Coleman Berra,117.54,189.9,L
+2022,12,The Mixon  Administration,Chas Hoppe,Najee And The Pusícats,Tyler Edenfield,118.62,106.34,W
+2022,13,The Mixon  Administration,Chas Hoppe,"Lights, Kamara, ACTION!",zach edenfield,122.92,127.12,L
+2022,14,The Mixon  Administration,Chas Hoppe,Forget about Trey,Kip Hoppe,128.54,144.98,L
+2022,15,The Mixon  Administration,Chas Hoppe,Forget about Trey,Kip Hoppe,126.54,114.0,W
+2022,16,The Mixon  Administration,Chas Hoppe,In Godwin We trust,Joseph Krezo,123.16,120.82,W
+2022,17,The Mixon  Administration,Chas Hoppe,Jefferson Airplane,Coleman Berra,88.86,98.96,L
+2022,18,The Mixon  Administration,Chas Hoppe,DAL ///M Tat Gang,Matthew Fouch,123.6,82.5,W
+2022,1,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,Forget about Trey,Kip Hoppe,119.76,121.44,L
+2022,2,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,The Mannschaft,Ryan Levick,161.92,160.44,W
+2022,3,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,Jefferson Airplane,Coleman Berra,129.28,102.28,W
+2022,4,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,In Godwin We trust,Joseph Krezo,139.72,107.52,W
+2022,5,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,DAL ///M Tat Gang,Matthew Fouch,129.06,123.8,W
+2022,6,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,Sakuonathan Barcolemeux III,Billy Crowder,136.36,104.4,W
+2022,7,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,The Mixon  Administration,Chas Hoppe,128.66,143.9,L
+2022,8,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,Najee And The Pusícats,Tyler Edenfield,130.06,175.9,L
+2022,9,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,"Lights, Kamara, ACTION!",zach edenfield,159.62,114.6,W
+2022,10,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,Forget about Trey,Kip Hoppe,104.02,153.72,L
+2022,11,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,The Mannschaft,Ryan Levick,114.26,126.9,L
+2022,12,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,Jefferson Airplane,Coleman Berra,142.2,154.72,L
+2022,13,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,In Godwin We trust,Joseph Krezo,127.24,160.42,L
+2022,14,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,DAL ///M Tat Gang,Matthew Fouch,101.78,146.8,L
+2022,15,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,Najee And The Pusícats,Tyler Edenfield,100.72,127.22,L
+2022,16,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,Forget about Trey,Kip Hoppe,127.7,112.84,W
+2022,17,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,The Mannschaft,Ryan Levick,102.76,65.38,W
+2022,18,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,Forget about Trey,Kip Hoppe,111.2,91.28,W
+2022,1,The Mannschaft,Ryan Levick,Jefferson Airplane,Coleman Berra,124.36,185.88,L
+2022,2,The Mannschaft,Ryan Levick,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,160.44,161.92,L
+2022,3,The Mannschaft,Ryan Levick,In Godwin We trust,Joseph Krezo,152.86,127.2,W
+2022,4,The Mannschaft,Ryan Levick,DAL ///M Tat Gang,Matthew Fouch,138.42,139.14,L
+2022,5,The Mannschaft,Ryan Levick,Sakuonathan Barcolemeux III,Billy Crowder,131.6,133.38,L
+2022,6,The Mannschaft,Ryan Levick,The Mixon  Administration,Chas Hoppe,124.02,158.26,L
+2022,7,The Mannschaft,Ryan Levick,Najee And The Pusícats,Tyler Edenfield,140.22,136.64,W
+2022,8,The Mannschaft,Ryan Levick,"Lights, Kamara, ACTION!",zach edenfield,150.62,150.76,L
+2022,9,The Mannschaft,Ryan Levick,Forget about Trey,Kip Hoppe,141.76,70.8,W
+2022,10,The Mannschaft,Ryan Levick,Jefferson Airplane,Coleman Berra,104.14,155.24,L
+2022,11,The Mannschaft,Ryan Levick,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,126.9,114.26,W
+2022,12,The Mannschaft,Ryan Levick,In Godwin We trust,Joseph Krezo,112.96,167.5,L
+2022,13,The Mannschaft,Ryan Levick,DAL ///M Tat Gang,Matthew Fouch,97.5,140.52,L
+2022,14,The Mannschaft,Ryan Levick,Sakuonathan Barcolemeux III,Billy Crowder,104.38,113.84,L
+2022,15,The Mannschaft,Ryan Levick,Sakuonathan Barcolemeux III,Billy Crowder,134.3,127.84,W
+2022,16,The Mannschaft,Ryan Levick,Najee And The Pusícats,Tyler Edenfield,133.28,116.48,W
+2022,17,The Mannschaft,Ryan Levick,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,65.38,102.76,L
+2022,18,The Mannschaft,Ryan Levick,Najee And The Pusícats,Tyler Edenfield,105.88,113.26,L
+2022,1,Najee And The Pusícats,Tyler Edenfield,DAL ///M Tat Gang,Matthew Fouch,126.38,106.4,W
+2022,2,Najee And The Pusícats,Tyler Edenfield,Sakuonathan Barcolemeux III,Billy Crowder,126.52,107.78,W
+2022,3,Najee And The Pusícats,Tyler Edenfield,The Mixon  Administration,Chas Hoppe,139.48,107.88,W
+2022,4,Najee And The Pusícats,Tyler Edenfield,Jefferson Airplane,Coleman Berra,107.9,141.46,L
+2022,5,Najee And The Pusícats,Tyler Edenfield,"Lights, Kamara, ACTION!",zach edenfield,117.04,152.78,L
+2022,6,Najee And The Pusícats,Tyler Edenfield,Forget about Trey,Kip Hoppe,88.54,109.8,L
+2022,7,Najee And The Pusícats,Tyler Edenfield,The Mannschaft,Ryan Levick,136.64,140.22,L
+2022,8,Najee And The Pusícats,Tyler Edenfield,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,175.9,130.06,W
+2022,9,Najee And The Pusícats,Tyler Edenfield,In Godwin We trust,Joseph Krezo,94.86,109.38,L
+2022,10,Najee And The Pusícats,Tyler Edenfield,DAL ///M Tat Gang,Matthew Fouch,93.32,162.74,L
+2022,11,Najee And The Pusícats,Tyler Edenfield,Sakuonathan Barcolemeux III,Billy Crowder,99.46,109.7,L
+2022,12,Najee And The Pusícats,Tyler Edenfield,The Mixon  Administration,Chas Hoppe,106.34,118.62,L
+2022,13,Najee And The Pusícats,Tyler Edenfield,Jefferson Airplane,Coleman Berra,131.06,172.4,L
+2022,14,Najee And The Pusícats,Tyler Edenfield,"Lights, Kamara, ACTION!",zach edenfield,122.7,121.94,W
+2022,15,Najee And The Pusícats,Tyler Edenfield,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,127.22,100.72,W
+2022,16,Najee And The Pusícats,Tyler Edenfield,The Mannschaft,Ryan Levick,116.48,133.28,L
+2022,17,Najee And The Pusícats,Tyler Edenfield,Forget about Trey,Kip Hoppe,108.86,170.9,L
+2022,18,Najee And The Pusícats,Tyler Edenfield,The Mannschaft,Ryan Levick,113.26,105.88,W
+2022,1,In Godwin We trust,Joseph Krezo,"Lights, Kamara, ACTION!",zach edenfield,142.12,110.68,W
+2022,2,In Godwin We trust,Joseph Krezo,Forget about Trey,Kip Hoppe,208.42,91.2,W
+2022,3,In Godwin We trust,Joseph Krezo,The Mannschaft,Ryan Levick,127.2,152.86,L
+2022,4,In Godwin We trust,Joseph Krezo,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,107.52,139.72,L
+2022,5,In Godwin We trust,Joseph Krezo,Jefferson Airplane,Coleman Berra,112.16,177.3,L
+2022,6,In Godwin We trust,Joseph Krezo,DAL ///M Tat Gang,Matthew Fouch,132.84,126.4,W
+2022,7,In Godwin We trust,Joseph Krezo,Sakuonathan Barcolemeux III,Billy Crowder,116.8,107.18,W
+2022,8,In Godwin We trust,Joseph Krezo,The Mixon  Administration,Chas Hoppe,93.62,172.5,L
+2022,9,In Godwin We trust,Joseph Krezo,Najee And The Pusícats,Tyler Edenfield,109.38,94.86,W
+2022,10,In Godwin We trust,Joseph Krezo,"Lights, Kamara, ACTION!",zach edenfield,164.06,105.08,W
+2022,11,In Godwin We trust,Joseph Krezo,Forget about Trey,Kip Hoppe,119.58,138.74,L
+2022,12,In Godwin We trust,Joseph Krezo,The Mannschaft,Ryan Levick,167.5,112.96,W
+2022,13,In Godwin We trust,Joseph Krezo,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,160.42,127.24,W
+2022,14,In Godwin We trust,Joseph Krezo,Jefferson Airplane,Coleman Berra,109.98,166.16,L
+2022,15,In Godwin We trust,Joseph Krezo,Jefferson Airplane,Coleman Berra,121.96,178.72,L
+2022,16,In Godwin We trust,Joseph Krezo,The Mixon  Administration,Chas Hoppe,120.82,123.16,L
+2022,17,In Godwin We trust,Joseph Krezo,Sakuonathan Barcolemeux III,Billy Crowder,111.14,99.36,W
+2022,18,In Godwin We trust,Joseph Krezo,Sakuonathan Barcolemeux III,Billy Crowder,98.5,97.18,W
+2022,1,Sakuonathan Barcolemeux III,Billy Crowder,The Mixon  Administration,Chas Hoppe,139.22,165.36,L
+2022,2,Sakuonathan Barcolemeux III,Billy Crowder,Najee And The Pusícats,Tyler Edenfield,107.78,126.52,L
+2022,3,Sakuonathan Barcolemeux III,Billy Crowder,"Lights, Kamara, ACTION!",zach edenfield,107.84,111.96,L
+2022,4,Sakuonathan Barcolemeux III,Billy Crowder,Forget about Trey,Kip Hoppe,187.74,159.6,W
+2022,5,Sakuonathan Barcolemeux III,Billy Crowder,The Mannschaft,Ryan Levick,133.38,131.6,W
+2022,6,Sakuonathan Barcolemeux III,Billy Crowder,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,104.4,136.36,L
+2022,7,Sakuonathan Barcolemeux III,Billy Crowder,In Godwin We trust,Joseph Krezo,107.18,116.8,L
+2022,8,Sakuonathan Barcolemeux III,Billy Crowder,DAL ///M Tat Gang,Matthew Fouch,140.28,126.5,W
+2022,9,Sakuonathan Barcolemeux III,Billy Crowder,Jefferson Airplane,Coleman Berra,119.0,123.74,L
+2022,10,Sakuonathan Barcolemeux III,Billy Crowder,The Mixon  Administration,Chas Hoppe,147.72,103.92,W
+2022,11,Sakuonathan Barcolemeux III,Billy Crowder,Najee And The Pusícats,Tyler Edenfield,109.7,99.46,W
+2022,12,Sakuonathan Barcolemeux III,Billy Crowder,"Lights, Kamara, ACTION!",zach edenfield,116.6,153.54,L
+2022,13,Sakuonathan Barcolemeux III,Billy Crowder,Forget about Trey,Kip Hoppe,147.42,118.92,W
+2022,14,Sakuonathan Barcolemeux III,Billy Crowder,The Mannschaft,Ryan Levick,113.84,104.38,W
+2022,15,Sakuonathan Barcolemeux III,Billy Crowder,The Mannschaft,Ryan Levick,127.84,134.3,L
+2022,16,Sakuonathan Barcolemeux III,Billy Crowder,"Lights, Kamara, ACTION!",zach edenfield,116.1,127.74,L
+2022,17,Sakuonathan Barcolemeux III,Billy Crowder,In Godwin We trust,Joseph Krezo,99.36,111.14,L
+2022,18,Sakuonathan Barcolemeux III,Billy Crowder,In Godwin We trust,Joseph Krezo,97.18,98.5,L
+2022,1,Jefferson Airplane,Coleman Berra,The Mannschaft,Ryan Levick,185.88,124.36,W
+2022,2,Jefferson Airplane,Coleman Berra,The Mixon  Administration,Chas Hoppe,160.08,115.14,W
+2022,3,Jefferson Airplane,Coleman Berra,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,102.28,129.28,L
+2022,4,Jefferson Airplane,Coleman Berra,Najee And The Pusícats,Tyler Edenfield,141.46,107.9,W
+2022,5,Jefferson Airplane,Coleman Berra,In Godwin We trust,Joseph Krezo,177.3,112.16,W
+2022,6,Jefferson Airplane,Coleman Berra,"Lights, Kamara, ACTION!",zach edenfield,90.26,127.08,L
+2022,7,Jefferson Airplane,Coleman Berra,DAL ///M Tat Gang,Matthew Fouch,83.52,117.54,L
+2022,8,Jefferson Airplane,Coleman Berra,Forget about Trey,Kip Hoppe,132.56,154.64,L
+2022,9,Jefferson Airplane,Coleman Berra,Sakuonathan Barcolemeux III,Billy Crowder,123.74,119.0,W
+2022,10,Jefferson Airplane,Coleman Berra,The Mannschaft,Ryan Levick,155.24,104.14,W
+2022,11,Jefferson Airplane,Coleman Berra,The Mixon  Administration,Chas Hoppe,189.9,117.54,W
+2022,12,Jefferson Airplane,Coleman Berra,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,154.72,142.2,W
+2022,13,Jefferson Airplane,Coleman Berra,Najee And The Pusícats,Tyler Edenfield,172.4,131.06,W
+2022,14,Jefferson Airplane,Coleman Berra,In Godwin We trust,Joseph Krezo,166.16,109.98,W
+2022,15,Jefferson Airplane,Coleman Berra,In Godwin We trust,Joseph Krezo,178.72,121.96,W
+2022,16,Jefferson Airplane,Coleman Berra,Jefferson Airplane,Coleman Berra,121.78,121.78,U
+2022,17,Jefferson Airplane,Coleman Berra,The Mixon  Administration,Chas Hoppe,98.96,88.86,W
+2022,18,Jefferson Airplane,Coleman Berra,"Lights, Kamara, ACTION!",zach edenfield,118.0,73.16,W
+2022,1,DAL ///M Tat Gang,Matthew Fouch,Najee And The Pusícats,Tyler Edenfield,106.4,126.38,L
+2022,2,DAL ///M Tat Gang,Matthew Fouch,"Lights, Kamara, ACTION!",zach edenfield,121.36,147.86,L
+2022,3,DAL ///M Tat Gang,Matthew Fouch,Forget about Trey,Kip Hoppe,139.64,110.28,W
+2022,4,DAL ///M Tat Gang,Matthew Fouch,The Mannschaft,Ryan Levick,139.14,138.42,W
+2022,5,DAL ///M Tat Gang,Matthew Fouch,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,123.8,129.06,L
+2022,6,DAL ///M Tat Gang,Matthew Fouch,In Godwin We trust,Joseph Krezo,126.4,132.84,L
+2022,7,DAL ///M Tat Gang,Matthew Fouch,Jefferson Airplane,Coleman Berra,117.54,83.52,W
+2022,8,DAL ///M Tat Gang,Matthew Fouch,Sakuonathan Barcolemeux III,Billy Crowder,126.5,140.28,L
+2022,9,DAL ///M Tat Gang,Matthew Fouch,The Mixon  Administration,Chas Hoppe,146.72,166.26,L
+2022,10,DAL ///M Tat Gang,Matthew Fouch,Najee And The Pusícats,Tyler Edenfield,162.74,93.32,W
+2022,11,DAL ///M Tat Gang,Matthew Fouch,"Lights, Kamara, ACTION!",zach edenfield,184.8,156.22,W
+2022,12,DAL ///M Tat Gang,Matthew Fouch,Forget about Trey,Kip Hoppe,137.02,135.06,W
+2022,13,DAL ///M Tat Gang,Matthew Fouch,The Mannschaft,Ryan Levick,140.52,97.5,W
+2022,14,DAL ///M Tat Gang,Matthew Fouch,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,146.8,101.78,W
+2022,15,DAL ///M Tat Gang,Matthew Fouch,"Lights, Kamara, ACTION!",zach edenfield,181.9,131.26,W
+2022,16,DAL ///M Tat Gang,Matthew Fouch,DAL ///M Tat Gang,Matthew Fouch,132.12,132.12,U
+2022,17,DAL ///M Tat Gang,Matthew Fouch,"Lights, Kamara, ACTION!",zach edenfield,122.38,130.9,L
+2022,18,DAL ///M Tat Gang,Matthew Fouch,The Mixon  Administration,Chas Hoppe,82.5,123.6,L
+2022,1,"Lights, Kamara, ACTION!",zach edenfield,In Godwin We trust,Joseph Krezo,110.68,142.12,L
+2022,2,"Lights, Kamara, ACTION!",zach edenfield,DAL ///M Tat Gang,Matthew Fouch,147.86,121.36,W
+2022,3,"Lights, Kamara, ACTION!",zach edenfield,Sakuonathan Barcolemeux III,Billy Crowder,111.96,107.84,W
+2022,4,"Lights, Kamara, ACTION!",zach edenfield,The Mixon  Administration,Chas Hoppe,175.98,123.06,W
+2022,5,"Lights, Kamara, ACTION!",zach edenfield,Najee And The Pusícats,Tyler Edenfield,152.78,117.04,W
+2022,6,"Lights, Kamara, ACTION!",zach edenfield,Jefferson Airplane,Coleman Berra,127.08,90.26,W
+2022,7,"Lights, Kamara, ACTION!",zach edenfield,Forget about Trey,Kip Hoppe,148.1,76.6,W
+2022,8,"Lights, Kamara, ACTION!",zach edenfield,The Mannschaft,Ryan Levick,150.76,150.62,W
+2022,9,"Lights, Kamara, ACTION!",zach edenfield,CeeDees Nuts Waddle 2Renfrow,Jesse Wright / Crystal Wright,114.6,159.62,L
+2022,10,"Lights, Kamara, ACTION!",zach edenfield,In Godwin We trust,Joseph Krezo,105.08,164.06,L
+2022,11,"Lights, Kamara, ACTION!",zach edenfield,DAL ///M Tat Gang,Matthew Fouch,156.22,184.8,L
+2022,12,"Lights, Kamara, ACTION!",zach edenfield,Sakuonathan Barcolemeux III,Billy Crowder,153.54,116.6,W
+2022,13,"Lights, Kamara, ACTION!",zach edenfield,The Mixon  Administration,Chas Hoppe,127.12,122.92,W
+2022,14,"Lights, Kamara, ACTION!",zach edenfield,Najee And The Pusícats,Tyler Edenfield,121.94,122.7,L
+2022,15,"Lights, Kamara, ACTION!",zach edenfield,DAL ///M Tat Gang,Matthew Fouch,131.26,181.9,L
+2022,16,"Lights, Kamara, ACTION!",zach edenfield,Sakuonathan Barcolemeux III,Billy Crowder,127.74,116.1,W
+2022,17,"Lights, Kamara, ACTION!",zach edenfield,DAL ///M Tat Gang,Matthew Fouch,130.9,122.38,W
+2022,18,"Lights, Kamara, ACTION!",zach edenfield,Jefferson Airplane,Coleman Berra,73.16,118.0,L
+2023,1,Sp1c3y Brown Mostert,Kip Hoppe,"1 for the $, Tua for the Show",Evan Layton,141.94,143.3,L
+2023,2,Sp1c3y Brown Mostert,Kip Hoppe,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,152.06,183.06,L
+2023,3,Sp1c3y Brown Mostert,Kip Hoppe,Strawberry Zaiquiri,Matthew Fouch,169.92,164.64,W
+2023,4,Sp1c3y Brown Mostert,Kip Hoppe,It Saquon to Knowuon,Chas Hoppe,159.42,121.6,W
+2023,5,Sp1c3y Brown Mostert,Kip Hoppe,LA Jefferson Airplane,Coleman Berra,135.98,136.58,L
+2023,6,Sp1c3y Brown Mostert,Kip Hoppe,April Showers Bring Zay Flowers,Tyler Edenfield,147.38,110.98,W
+2023,7,Sp1c3y Brown Mostert,Kip Hoppe,TyReek and Destroy,zach edenfield,113.62,160.34,L
+2023,8,Sp1c3y Brown Mostert,Kip Hoppe,Draft Wasn't Purdy,Billy Crowder,186.74,144.58,W
+2023,9,Sp1c3y Brown Mostert,Kip Hoppe,The Mannschaft,Ryan Levick,165.9,123.32,W
+2023,10,Sp1c3y Brown Mostert,Kip Hoppe,"1 for the $, Tua for the Show",Evan Layton,126.94,183.12,L
+2023,11,Sp1c3y Brown Mostert,Kip Hoppe,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,129.1,136.8,L
+2023,12,Sp1c3y Brown Mostert,Kip Hoppe,Strawberry Zaiquiri,Matthew Fouch,151.44,201.02,L
+2023,13,Sp1c3y Brown Mostert,Kip Hoppe,It Saquon to Knowuon,Chas Hoppe,134.08,140.2,L
+2023,14,Sp1c3y Brown Mostert,Kip Hoppe,LA Jefferson Airplane,Coleman Berra,164.4,122.98,W
+2023,15,Sp1c3y Brown Mostert,Kip Hoppe,It Saquon to Knowuon,Chas Hoppe,115.72,129.3,L
+2023,16,Sp1c3y Brown Mostert,Kip Hoppe,The Mannschaft,Ryan Levick,174.38,147.48,W
+2023,17,Sp1c3y Brown Mostert,Kip Hoppe,The Mannschaft,Ryan Levick,336.66,284.02,W
+2023,1,It Saquon to Knowuon,Chas Hoppe,April Showers Bring Zay Flowers,Tyler Edenfield,127.4,134.94,L
+2023,2,It Saquon to Knowuon,Chas Hoppe,TyReek and Destroy,zach edenfield,157.3,162.64,L
+2023,3,It Saquon to Knowuon,Chas Hoppe,Draft Wasn't Purdy,Billy Crowder,210.24,144.82,W
+2023,4,It Saquon to Knowuon,Chas Hoppe,Sp1c3y Brown Mostert,Kip Hoppe,121.6,159.42,L
+2023,5,It Saquon to Knowuon,Chas Hoppe,"1 for the $, Tua for the Show",Evan Layton,187.44,115.66,W
+2023,6,It Saquon to Knowuon,Chas Hoppe,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,133.66,141.98,L
+2023,7,It Saquon to Knowuon,Chas Hoppe,Strawberry Zaiquiri,Matthew Fouch,131.02,140.8,L
+2023,8,It Saquon to Knowuon,Chas Hoppe,The Mannschaft,Ryan Levick,164.32,163.18,W
+2023,9,It Saquon to Knowuon,Chas Hoppe,LA Jefferson Airplane,Coleman Berra,126.42,129.4,L
+2023,10,It Saquon to Knowuon,Chas Hoppe,April Showers Bring Zay Flowers,Tyler Edenfield,134.02,143.66,L
+2023,11,It Saquon to Knowuon,Chas Hoppe,TyReek and Destroy,zach edenfield,169.5,138.3,W
+2023,12,It Saquon to Knowuon,Chas Hoppe,Draft Wasn't Purdy,Billy Crowder,145.4,147.76,L
+2023,13,It Saquon to Knowuon,Chas Hoppe,Sp1c3y Brown Mostert,Kip Hoppe,140.2,134.08,W
+2023,14,It Saquon to Knowuon,Chas Hoppe,"1 for the $, Tua for the Show",Evan Layton,121.94,146.08,L
+2023,15,It Saquon to Knowuon,Chas Hoppe,Sp1c3y Brown Mostert,Kip Hoppe,129.3,115.72,W
+2023,16,It Saquon to Knowuon,Chas Hoppe,April Showers Bring Zay Flowers,Tyler Edenfield,142.46,168.3,L
+2023,17,It Saquon to Knowuon,Chas Hoppe,TyReek and Destroy,zach edenfield,162.46,125.34,W
+2023,1,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,Draft Wasn't Purdy,Billy Crowder,130.1,119.7,W
+2023,2,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,Sp1c3y Brown Mostert,Kip Hoppe,183.06,152.06,W
+2023,3,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,"1 for the $, Tua for the Show",Evan Layton,151.82,149.2,W
+2023,4,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,The Mannschaft,Ryan Levick,105.56,80.52,W
+2023,5,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,Strawberry Zaiquiri,Matthew Fouch,124.32,144.1,L
+2023,6,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,It Saquon to Knowuon,Chas Hoppe,141.98,133.66,W
+2023,7,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,LA Jefferson Airplane,Coleman Berra,174.96,125.46,W
+2023,8,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,April Showers Bring Zay Flowers,Tyler Edenfield,145.68,147.28,L
+2023,9,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,TyReek and Destroy,zach edenfield,175.0,169.38,W
+2023,10,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,Draft Wasn't Purdy,Billy Crowder,179.66,193.46,L
+2023,11,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,Sp1c3y Brown Mostert,Kip Hoppe,136.8,129.1,W
+2023,12,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,"1 for the $, Tua for the Show",Evan Layton,208.64,146.94,W
+2023,13,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,The Mannschaft,Ryan Levick,191.3,158.62,W
+2023,14,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,Strawberry Zaiquiri,Matthew Fouch,146.68,216.64,L
+2023,15,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,181.18,181.18,U
+2023,16,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,LA Jefferson Airplane,Coleman Berra,129.64,172.04,L
+2023,17,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,Strawberry Zaiquiri,Matthew Fouch,132.56,175.22,L
+2023,1,The Mannschaft,Ryan Levick,LA Jefferson Airplane,Coleman Berra,97.16,179.58,L
+2023,2,The Mannschaft,Ryan Levick,"1 for the $, Tua for the Show",Evan Layton,153.12,140.42,W
+2023,3,The Mannschaft,Ryan Levick,April Showers Bring Zay Flowers,Tyler Edenfield,168.9,163.42,W
+2023,4,The Mannschaft,Ryan Levick,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,80.52,105.56,L
+2023,5,The Mannschaft,Ryan Levick,TyReek and Destroy,zach edenfield,217.08,190.84,W
+2023,6,The Mannschaft,Ryan Levick,Strawberry Zaiquiri,Matthew Fouch,138.36,162.56,L
+2023,7,The Mannschaft,Ryan Levick,Draft Wasn't Purdy,Billy Crowder,119.92,95.54,W
+2023,8,The Mannschaft,Ryan Levick,It Saquon to Knowuon,Chas Hoppe,163.18,164.32,L
+2023,9,The Mannschaft,Ryan Levick,Sp1c3y Brown Mostert,Kip Hoppe,123.32,165.9,L
+2023,10,The Mannschaft,Ryan Levick,LA Jefferson Airplane,Coleman Berra,148.64,182.28,L
+2023,11,The Mannschaft,Ryan Levick,"1 for the $, Tua for the Show",Evan Layton,122.12,165.24,L
+2023,12,The Mannschaft,Ryan Levick,April Showers Bring Zay Flowers,Tyler Edenfield,108.0,154.94,L
+2023,13,The Mannschaft,Ryan Levick,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,158.62,191.3,L
+2023,14,The Mannschaft,Ryan Levick,TyReek and Destroy,zach edenfield,161.68,146.28,W
+2023,15,The Mannschaft,Ryan Levick,Draft Wasn't Purdy,Billy Crowder,146.62,166.08,L
+2023,16,The Mannschaft,Ryan Levick,Sp1c3y Brown Mostert,Kip Hoppe,147.48,174.38,L
+2023,17,The Mannschaft,Ryan Levick,Sp1c3y Brown Mostert,Kip Hoppe,284.02,336.66,L
+2023,1,April Showers Bring Zay Flowers,Tyler Edenfield,It Saquon to Knowuon,Chas Hoppe,134.94,127.4,W
+2023,2,April Showers Bring Zay Flowers,Tyler Edenfield,LA Jefferson Airplane,Coleman Berra,187.1,160.7,W
+2023,3,April Showers Bring Zay Flowers,Tyler Edenfield,The Mannschaft,Ryan Levick,163.42,168.9,L
+2023,4,April Showers Bring Zay Flowers,Tyler Edenfield,TyReek and Destroy,zach edenfield,172.66,144.26,W
+2023,5,April Showers Bring Zay Flowers,Tyler Edenfield,Draft Wasn't Purdy,Billy Crowder,120.5,155.66,L
+2023,6,April Showers Bring Zay Flowers,Tyler Edenfield,Sp1c3y Brown Mostert,Kip Hoppe,110.98,147.38,L
+2023,7,April Showers Bring Zay Flowers,Tyler Edenfield,"1 for the $, Tua for the Show",Evan Layton,178.54,146.48,W
+2023,8,April Showers Bring Zay Flowers,Tyler Edenfield,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,147.28,145.68,W
+2023,9,April Showers Bring Zay Flowers,Tyler Edenfield,Strawberry Zaiquiri,Matthew Fouch,109.48,114.46,L
+2023,10,April Showers Bring Zay Flowers,Tyler Edenfield,It Saquon to Knowuon,Chas Hoppe,143.66,134.02,W
+2023,11,April Showers Bring Zay Flowers,Tyler Edenfield,LA Jefferson Airplane,Coleman Berra,154.3,144.76,W
+2023,12,April Showers Bring Zay Flowers,Tyler Edenfield,The Mannschaft,Ryan Levick,154.94,108.0,W
+2023,13,April Showers Bring Zay Flowers,Tyler Edenfield,TyReek and Destroy,zach edenfield,136.5,148.0,L
+2023,14,April Showers Bring Zay Flowers,Tyler Edenfield,Draft Wasn't Purdy,Billy Crowder,115.28,108.34,W
+2023,15,April Showers Bring Zay Flowers,Tyler Edenfield,"1 for the $, Tua for the Show",Evan Layton,131.76,213.42,L
+2023,16,April Showers Bring Zay Flowers,Tyler Edenfield,It Saquon to Knowuon,Chas Hoppe,168.3,142.46,W
+2023,17,April Showers Bring Zay Flowers,Tyler Edenfield,Draft Wasn't Purdy,Billy Crowder,175.26,141.36,W
+2023,1,"1 for the $, Tua for the Show",Evan Layton,Sp1c3y Brown Mostert,Kip Hoppe,143.3,141.94,W
+2023,2,"1 for the $, Tua for the Show",Evan Layton,The Mannschaft,Ryan Levick,140.42,153.12,L
+2023,3,"1 for the $, Tua for the Show",Evan Layton,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,149.2,151.82,L
+2023,4,"1 for the $, Tua for the Show",Evan Layton,Strawberry Zaiquiri,Matthew Fouch,173.02,161.86,W
+2023,5,"1 for the $, Tua for the Show",Evan Layton,It Saquon to Knowuon,Chas Hoppe,115.66,187.44,L
+2023,6,"1 for the $, Tua for the Show",Evan Layton,LA Jefferson Airplane,Coleman Berra,136.9,142.72,L
+2023,7,"1 for the $, Tua for the Show",Evan Layton,April Showers Bring Zay Flowers,Tyler Edenfield,146.48,178.54,L
+2023,8,"1 for the $, Tua for the Show",Evan Layton,TyReek and Destroy,zach edenfield,225.58,157.84,W
+2023,9,"1 for the $, Tua for the Show",Evan Layton,Draft Wasn't Purdy,Billy Crowder,153.44,108.46,W
+2023,10,"1 for the $, Tua for the Show",Evan Layton,Sp1c3y Brown Mostert,Kip Hoppe,183.12,126.94,W
+2023,11,"1 for the $, Tua for the Show",Evan Layton,The Mannschaft,Ryan Levick,165.24,122.12,W
+2023,12,"1 for the $, Tua for the Show",Evan Layton,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,146.94,208.64,L
+2023,13,"1 for the $, Tua for the Show",Evan Layton,Strawberry Zaiquiri,Matthew Fouch,145.4,157.66,L
+2023,14,"1 for the $, Tua for the Show",Evan Layton,It Saquon to Knowuon,Chas Hoppe,146.08,121.94,W
+2023,15,"1 for the $, Tua for the Show",Evan Layton,April Showers Bring Zay Flowers,Tyler Edenfield,213.42,131.76,W
+2023,16,"1 for the $, Tua for the Show",Evan Layton,Strawberry Zaiquiri,Matthew Fouch,179.9,126.02,W
+2023,17,"1 for the $, Tua for the Show",Evan Layton,LA Jefferson Airplane,Coleman Berra,178.88,153.66,W
+2023,1,Draft Wasn't Purdy,Billy Crowder,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,119.7,130.1,L
+2023,2,Draft Wasn't Purdy,Billy Crowder,Strawberry Zaiquiri,Matthew Fouch,155.52,164.28,L
+2023,3,Draft Wasn't Purdy,Billy Crowder,It Saquon to Knowuon,Chas Hoppe,144.82,210.24,L
+2023,4,Draft Wasn't Purdy,Billy Crowder,LA Jefferson Airplane,Coleman Berra,162.08,204.82,L
+2023,5,Draft Wasn't Purdy,Billy Crowder,April Showers Bring Zay Flowers,Tyler Edenfield,155.66,120.5,W
+2023,6,Draft Wasn't Purdy,Billy Crowder,TyReek and Destroy,zach edenfield,120.78,170.7,L
+2023,7,Draft Wasn't Purdy,Billy Crowder,The Mannschaft,Ryan Levick,95.54,119.92,L
+2023,8,Draft Wasn't Purdy,Billy Crowder,Sp1c3y Brown Mostert,Kip Hoppe,144.58,186.74,L
+2023,9,Draft Wasn't Purdy,Billy Crowder,"1 for the $, Tua for the Show",Evan Layton,108.46,153.44,L
+2023,10,Draft Wasn't Purdy,Billy Crowder,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,193.46,179.66,W
+2023,11,Draft Wasn't Purdy,Billy Crowder,Strawberry Zaiquiri,Matthew Fouch,162.86,142.6,W
+2023,12,Draft Wasn't Purdy,Billy Crowder,It Saquon to Knowuon,Chas Hoppe,147.76,145.4,W
+2023,13,Draft Wasn't Purdy,Billy Crowder,LA Jefferson Airplane,Coleman Berra,188.7,132.84,W
+2023,14,Draft Wasn't Purdy,Billy Crowder,April Showers Bring Zay Flowers,Tyler Edenfield,108.34,115.28,L
+2023,15,Draft Wasn't Purdy,Billy Crowder,The Mannschaft,Ryan Levick,166.08,146.62,W
+2023,16,Draft Wasn't Purdy,Billy Crowder,TyReek and Destroy,zach edenfield,141.64,111.1,W
+2023,17,Draft Wasn't Purdy,Billy Crowder,April Showers Bring Zay Flowers,Tyler Edenfield,141.36,175.26,L
+2023,1,LA Jefferson Airplane,Coleman Berra,The Mannschaft,Ryan Levick,179.58,97.16,W
+2023,2,LA Jefferson Airplane,Coleman Berra,April Showers Bring Zay Flowers,Tyler Edenfield,160.7,187.1,L
+2023,3,LA Jefferson Airplane,Coleman Berra,TyReek and Destroy,zach edenfield,197.52,145.38,W
+2023,4,LA Jefferson Airplane,Coleman Berra,Draft Wasn't Purdy,Billy Crowder,204.82,162.08,W
+2023,5,LA Jefferson Airplane,Coleman Berra,Sp1c3y Brown Mostert,Kip Hoppe,136.58,135.98,W
+2023,6,LA Jefferson Airplane,Coleman Berra,"1 for the $, Tua for the Show",Evan Layton,142.72,136.9,W
+2023,7,LA Jefferson Airplane,Coleman Berra,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,125.46,174.96,L
+2023,8,LA Jefferson Airplane,Coleman Berra,Strawberry Zaiquiri,Matthew Fouch,124.68,131.78,L
+2023,9,LA Jefferson Airplane,Coleman Berra,It Saquon to Knowuon,Chas Hoppe,129.4,126.42,W
+2023,10,LA Jefferson Airplane,Coleman Berra,The Mannschaft,Ryan Levick,182.28,148.64,W
+2023,11,LA Jefferson Airplane,Coleman Berra,April Showers Bring Zay Flowers,Tyler Edenfield,144.76,154.3,L
+2023,12,LA Jefferson Airplane,Coleman Berra,TyReek and Destroy,zach edenfield,202.12,161.02,W
+2023,13,LA Jefferson Airplane,Coleman Berra,Draft Wasn't Purdy,Billy Crowder,132.84,188.7,L
+2023,14,LA Jefferson Airplane,Coleman Berra,Sp1c3y Brown Mostert,Kip Hoppe,122.98,164.4,L
+2023,15,LA Jefferson Airplane,Coleman Berra,TyReek and Destroy,zach edenfield,154.1,115.38,W
+2023,16,LA Jefferson Airplane,Coleman Berra,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,172.04,129.64,W
+2023,17,LA Jefferson Airplane,Coleman Berra,"1 for the $, Tua for the Show",Evan Layton,153.66,178.88,L
+2023,1,Strawberry Zaiquiri,Matthew Fouch,TyReek and Destroy,zach edenfield,141.76,129.2,W
+2023,2,Strawberry Zaiquiri,Matthew Fouch,Draft Wasn't Purdy,Billy Crowder,164.28,155.52,W
+2023,3,Strawberry Zaiquiri,Matthew Fouch,Sp1c3y Brown Mostert,Kip Hoppe,164.64,169.92,L
+2023,4,Strawberry Zaiquiri,Matthew Fouch,"1 for the $, Tua for the Show",Evan Layton,161.86,173.02,L
+2023,5,Strawberry Zaiquiri,Matthew Fouch,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,144.1,124.32,W
+2023,6,Strawberry Zaiquiri,Matthew Fouch,The Mannschaft,Ryan Levick,162.56,138.36,W
+2023,7,Strawberry Zaiquiri,Matthew Fouch,It Saquon to Knowuon,Chas Hoppe,140.8,131.02,W
+2023,8,Strawberry Zaiquiri,Matthew Fouch,LA Jefferson Airplane,Coleman Berra,131.78,124.68,W
+2023,9,Strawberry Zaiquiri,Matthew Fouch,April Showers Bring Zay Flowers,Tyler Edenfield,114.46,109.48,W
+2023,10,Strawberry Zaiquiri,Matthew Fouch,TyReek and Destroy,zach edenfield,91.9,140.6,L
+2023,11,Strawberry Zaiquiri,Matthew Fouch,Draft Wasn't Purdy,Billy Crowder,142.6,162.86,L
+2023,12,Strawberry Zaiquiri,Matthew Fouch,Sp1c3y Brown Mostert,Kip Hoppe,201.02,151.44,W
+2023,13,Strawberry Zaiquiri,Matthew Fouch,"1 for the $, Tua for the Show",Evan Layton,157.66,145.4,W
+2023,14,Strawberry Zaiquiri,Matthew Fouch,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,216.64,146.68,W
+2023,15,Strawberry Zaiquiri,Matthew Fouch,Strawberry Zaiquiri,Matthew Fouch,145.24,145.24,U
+2023,16,Strawberry Zaiquiri,Matthew Fouch,"1 for the $, Tua for the Show",Evan Layton,126.02,179.9,L
+2023,17,Strawberry Zaiquiri,Matthew Fouch,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,175.22,132.56,W
+2023,1,TyReek and Destroy,zach edenfield,Strawberry Zaiquiri,Matthew Fouch,129.2,141.76,L
+2023,2,TyReek and Destroy,zach edenfield,It Saquon to Knowuon,Chas Hoppe,162.64,157.3,W
+2023,3,TyReek and Destroy,zach edenfield,LA Jefferson Airplane,Coleman Berra,145.38,197.52,L
+2023,4,TyReek and Destroy,zach edenfield,April Showers Bring Zay Flowers,Tyler Edenfield,144.26,172.66,L
+2023,5,TyReek and Destroy,zach edenfield,The Mannschaft,Ryan Levick,190.84,217.08,L
+2023,6,TyReek and Destroy,zach edenfield,Draft Wasn't Purdy,Billy Crowder,170.7,120.78,W
+2023,7,TyReek and Destroy,zach edenfield,Sp1c3y Brown Mostert,Kip Hoppe,160.34,113.62,W
+2023,8,TyReek and Destroy,zach edenfield,"1 for the $, Tua for the Show",Evan Layton,157.84,225.58,L
+2023,9,TyReek and Destroy,zach edenfield,Captain Cook + the Jolly Rodger,Jesse Wright / Crystal Wright,169.38,175.0,L
+2023,10,TyReek and Destroy,zach edenfield,Strawberry Zaiquiri,Matthew Fouch,140.6,91.9,W
+2023,11,TyReek and Destroy,zach edenfield,It Saquon to Knowuon,Chas Hoppe,138.3,169.5,L
+2023,12,TyReek and Destroy,zach edenfield,LA Jefferson Airplane,Coleman Berra,161.02,202.12,L
+2023,13,TyReek and Destroy,zach edenfield,April Showers Bring Zay Flowers,Tyler Edenfield,148.0,136.5,W
+2023,14,TyReek and Destroy,zach edenfield,The Mannschaft,Ryan Levick,146.28,161.68,L
+2023,15,TyReek and Destroy,zach edenfield,LA Jefferson Airplane,Coleman Berra,115.38,154.1,L
+2023,16,TyReek and Destroy,zach edenfield,Draft Wasn't Purdy,Billy Crowder,111.1,141.64,L
+2023,17,TyReek and Destroy,zach edenfield,It Saquon to Knowuon,Chas Hoppe,125.34,162.46,L
+2024,1,Going Worst to First (Pick),Kip Hoppe,TyReek and Destroy,zach edenfield,107.1,169.54,L
+2024,2,Going Worst to First (Pick),Kip Hoppe,Silence of the Lambs,Coleman Berra,149.22,130.26,W
+2024,3,Going Worst to First (Pick),Kip Hoppe,The Sun God Squad,Evan Layton,118.16,147.96,L
+2024,4,Going Worst to First (Pick),Kip Hoppe,Strawberry Zaiquiri,Matthew Fouch,135.52,152.18,L
+2024,5,Going Worst to First (Pick),Kip Hoppe,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,192.82,145.88,W
+2024,6,Going Worst to First (Pick),Kip Hoppe,The Mannschaft,Ryan Levick,100.28,154.7,L
+2024,7,Going Worst to First (Pick),Kip Hoppe,Free For Allen,Tyler Edenfield,136.84,125.96,W
+2024,8,Going Worst to First (Pick),Kip Hoppe,Nico Please,Billy Crowder,134.14,145.92,L
+2024,9,Going Worst to First (Pick),Kip Hoppe,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,156.96,160.0,L
+2024,10,Going Worst to First (Pick),Kip Hoppe,Free For Allen,Tyler Edenfield,176.14,81.38,W
+2024,11,Going Worst to First (Pick),Kip Hoppe,Nico Please,Billy Crowder,115.98,152.88,L
+2024,12,Going Worst to First (Pick),Kip Hoppe,The Sun God Squad,Evan Layton,163.58,117.7,W
+2024,13,Going Worst to First (Pick),Kip Hoppe,Gunnin' for that #1 pick,Chas Hoppe,151.98,146.06,W
+2024,14,Going Worst to First (Pick),Kip Hoppe,Silence of the Lambs,Coleman Berra,153.22,226.54,L
+2024,15,Going Worst to First (Pick),Kip Hoppe,Nico Please,Billy Crowder,213.06,120.36,W
+2024,16,Going Worst to First (Pick),Kip Hoppe,Silence of the Lambs,Coleman Berra,178.96,153.82,W
+2024,17,Going Worst to First (Pick),Kip Hoppe,Gunnin' for that #1 pick,Chas Hoppe,155.56,138.06,W
+2024,1,Gunnin' for that #1 pick,Chas Hoppe,Nico Please,Billy Crowder,110.52,167.9,L
+2024,2,Gunnin' for that #1 pick,Chas Hoppe,TyReek and Destroy,zach edenfield,135.78,142.68,L
+2024,3,Gunnin' for that #1 pick,Chas Hoppe,Silence of the Lambs,Coleman Berra,176.46,181.22,L
+2024,4,Gunnin' for that #1 pick,Chas Hoppe,The Sun God Squad,Evan Layton,134.28,124.76,W
+2024,5,Gunnin' for that #1 pick,Chas Hoppe,Strawberry Zaiquiri,Matthew Fouch,185.72,161.8,W
+2024,6,Gunnin' for that #1 pick,Chas Hoppe,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,195.56,128.82,W
+2024,7,Gunnin' for that #1 pick,Chas Hoppe,The Mannschaft,Ryan Levick,148.46,110.54,W
+2024,8,Gunnin' for that #1 pick,Chas Hoppe,Free For Allen,Tyler Edenfield,123.18,132.92,L
+2024,9,Gunnin' for that #1 pick,Chas Hoppe,The Mannschaft,Ryan Levick,151.08,201.92,L
+2024,10,Gunnin' for that #1 pick,Chas Hoppe,Silence of the Lambs,Coleman Berra,161.24,140.62,W
+2024,11,Gunnin' for that #1 pick,Chas Hoppe,The Sun God Squad,Evan Layton,166.88,209.82,L
+2024,12,Gunnin' for that #1 pick,Chas Hoppe,TyReek and Destroy,zach edenfield,132.52,144.52,L
+2024,13,Gunnin' for that #1 pick,Chas Hoppe,Going Worst to First (Pick),Kip Hoppe,146.06,151.98,L
+2024,14,Gunnin' for that #1 pick,Chas Hoppe,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,197.24,147.32,W
+2024,15,Gunnin' for that #1 pick,Chas Hoppe,The Sun God Squad,Evan Layton,120.58,179.74,L
+2024,16,Gunnin' for that #1 pick,Chas Hoppe,Free For Allen,Tyler Edenfield,200.3,181.22,W
+2024,17,Gunnin' for that #1 pick,Chas Hoppe,Going Worst to First (Pick),Kip Hoppe,138.06,155.56,L
+2024,1,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,Strawberry Zaiquiri,Matthew Fouch,184.42,178.46,W
+2024,2,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,Nico Please,Billy Crowder,169.52,202.72,L
+2024,3,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,The Mannschaft,Ryan Levick,167.3,133.44,W
+2024,4,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,Free For Allen,Tyler Edenfield,148.02,135.0,W
+2024,5,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,Going Worst to First (Pick),Kip Hoppe,145.88,192.82,L
+2024,6,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,Gunnin' for that #1 pick,Chas Hoppe,128.82,195.56,L
+2024,7,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,TyReek and Destroy,zach edenfield,137.12,84.0,W
+2024,8,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,Silence of the Lambs,Coleman Berra,175.12,212.58,L
+2024,9,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,Going Worst to First (Pick),Kip Hoppe,160.0,156.96,W
+2024,10,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,TyReek and Destroy,zach edenfield,156.24,102.9,W
+2024,11,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,Free For Allen,Tyler Edenfield,182.9,150.86,W
+2024,12,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,Silence of the Lambs,Coleman Berra,133.46,137.84,L
+2024,13,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,The Sun God Squad,Evan Layton,223.76,144.84,W
+2024,14,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,Gunnin' for that #1 pick,Chas Hoppe,147.32,197.24,L
+2024,15,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,162.52,162.52,U
+2024,16,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,The Sun God Squad,Evan Layton,170.16,179.82,L
+2024,17,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,TyReek and Destroy,zach edenfield,170.76,181.64,L
+2024,1,The Mannschaft,Ryan Levick,The Sun God Squad,Evan Layton,153.32,143.02,W
+2024,2,The Mannschaft,Ryan Levick,Strawberry Zaiquiri,Matthew Fouch,162.62,92.14,W
+2024,3,The Mannschaft,Ryan Levick,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,133.44,167.3,L
+2024,4,The Mannschaft,Ryan Levick,Nico Please,Billy Crowder,142.14,171.46,L
+2024,5,The Mannschaft,Ryan Levick,Free For Allen,Tyler Edenfield,135.84,167.38,L
+2024,6,The Mannschaft,Ryan Levick,Going Worst to First (Pick),Kip Hoppe,154.7,100.28,W
+2024,7,The Mannschaft,Ryan Levick,Gunnin' for that #1 pick,Chas Hoppe,110.54,148.46,L
+2024,8,The Mannschaft,Ryan Levick,TyReek and Destroy,zach edenfield,181.52,187.9,L
+2024,9,The Mannschaft,Ryan Levick,Gunnin' for that #1 pick,Chas Hoppe,201.92,151.08,W
+2024,10,The Mannschaft,Ryan Levick,Strawberry Zaiquiri,Matthew Fouch,150.68,165.84,L
+2024,11,The Mannschaft,Ryan Levick,TyReek and Destroy,zach edenfield,119.56,164.44,L
+2024,12,The Mannschaft,Ryan Levick,Nico Please,Billy Crowder,143.92,140.62,W
+2024,13,The Mannschaft,Ryan Levick,Silence of the Lambs,Coleman Berra,148.58,152.46,L
+2024,14,The Mannschaft,Ryan Levick,Free For Allen,Tyler Edenfield,134.82,167.48,L
+2024,15,The Mannschaft,Ryan Levick,Free For Allen,Tyler Edenfield,180.62,189.92,L
+2024,16,The Mannschaft,Ryan Levick,Nico Please,Billy Crowder,171.94,135.4,W
+2024,17,The Mannschaft,Ryan Levick,Nico Please,Billy Crowder,352.66,230.42,W
+2024,1,Free For Allen,Tyler Edenfield,Silence of the Lambs,Coleman Berra,136.64,105.16,W
+2024,2,Free For Allen,Tyler Edenfield,The Sun God Squad,Evan Layton,163.06,158.92,W
+2024,3,Free For Allen,Tyler Edenfield,Strawberry Zaiquiri,Matthew Fouch,114.32,155.88,L
+2024,4,Free For Allen,Tyler Edenfield,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,135.0,148.02,L
+2024,5,Free For Allen,Tyler Edenfield,The Mannschaft,Ryan Levick,167.38,135.84,W
+2024,6,Free For Allen,Tyler Edenfield,Nico Please,Billy Crowder,161.88,130.44,W
+2024,7,Free For Allen,Tyler Edenfield,Going Worst to First (Pick),Kip Hoppe,125.96,136.84,L
+2024,8,Free For Allen,Tyler Edenfield,Gunnin' for that #1 pick,Chas Hoppe,132.92,123.18,W
+2024,9,Free For Allen,Tyler Edenfield,Nico Please,Billy Crowder,157.04,165.62,L
+2024,10,Free For Allen,Tyler Edenfield,Going Worst to First (Pick),Kip Hoppe,81.38,176.14,L
+2024,11,Free For Allen,Tyler Edenfield,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,150.86,182.9,L
+2024,12,Free For Allen,Tyler Edenfield,Strawberry Zaiquiri,Matthew Fouch,150.88,189.04,L
+2024,13,Free For Allen,Tyler Edenfield,TyReek and Destroy,zach edenfield,159.3,186.16,L
+2024,14,Free For Allen,Tyler Edenfield,The Mannschaft,Ryan Levick,167.48,134.82,W
+2024,15,Free For Allen,Tyler Edenfield,The Mannschaft,Ryan Levick,189.92,180.62,W
+2024,16,Free For Allen,Tyler Edenfield,Gunnin' for that #1 pick,Chas Hoppe,181.22,200.3,L
+2024,17,Free For Allen,Tyler Edenfield,Silence of the Lambs,Coleman Berra,170.68,118.88,W
+2024,1,The Sun God Squad,Evan Layton,The Mannschaft,Ryan Levick,143.02,153.32,L
+2024,2,The Sun God Squad,Evan Layton,Free For Allen,Tyler Edenfield,158.92,163.06,L
+2024,3,The Sun God Squad,Evan Layton,Going Worst to First (Pick),Kip Hoppe,147.96,118.16,W
+2024,4,The Sun God Squad,Evan Layton,Gunnin' for that #1 pick,Chas Hoppe,124.76,134.28,L
+2024,5,The Sun God Squad,Evan Layton,TyReek and Destroy,zach edenfield,147.98,147.02,W
+2024,6,The Sun God Squad,Evan Layton,Silence of the Lambs,Coleman Berra,176.44,167.7,W
+2024,7,The Sun God Squad,Evan Layton,Nico Please,Billy Crowder,185.48,146.84,W
+2024,8,The Sun God Squad,Evan Layton,Strawberry Zaiquiri,Matthew Fouch,130.08,166.28,L
+2024,9,The Sun God Squad,Evan Layton,Silence of the Lambs,Coleman Berra,157.0,127.1,W
+2024,10,The Sun God Squad,Evan Layton,Nico Please,Billy Crowder,170.98,99.22,W
+2024,11,The Sun God Squad,Evan Layton,Gunnin' for that #1 pick,Chas Hoppe,209.82,166.88,W
+2024,12,The Sun God Squad,Evan Layton,Going Worst to First (Pick),Kip Hoppe,117.7,163.58,L
+2024,13,The Sun God Squad,Evan Layton,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,144.84,223.76,L
+2024,14,The Sun God Squad,Evan Layton,Strawberry Zaiquiri,Matthew Fouch,169.88,143.14,W
+2024,15,The Sun God Squad,Evan Layton,Gunnin' for that #1 pick,Chas Hoppe,179.74,120.58,W
+2024,16,The Sun God Squad,Evan Layton,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,179.82,170.16,W
+2024,17,The Sun God Squad,Evan Layton,Strawberry Zaiquiri,Matthew Fouch,160.42,165.94,L
+2024,1,Nico Please,Billy Crowder,Gunnin' for that #1 pick,Chas Hoppe,167.9,110.52,W
+2024,2,Nico Please,Billy Crowder,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,202.72,169.52,W
+2024,3,Nico Please,Billy Crowder,TyReek and Destroy,zach edenfield,111.16,134.34,L
+2024,4,Nico Please,Billy Crowder,The Mannschaft,Ryan Levick,171.46,142.14,W
+2024,5,Nico Please,Billy Crowder,Silence of the Lambs,Coleman Berra,143.92,124.44,W
+2024,6,Nico Please,Billy Crowder,Free For Allen,Tyler Edenfield,130.44,161.88,L
+2024,7,Nico Please,Billy Crowder,The Sun God Squad,Evan Layton,146.84,185.48,L
+2024,8,Nico Please,Billy Crowder,Going Worst to First (Pick),Kip Hoppe,145.92,134.14,W
+2024,9,Nico Please,Billy Crowder,Free For Allen,Tyler Edenfield,165.62,157.04,W
+2024,10,Nico Please,Billy Crowder,The Sun God Squad,Evan Layton,99.22,170.98,L
+2024,11,Nico Please,Billy Crowder,Going Worst to First (Pick),Kip Hoppe,152.88,115.98,W
+2024,12,Nico Please,Billy Crowder,The Mannschaft,Ryan Levick,140.62,143.92,L
+2024,13,Nico Please,Billy Crowder,Strawberry Zaiquiri,Matthew Fouch,137.56,140.84,L
+2024,14,Nico Please,Billy Crowder,TyReek and Destroy,zach edenfield,132.04,138.46,L
+2024,15,Nico Please,Billy Crowder,Going Worst to First (Pick),Kip Hoppe,120.36,213.06,L
+2024,16,Nico Please,Billy Crowder,The Mannschaft,Ryan Levick,135.4,171.94,L
+2024,17,Nico Please,Billy Crowder,The Mannschaft,Ryan Levick,230.42,352.66,L
+2024,1,Silence of the Lambs,Coleman Berra,Free For Allen,Tyler Edenfield,105.16,136.64,L
+2024,2,Silence of the Lambs,Coleman Berra,Going Worst to First (Pick),Kip Hoppe,130.26,149.22,L
+2024,3,Silence of the Lambs,Coleman Berra,Gunnin' for that #1 pick,Chas Hoppe,181.22,176.46,W
+2024,4,Silence of the Lambs,Coleman Berra,TyReek and Destroy,zach edenfield,156.66,143.98,W
+2024,5,Silence of the Lambs,Coleman Berra,Nico Please,Billy Crowder,124.44,143.92,L
+2024,6,Silence of the Lambs,Coleman Berra,The Sun God Squad,Evan Layton,167.7,176.44,L
+2024,7,Silence of the Lambs,Coleman Berra,Strawberry Zaiquiri,Matthew Fouch,128.24,168.62,L
+2024,8,Silence of the Lambs,Coleman Berra,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,212.58,175.12,W
+2024,9,Silence of the Lambs,Coleman Berra,The Sun God Squad,Evan Layton,127.1,157.0,L
+2024,10,Silence of the Lambs,Coleman Berra,Gunnin' for that #1 pick,Chas Hoppe,140.62,161.24,L
+2024,11,Silence of the Lambs,Coleman Berra,Strawberry Zaiquiri,Matthew Fouch,181.48,135.84,W
+2024,12,Silence of the Lambs,Coleman Berra,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,137.84,133.46,W
+2024,13,Silence of the Lambs,Coleman Berra,The Mannschaft,Ryan Levick,152.46,148.58,W
+2024,14,Silence of the Lambs,Coleman Berra,Going Worst to First (Pick),Kip Hoppe,226.54,153.22,W
+2024,15,Silence of the Lambs,Coleman Berra,TyReek and Destroy,zach edenfield,117.42,150.04,L
+2024,16,Silence of the Lambs,Coleman Berra,Going Worst to First (Pick),Kip Hoppe,153.82,178.96,L
+2024,17,Silence of the Lambs,Coleman Berra,Free For Allen,Tyler Edenfield,118.88,170.68,L
+2024,1,Strawberry Zaiquiri,Matthew Fouch,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,178.46,184.42,L
+2024,2,Strawberry Zaiquiri,Matthew Fouch,The Mannschaft,Ryan Levick,92.14,162.62,L
+2024,3,Strawberry Zaiquiri,Matthew Fouch,Free For Allen,Tyler Edenfield,155.88,114.32,W
+2024,4,Strawberry Zaiquiri,Matthew Fouch,Going Worst to First (Pick),Kip Hoppe,152.18,135.52,W
+2024,5,Strawberry Zaiquiri,Matthew Fouch,Gunnin' for that #1 pick,Chas Hoppe,161.8,185.72,L
+2024,6,Strawberry Zaiquiri,Matthew Fouch,TyReek and Destroy,zach edenfield,179.16,160.06,W
+2024,7,Strawberry Zaiquiri,Matthew Fouch,Silence of the Lambs,Coleman Berra,168.62,128.24,W
+2024,8,Strawberry Zaiquiri,Matthew Fouch,The Sun God Squad,Evan Layton,166.28,130.08,W
+2024,9,Strawberry Zaiquiri,Matthew Fouch,TyReek and Destroy,zach edenfield,181.26,126.28,W
+2024,10,Strawberry Zaiquiri,Matthew Fouch,The Mannschaft,Ryan Levick,165.84,150.68,W
+2024,11,Strawberry Zaiquiri,Matthew Fouch,Silence of the Lambs,Coleman Berra,135.84,181.48,L
+2024,12,Strawberry Zaiquiri,Matthew Fouch,Free For Allen,Tyler Edenfield,189.04,150.88,W
+2024,13,Strawberry Zaiquiri,Matthew Fouch,Nico Please,Billy Crowder,140.84,137.56,W
+2024,14,Strawberry Zaiquiri,Matthew Fouch,The Sun God Squad,Evan Layton,143.14,169.88,L
+2024,15,Strawberry Zaiquiri,Matthew Fouch,Strawberry Zaiquiri,Matthew Fouch,181.06,181.06,U
+2024,16,Strawberry Zaiquiri,Matthew Fouch,TyReek and Destroy,zach edenfield,172.86,165.52,W
+2024,17,Strawberry Zaiquiri,Matthew Fouch,The Sun God Squad,Evan Layton,165.94,160.42,W
+2024,1,TyReek and Destroy,zach edenfield,Going Worst to First (Pick),Kip Hoppe,169.54,107.1,W
+2024,2,TyReek and Destroy,zach edenfield,Gunnin' for that #1 pick,Chas Hoppe,142.68,135.78,W
+2024,3,TyReek and Destroy,zach edenfield,Nico Please,Billy Crowder,134.34,111.16,W
+2024,4,TyReek and Destroy,zach edenfield,Silence of the Lambs,Coleman Berra,143.98,156.66,L
+2024,5,TyReek and Destroy,zach edenfield,The Sun God Squad,Evan Layton,147.02,147.98,L
+2024,6,TyReek and Destroy,zach edenfield,Strawberry Zaiquiri,Matthew Fouch,160.06,179.16,L
+2024,7,TyReek and Destroy,zach edenfield,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,84.0,137.12,L
+2024,8,TyReek and Destroy,zach edenfield,The Mannschaft,Ryan Levick,187.9,181.52,W
+2024,9,TyReek and Destroy,zach edenfield,Strawberry Zaiquiri,Matthew Fouch,126.28,181.26,L
+2024,10,TyReek and Destroy,zach edenfield,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,102.9,156.24,L
+2024,11,TyReek and Destroy,zach edenfield,The Mannschaft,Ryan Levick,164.44,119.56,W
+2024,12,TyReek and Destroy,zach edenfield,Gunnin' for that #1 pick,Chas Hoppe,144.52,132.52,W
+2024,13,TyReek and Destroy,zach edenfield,Free For Allen,Tyler Edenfield,186.16,159.3,W
+2024,14,TyReek and Destroy,zach edenfield,Nico Please,Billy Crowder,138.46,132.04,W
+2024,15,TyReek and Destroy,zach edenfield,Silence of the Lambs,Coleman Berra,150.04,117.42,W
+2024,16,TyReek and Destroy,zach edenfield,Strawberry Zaiquiri,Matthew Fouch,165.52,172.86,L
+2024,17,TyReek and Destroy,zach edenfield,Good Of-Fences Make Good Nabers,Jesse Wright / Crystal Wright,181.64,170.76,W
+2025,1,Going First Pick to First Pick,Kip Hoppe,The Gritty Gang,Billy Crowder,156.94,119.28,W
+2025,2,Going First Pick to First Pick,Kip Hoppe,Naber-hood Brock Party,Jesse Wright / Crystal Wright,183.08,163.5,W
+2025,3,Going First Pick to First Pick,Kip Hoppe,Hall And G.O.A.T.S.,Tyler Edenfield,115.96,137.14,L
+2025,4,Going First Pick to First Pick,Kip Hoppe,The Mannschaft,Ryan Levick,127.32,148.94,L
+2025,5,Going First Pick to First Pick,Kip Hoppe,PK 12 The Puka and Kyren Show,Coleman Berra,148.44,180.9,L
+2025,6,Going First Pick to First Pick,Kip Hoppe,Burrowito Bowl,zach edenfield,160.0,102.14,W
+2025,7,Going First Pick to First Pick,Kip Hoppe,The Check-Up Champ,Evan Layton,224.68,159.02,W
+2025,8,Going First Pick to First Pick,Kip Hoppe,Strawberry Zaiquiri,Matthew Fouch,177.4,142.44,W
+2025,9,Going First Pick to First Pick,Kip Hoppe,The Gritty Gang,Billy Crowder,200.54,152.3,W
+2025,10,Going First Pick to First Pick,Kip Hoppe,Naber-hood Brock Party,Jesse Wright / Crystal Wright,147.7,116.38,W
+2025,11,Going First Pick to First Pick,Kip Hoppe,Hall And G.O.A.T.S.,Tyler Edenfield,108.74,126.28,L
+2025,12,Going First Pick to First Pick,Kip Hoppe,The Mannschaft,Ryan Levick,169.54,122.18,W
+2025,13,Going First Pick to First Pick,Kip Hoppe,Ladd McKonkwo,Chas Hoppe,107.06,187.46,L
+2025,14,Going First Pick to First Pick,Kip Hoppe,PK 12 The Puka and Kyren Show,Coleman Berra,136.3,135.54,W
+2025,15,Going First Pick to First Pick,Kip Hoppe,The Check-Up Champ,Evan Layton,195.72,179.0,W
+2025,16,Going First Pick to First Pick,Kip Hoppe,The Gritty Gang,Billy Crowder,185.58,152.28,W
+2025,17,Going First Pick to First Pick,Kip Hoppe,PK 12 The Puka and Kyren Show,Coleman Berra,147.3,191.64,L
+2025,1,Ladd McKonkwo,Chas Hoppe,PK 12 The Puka and Kyren Show,Coleman Berra,139.7,170.9,L
+2025,2,Ladd McKonkwo,Chas Hoppe,The Gritty Gang,Billy Crowder,206.42,152.86,W
+2025,3,Ladd McKonkwo,Chas Hoppe,Burrowito Bowl,zach edenfield,144.86,114.48,W
+2025,4,Ladd McKonkwo,Chas Hoppe,Naber-hood Brock Party,Jesse Wright / Crystal Wright,192.18,130.84,W
+2025,5,Ladd McKonkwo,Chas Hoppe,The Check-Up Champ,Evan Layton,138.78,169.76,L
+2025,6,Ladd McKonkwo,Chas Hoppe,Hall And G.O.A.T.S.,Tyler Edenfield,189.38,144.42,W
+2025,7,Ladd McKonkwo,Chas Hoppe,Strawberry Zaiquiri,Matthew Fouch,191.3,187.1,W
+2025,8,Ladd McKonkwo,Chas Hoppe,The Mannschaft,Ryan Levick,180.48,158.92,W
+2025,9,Ladd McKonkwo,Chas Hoppe,PK 12 The Puka and Kyren Show,Coleman Berra,184.76,134.4,W
+2025,10,Ladd McKonkwo,Chas Hoppe,The Gritty Gang,Billy Crowder,177.2,140.58,W
+2025,11,Ladd McKonkwo,Chas Hoppe,Burrowito Bowl,zach edenfield,111.36,156.96,L
+2025,12,Ladd McKonkwo,Chas Hoppe,Naber-hood Brock Party,Jesse Wright / Crystal Wright,192.92,164.78,W
+2025,13,Ladd McKonkwo,Chas Hoppe,Going First Pick to First Pick,Kip Hoppe,187.46,107.06,W
+2025,14,Ladd McKonkwo,Chas Hoppe,The Check-Up Champ,Evan Layton,152.06,166.74,L
+2025,15,Ladd McKonkwo,Chas Hoppe,Ladd McKonkwo,Chas Hoppe,166.24,166.24,U
+2025,16,Ladd McKonkwo,Chas Hoppe,PK 12 The Puka and Kyren Show,Coleman Berra,106.98,168.14,L
+2025,17,Ladd McKonkwo,Chas Hoppe,The Gritty Gang,Billy Crowder,132.48,175.6,L
+2025,1,Naber-hood Brock Party,Jesse Wright / Crystal Wright,Strawberry Zaiquiri,Matthew Fouch,157.64,125.76,W
+2025,2,Naber-hood Brock Party,Jesse Wright / Crystal Wright,Going First Pick to First Pick,Kip Hoppe,163.5,183.08,L
+2025,3,Naber-hood Brock Party,Jesse Wright / Crystal Wright,The Gritty Gang,Billy Crowder,109.0,189.0,L
+2025,4,Naber-hood Brock Party,Jesse Wright / Crystal Wright,Ladd McKonkwo,Chas Hoppe,130.84,192.18,L
+2025,5,Naber-hood Brock Party,Jesse Wright / Crystal Wright,Hall And G.O.A.T.S.,Tyler Edenfield,122.5,171.7,L
+2025,6,Naber-hood Brock Party,Jesse Wright / Crystal Wright,The Mannschaft,Ryan Levick,103.24,160.88,L
+2025,7,Naber-hood Brock Party,Jesse Wright / Crystal Wright,PK 12 The Puka and Kyren Show,Coleman Berra,131.46,121.12,W
+2025,8,Naber-hood Brock Party,Jesse Wright / Crystal Wright,Burrowito Bowl,zach edenfield,144.74,121.56,W
+2025,9,Naber-hood Brock Party,Jesse Wright / Crystal Wright,Strawberry Zaiquiri,Matthew Fouch,168.54,120.48,W
+2025,10,Naber-hood Brock Party,Jesse Wright / Crystal Wright,Going First Pick to First Pick,Kip Hoppe,116.38,147.7,L
+2025,11,Naber-hood Brock Party,Jesse Wright / Crystal Wright,The Gritty Gang,Billy Crowder,108.22,176.18,L
+2025,12,Naber-hood Brock Party,Jesse Wright / Crystal Wright,Ladd McKonkwo,Chas Hoppe,164.78,192.92,L
+2025,13,Naber-hood Brock Party,Jesse Wright / Crystal Wright,The Check-Up Champ,Evan Layton,160.66,132.24,W
+2025,14,Naber-hood Brock Party,Jesse Wright / Crystal Wright,Hall And G.O.A.T.S.,Tyler Edenfield,133.18,150.48,L
+2025,15,Naber-hood Brock Party,Jesse Wright / Crystal Wright,Strawberry Zaiquiri,Matthew Fouch,171.32,162.94,W
+2025,16,Naber-hood Brock Party,Jesse Wright / Crystal Wright,The Mannschaft,Ryan Levick,176.8,138.06,W
+2025,17,Naber-hood Brock Party,Jesse Wright / Crystal Wright,The Check-Up Champ,Evan Layton,143.34,162.66,L
+2025,1,The Mannschaft,Ryan Levick,Burrowito Bowl,zach edenfield,148.56,115.24,W
+2025,2,The Mannschaft,Ryan Levick,The Check-Up Champ,Evan Layton,144.4,141.14,W
+2025,3,The Mannschaft,Ryan Levick,Strawberry Zaiquiri,Matthew Fouch,177.94,153.78,W
+2025,4,The Mannschaft,Ryan Levick,Going First Pick to First Pick,Kip Hoppe,148.94,127.32,W
+2025,5,The Mannschaft,Ryan Levick,The Gritty Gang,Billy Crowder,144.54,167.7,L
+2025,6,The Mannschaft,Ryan Levick,Naber-hood Brock Party,Jesse Wright / Crystal Wright,160.88,103.24,W
+2025,7,The Mannschaft,Ryan Levick,Hall And G.O.A.T.S.,Tyler Edenfield,179.02,141.62,W
+2025,8,The Mannschaft,Ryan Levick,Ladd McKonkwo,Chas Hoppe,158.92,180.48,L
+2025,9,The Mannschaft,Ryan Levick,Burrowito Bowl,zach edenfield,167.22,130.26,W
+2025,10,The Mannschaft,Ryan Levick,The Check-Up Champ,Evan Layton,177.24,131.02,W
+2025,11,The Mannschaft,Ryan Levick,Strawberry Zaiquiri,Matthew Fouch,146.7,165.32,L
+2025,12,The Mannschaft,Ryan Levick,Going First Pick to First Pick,Kip Hoppe,122.18,169.54,L
+2025,13,The Mannschaft,Ryan Levick,PK 12 The Puka and Kyren Show,Coleman Berra,126.38,133.06,L
+2025,14,The Mannschaft,Ryan Levick,The Gritty Gang,Billy Crowder,137.68,149.2,L
+2025,15,The Mannschaft,Ryan Levick,PK 12 The Puka and Kyren Show,Coleman Berra,128.54,212.86,L
+2025,16,The Mannschaft,Ryan Levick,Naber-hood Brock Party,Jesse Wright / Crystal Wright,138.06,176.8,L
+2025,17,The Mannschaft,Ryan Levick,Hall And G.O.A.T.S.,Tyler Edenfield,112.86,99.96,W
+2025,1,Hall And G.O.A.T.S.,Tyler Edenfield,The Check-Up Champ,Evan Layton,126.08,149.6,L
+2025,2,Hall And G.O.A.T.S.,Tyler Edenfield,Strawberry Zaiquiri,Matthew Fouch,138.22,142.22,L
+2025,3,Hall And G.O.A.T.S.,Tyler Edenfield,Going First Pick to First Pick,Kip Hoppe,137.14,115.96,W
+2025,4,Hall And G.O.A.T.S.,Tyler Edenfield,The Gritty Gang,Billy Crowder,149.26,174.16,L
+2025,5,Hall And G.O.A.T.S.,Tyler Edenfield,Naber-hood Brock Party,Jesse Wright / Crystal Wright,171.7,122.5,W
+2025,6,Hall And G.O.A.T.S.,Tyler Edenfield,Ladd McKonkwo,Chas Hoppe,144.42,189.38,L
+2025,7,Hall And G.O.A.T.S.,Tyler Edenfield,The Mannschaft,Ryan Levick,141.62,179.02,L
+2025,8,Hall And G.O.A.T.S.,Tyler Edenfield,PK 12 The Puka and Kyren Show,Coleman Berra,170.14,97.04,W
+2025,9,Hall And G.O.A.T.S.,Tyler Edenfield,The Check-Up Champ,Evan Layton,152.46,142.76,W
+2025,10,Hall And G.O.A.T.S.,Tyler Edenfield,Strawberry Zaiquiri,Matthew Fouch,153.66,165.22,L
+2025,11,Hall And G.O.A.T.S.,Tyler Edenfield,Going First Pick to First Pick,Kip Hoppe,126.28,108.74,W
+2025,12,Hall And G.O.A.T.S.,Tyler Edenfield,The Gritty Gang,Billy Crowder,136.88,163.88,L
+2025,13,Hall And G.O.A.T.S.,Tyler Edenfield,Burrowito Bowl,zach edenfield,159.66,131.92,W
+2025,14,Hall And G.O.A.T.S.,Tyler Edenfield,Naber-hood Brock Party,Jesse Wright / Crystal Wright,150.48,133.18,W
+2025,15,Hall And G.O.A.T.S.,Tyler Edenfield,Burrowito Bowl,zach edenfield,160.9,112.0,W
+2025,16,Hall And G.O.A.T.S.,Tyler Edenfield,The Check-Up Champ,Evan Layton,110.32,215.96,L
+2025,17,Hall And G.O.A.T.S.,Tyler Edenfield,The Mannschaft,Ryan Levick,99.96,112.86,L
+2025,1,The Check-Up Champ,Evan Layton,Hall And G.O.A.T.S.,Tyler Edenfield,149.6,126.08,W
+2025,2,The Check-Up Champ,Evan Layton,The Mannschaft,Ryan Levick,141.14,144.4,L
+2025,3,The Check-Up Champ,Evan Layton,PK 12 The Puka and Kyren Show,Coleman Berra,158.0,150.28,W
+2025,4,The Check-Up Champ,Evan Layton,Burrowito Bowl,zach edenfield,183.68,158.66,W
+2025,5,The Check-Up Champ,Evan Layton,Ladd McKonkwo,Chas Hoppe,169.76,138.78,W
+2025,6,The Check-Up Champ,Evan Layton,Strawberry Zaiquiri,Matthew Fouch,170.96,126.14,W
+2025,7,The Check-Up Champ,Evan Layton,Going First Pick to First Pick,Kip Hoppe,159.02,224.68,L
+2025,8,The Check-Up Champ,Evan Layton,The Gritty Gang,Billy Crowder,162.24,114.56,W
+2025,9,The Check-Up Champ,Evan Layton,Hall And G.O.A.T.S.,Tyler Edenfield,142.76,152.46,L
+2025,10,The Check-Up Champ,Evan Layton,The Mannschaft,Ryan Levick,131.02,177.24,L
+2025,11,The Check-Up Champ,Evan Layton,PK 12 The Puka and Kyren Show,Coleman Berra,128.84,162.02,L
+2025,12,The Check-Up Champ,Evan Layton,Burrowito Bowl,zach edenfield,141.3,109.14,W
+2025,13,The Check-Up Champ,Evan Layton,Naber-hood Brock Party,Jesse Wright / Crystal Wright,132.24,160.66,L
+2025,14,The Check-Up Champ,Evan Layton,Ladd McKonkwo,Chas Hoppe,166.74,152.06,W
+2025,15,The Check-Up Champ,Evan Layton,Going First Pick to First Pick,Kip Hoppe,179.0,195.72,L
+2025,16,The Check-Up Champ,Evan Layton,Hall And G.O.A.T.S.,Tyler Edenfield,215.96,110.32,W
+2025,17,The Check-Up Champ,Evan Layton,Naber-hood Brock Party,Jesse Wright / Crystal Wright,162.66,143.34,W
+2025,1,The Gritty Gang,Billy Crowder,Going First Pick to First Pick,Kip Hoppe,119.28,156.94,L
+2025,2,The Gritty Gang,Billy Crowder,Ladd McKonkwo,Chas Hoppe,152.86,206.42,L
+2025,3,The Gritty Gang,Billy Crowder,Naber-hood Brock Party,Jesse Wright / Crystal Wright,189.0,109.0,W
+2025,4,The Gritty Gang,Billy Crowder,Hall And G.O.A.T.S.,Tyler Edenfield,174.16,149.26,W
+2025,5,The Gritty Gang,Billy Crowder,The Mannschaft,Ryan Levick,167.7,144.54,W
+2025,6,The Gritty Gang,Billy Crowder,PK 12 The Puka and Kyren Show,Coleman Berra,186.8,157.08,W
+2025,7,The Gritty Gang,Billy Crowder,Burrowito Bowl,zach edenfield,130.78,99.16,W
+2025,8,The Gritty Gang,Billy Crowder,The Check-Up Champ,Evan Layton,114.56,162.24,L
+2025,9,The Gritty Gang,Billy Crowder,Going First Pick to First Pick,Kip Hoppe,152.3,200.54,L
+2025,10,The Gritty Gang,Billy Crowder,Ladd McKonkwo,Chas Hoppe,140.58,177.2,L
+2025,11,The Gritty Gang,Billy Crowder,Naber-hood Brock Party,Jesse Wright / Crystal Wright,176.18,108.22,W
+2025,12,The Gritty Gang,Billy Crowder,Hall And G.O.A.T.S.,Tyler Edenfield,163.88,136.88,W
+2025,13,The Gritty Gang,Billy Crowder,Strawberry Zaiquiri,Matthew Fouch,162.56,142.18,W
+2025,14,The Gritty Gang,Billy Crowder,The Mannschaft,Ryan Levick,149.2,137.68,W
+2025,15,The Gritty Gang,Billy Crowder,The Gritty Gang,Billy Crowder,126.46,126.46,U
+2025,16,The Gritty Gang,Billy Crowder,Going First Pick to First Pick,Kip Hoppe,152.28,185.58,L
+2025,17,The Gritty Gang,Billy Crowder,Ladd McKonkwo,Chas Hoppe,175.6,132.48,W
+2025,1,PK 12 The Puka and Kyren Show,Coleman Berra,Ladd McKonkwo,Chas Hoppe,170.9,139.7,W
+2025,2,PK 12 The Puka and Kyren Show,Coleman Berra,Burrowito Bowl,zach edenfield,107.28,146.94,L
+2025,3,PK 12 The Puka and Kyren Show,Coleman Berra,The Check-Up Champ,Evan Layton,150.28,158.0,L
+2025,4,PK 12 The Puka and Kyren Show,Coleman Berra,Strawberry Zaiquiri,Matthew Fouch,184.6,159.04,W
+2025,5,PK 12 The Puka and Kyren Show,Coleman Berra,Going First Pick to First Pick,Kip Hoppe,180.9,148.44,W
+2025,6,PK 12 The Puka and Kyren Show,Coleman Berra,The Gritty Gang,Billy Crowder,157.08,186.8,L
+2025,7,PK 12 The Puka and Kyren Show,Coleman Berra,Naber-hood Brock Party,Jesse Wright / Crystal Wright,121.12,131.46,L
+2025,8,PK 12 The Puka and Kyren Show,Coleman Berra,Hall And G.O.A.T.S.,Tyler Edenfield,97.04,170.14,L
+2025,9,PK 12 The Puka and Kyren Show,Coleman Berra,Ladd McKonkwo,Chas Hoppe,134.4,184.76,L
+2025,10,PK 12 The Puka and Kyren Show,Coleman Berra,Burrowito Bowl,zach edenfield,202.86,100.14,W
+2025,11,PK 12 The Puka and Kyren Show,Coleman Berra,The Check-Up Champ,Evan Layton,162.02,128.84,W
+2025,12,PK 12 The Puka and Kyren Show,Coleman Berra,Strawberry Zaiquiri,Matthew Fouch,167.86,166.46,W
+2025,13,PK 12 The Puka and Kyren Show,Coleman Berra,The Mannschaft,Ryan Levick,133.06,126.38,W
+2025,14,PK 12 The Puka and Kyren Show,Coleman Berra,Going First Pick to First Pick,Kip Hoppe,135.54,136.3,L
+2025,15,PK 12 The Puka and Kyren Show,Coleman Berra,The Mannschaft,Ryan Levick,212.86,128.54,W
+2025,16,PK 12 The Puka and Kyren Show,Coleman Berra,Ladd McKonkwo,Chas Hoppe,168.14,106.98,W
+2025,17,PK 12 The Puka and Kyren Show,Coleman Berra,Going First Pick to First Pick,Kip Hoppe,191.64,147.3,W
+2025,1,Strawberry Zaiquiri,Matthew Fouch,Naber-hood Brock Party,Jesse Wright / Crystal Wright,125.76,157.64,L
+2025,2,Strawberry Zaiquiri,Matthew Fouch,Hall And G.O.A.T.S.,Tyler Edenfield,142.22,138.22,W
+2025,3,Strawberry Zaiquiri,Matthew Fouch,The Mannschaft,Ryan Levick,153.78,177.94,L
+2025,4,Strawberry Zaiquiri,Matthew Fouch,PK 12 The Puka and Kyren Show,Coleman Berra,159.04,184.6,L
+2025,5,Strawberry Zaiquiri,Matthew Fouch,Burrowito Bowl,zach edenfield,157.4,161.0,L
+2025,6,Strawberry Zaiquiri,Matthew Fouch,The Check-Up Champ,Evan Layton,126.14,170.96,L
+2025,7,Strawberry Zaiquiri,Matthew Fouch,Ladd McKonkwo,Chas Hoppe,187.1,191.3,L
+2025,8,Strawberry Zaiquiri,Matthew Fouch,Going First Pick to First Pick,Kip Hoppe,142.44,177.4,L
+2025,9,Strawberry Zaiquiri,Matthew Fouch,Naber-hood Brock Party,Jesse Wright / Crystal Wright,120.48,168.54,L
+2025,10,Strawberry Zaiquiri,Matthew Fouch,Hall And G.O.A.T.S.,Tyler Edenfield,165.22,153.66,W
+2025,11,Strawberry Zaiquiri,Matthew Fouch,The Mannschaft,Ryan Levick,165.32,146.7,W
+2025,12,Strawberry Zaiquiri,Matthew Fouch,PK 12 The Puka and Kyren Show,Coleman Berra,166.46,167.86,L
+2025,13,Strawberry Zaiquiri,Matthew Fouch,The Gritty Gang,Billy Crowder,142.18,162.56,L
+2025,14,Strawberry Zaiquiri,Matthew Fouch,Burrowito Bowl,zach edenfield,128.38,87.58,W
+2025,15,Strawberry Zaiquiri,Matthew Fouch,Naber-hood Brock Party,Jesse Wright / Crystal Wright,162.94,171.32,L
+2025,16,Strawberry Zaiquiri,Matthew Fouch,Burrowito Bowl,zach edenfield,133.2,130.76,W
+2025,17,Strawberry Zaiquiri,Matthew Fouch,Burrowito Bowl,zach edenfield,149.26,92.0,W
+2025,1,Burrowito Bowl,zach edenfield,The Mannschaft,Ryan Levick,115.24,148.56,L
+2025,2,Burrowito Bowl,zach edenfield,PK 12 The Puka and Kyren Show,Coleman Berra,146.94,107.28,W
+2025,3,Burrowito Bowl,zach edenfield,Ladd McKonkwo,Chas Hoppe,114.48,144.86,L
+2025,4,Burrowito Bowl,zach edenfield,The Check-Up Champ,Evan Layton,158.66,183.68,L
+2025,5,Burrowito Bowl,zach edenfield,Strawberry Zaiquiri,Matthew Fouch,161.0,157.4,W
+2025,6,Burrowito Bowl,zach edenfield,Going First Pick to First Pick,Kip Hoppe,102.14,160.0,L
+2025,7,Burrowito Bowl,zach edenfield,The Gritty Gang,Billy Crowder,99.16,130.78,L
+2025,8,Burrowito Bowl,zach edenfield,Naber-hood Brock Party,Jesse Wright / Crystal Wright,121.56,144.74,L
+2025,9,Burrowito Bowl,zach edenfield,The Mannschaft,Ryan Levick,130.26,167.22,L
+2025,10,Burrowito Bowl,zach edenfield,PK 12 The Puka and Kyren Show,Coleman Berra,100.14,202.86,L
+2025,11,Burrowito Bowl,zach edenfield,Ladd McKonkwo,Chas Hoppe,156.96,111.36,W
+2025,12,Burrowito Bowl,zach edenfield,The Check-Up Champ,Evan Layton,109.14,141.3,L
+2025,13,Burrowito Bowl,zach edenfield,Hall And G.O.A.T.S.,Tyler Edenfield,131.92,159.66,L
+2025,14,Burrowito Bowl,zach edenfield,Strawberry Zaiquiri,Matthew Fouch,87.58,128.38,L
+2025,15,Burrowito Bowl,zach edenfield,Hall And G.O.A.T.S.,Tyler Edenfield,112.0,160.9,L
+2025,16,Burrowito Bowl,zach edenfield,Strawberry Zaiquiri,Matthew Fouch,130.76,133.2,L
+2025,17,Burrowito Bowl,zach edenfield,Strawberry Zaiquiri,Matthew Fouch,92.0,149.26,L
+2026,1,Going First Pick to First Pick,Kip Hoppe,"Like a Good Naber, Maliks There",zach edenfield,203.54,184.5,W
+2026,2,Going First Pick to First Pick,Kip Hoppe,Keep Calm and Omarion,Evan Layton,194.66,152.52,W
+2026,3,Going First Pick to First Pick,Kip Hoppe,The Mannschaft,Ryan Levick,126.16,146.2,L
+2026,4,Going First Pick to First Pick,Kip Hoppe,PK 12 The Puka and Kyren Show,Coleman Berra,181.96,206.74,L
+2026,5,Going First Pick to First Pick,Kip Hoppe,Love Dak,Tyler Edenfield,122.06,165.2,L
+2026,6,Going First Pick to First Pick,Kip Hoppe,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,0.0,0.0,U
+2026,7,Going First Pick to First Pick,Kip Hoppe,Saquon-Ra St. Pickens,Billy Crowder,0.0,0.0,U
+2026,8,Going First Pick to First Pick,Kip Hoppe,Strawberry Zaiquiri,Matthew Fouch,0.0,0.0,U
+2026,9,Going First Pick to First Pick,Kip Hoppe,The Mannschaft,Ryan Levick,0.0,0.0,U
+2026,10,Going First Pick to First Pick,Kip Hoppe,Love Dak,Tyler Edenfield,0.0,0.0,U
+2026,11,Going First Pick to First Pick,Kip Hoppe,Saquon-Ra St. Pickens,Billy Crowder,0.0,0.0,U
+2026,12,Going First Pick to First Pick,Kip Hoppe,Ladd McKonkwo,Chas Hoppe,0.0,0.0,U
+2026,13,Going First Pick to First Pick,Kip Hoppe,PK 12 The Puka and Kyren Show,Coleman Berra,0.0,0.0,U
+2026,14,Going First Pick to First Pick,Kip Hoppe,"Like a Good Naber, Maliks There",zach edenfield,0.0,0.0,U
+2026,1,Ladd McKonkwo,Chas Hoppe,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,176.76,200.58,L
+2026,2,Ladd McKonkwo,Chas Hoppe,Strawberry Zaiquiri,Matthew Fouch,144.58,110.9,W
+2026,3,Ladd McKonkwo,Chas Hoppe,Keep Calm and Omarion,Evan Layton,178.24,134.0,W
+2026,4,Ladd McKonkwo,Chas Hoppe,Love Dak,Tyler Edenfield,170.04,142.6,W
+2026,5,Ladd McKonkwo,Chas Hoppe,PK 12 The Puka and Kyren Show,Coleman Berra,148.9,168.16,L
+2026,6,Ladd McKonkwo,Chas Hoppe,Saquon-Ra St. Pickens,Billy Crowder,0.0,0.0,U
+2026,7,Ladd McKonkwo,Chas Hoppe,"Like a Good Naber, Maliks There",zach edenfield,0.0,0.0,U
+2026,8,Ladd McKonkwo,Chas Hoppe,The Mannschaft,Ryan Levick,0.0,0.0,U
+2026,9,Ladd McKonkwo,Chas Hoppe,Strawberry Zaiquiri,Matthew Fouch,0.0,0.0,U
+2026,10,Ladd McKonkwo,Chas Hoppe,Saquon-Ra St. Pickens,Billy Crowder,0.0,0.0,U
+2026,11,Ladd McKonkwo,Chas Hoppe,PK 12 The Puka and Kyren Show,Coleman Berra,0.0,0.0,U
+2026,12,Ladd McKonkwo,Chas Hoppe,Going First Pick to First Pick,Kip Hoppe,0.0,0.0,U
+2026,13,Ladd McKonkwo,Chas Hoppe,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,0.0,0.0,U
+2026,14,Ladd McKonkwo,Chas Hoppe,The Mannschaft,Ryan Levick,0.0,0.0,U
+2026,1,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,Ladd McKonkwo,Chas Hoppe,200.58,176.76,W
+2026,2,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,Saquon-Ra St. Pickens,Billy Crowder,141.88,120.68,W
+2026,3,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,"Like a Good Naber, Maliks There",zach edenfield,208.48,116.34,W
+2026,4,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,Strawberry Zaiquiri,Matthew Fouch,159.32,124.66,W
+2026,5,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,The Mannschaft,Ryan Levick,239.58,161.8,W
+2026,6,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,Going First Pick to First Pick,Kip Hoppe,0.0,0.0,U
+2026,7,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,PK 12 The Puka and Kyren Show,Coleman Berra,0.0,0.0,U
+2026,8,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,Love Dak,Tyler Edenfield,0.0,0.0,U
+2026,9,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,PK 12 The Puka and Kyren Show,Coleman Berra,0.0,0.0,U
+2026,10,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,The Mannschaft,Ryan Levick,0.0,0.0,U
+2026,11,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,"Like a Good Naber, Maliks There",zach edenfield,0.0,0.0,U
+2026,12,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,Keep Calm and Omarion,Evan Layton,0.0,0.0,U
+2026,13,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,Ladd McKonkwo,Chas Hoppe,0.0,0.0,U
+2026,14,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,Love Dak,Tyler Edenfield,0.0,0.0,U
+2026,1,The Mannschaft,Ryan Levick,Keep Calm and Omarion,Evan Layton,153.46,152.38,W
+2026,2,The Mannschaft,Ryan Levick,"Like a Good Naber, Maliks There",zach edenfield,116.32,176.4,L
+2026,3,The Mannschaft,Ryan Levick,Going First Pick to First Pick,Kip Hoppe,146.2,126.16,W
+2026,4,The Mannschaft,Ryan Levick,Saquon-Ra St. Pickens,Billy Crowder,126.26,138.54,L
+2026,5,The Mannschaft,Ryan Levick,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,161.8,239.58,L
+2026,6,The Mannschaft,Ryan Levick,Strawberry Zaiquiri,Matthew Fouch,0.0,0.0,U
+2026,7,The Mannschaft,Ryan Levick,Love Dak,Tyler Edenfield,0.0,0.0,U
+2026,8,The Mannschaft,Ryan Levick,Ladd McKonkwo,Chas Hoppe,0.0,0.0,U
+2026,9,The Mannschaft,Ryan Levick,Going First Pick to First Pick,Kip Hoppe,0.0,0.0,U
+2026,10,The Mannschaft,Ryan Levick,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,0.0,0.0,U
+2026,11,The Mannschaft,Ryan Levick,Strawberry Zaiquiri,Matthew Fouch,0.0,0.0,U
+2026,12,The Mannschaft,Ryan Levick,PK 12 The Puka and Kyren Show,Coleman Berra,0.0,0.0,U
+2026,13,The Mannschaft,Ryan Levick,Keep Calm and Omarion,Evan Layton,0.0,0.0,U
+2026,14,The Mannschaft,Ryan Levick,Ladd McKonkwo,Chas Hoppe,0.0,0.0,U
+2026,1,Love Dak,Tyler Edenfield,Strawberry Zaiquiri,Matthew Fouch,78.42,136.2,L
+2026,2,Love Dak,Tyler Edenfield,PK 12 The Puka and Kyren Show,Coleman Berra,146.34,144.84,W
+2026,3,Love Dak,Tyler Edenfield,Saquon-Ra St. Pickens,Billy Crowder,167.78,127.42,W
+2026,4,Love Dak,Tyler Edenfield,Ladd McKonkwo,Chas Hoppe,142.6,170.04,L
+2026,5,Love Dak,Tyler Edenfield,Going First Pick to First Pick,Kip Hoppe,165.2,122.06,W
+2026,6,Love Dak,Tyler Edenfield,Keep Calm and Omarion,Evan Layton,0.0,0.0,U
+2026,7,Love Dak,Tyler Edenfield,The Mannschaft,Ryan Levick,0.0,0.0,U
+2026,8,Love Dak,Tyler Edenfield,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,0.0,0.0,U
+2026,9,Love Dak,Tyler Edenfield,Saquon-Ra St. Pickens,Billy Crowder,0.0,0.0,U
+2026,10,Love Dak,Tyler Edenfield,Going First Pick to First Pick,Kip Hoppe,0.0,0.0,U
+2026,11,Love Dak,Tyler Edenfield,Keep Calm and Omarion,Evan Layton,0.0,0.0,U
+2026,12,Love Dak,Tyler Edenfield,"Like a Good Naber, Maliks There",zach edenfield,0.0,0.0,U
+2026,13,Love Dak,Tyler Edenfield,Strawberry Zaiquiri,Matthew Fouch,0.0,0.0,U
+2026,14,Love Dak,Tyler Edenfield,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,0.0,0.0,U
+2026,1,Keep Calm and Omarion,Evan Layton,The Mannschaft,Ryan Levick,152.38,153.46,L
+2026,2,Keep Calm and Omarion,Evan Layton,Going First Pick to First Pick,Kip Hoppe,152.52,194.66,L
+2026,3,Keep Calm and Omarion,Evan Layton,Ladd McKonkwo,Chas Hoppe,134.0,178.24,L
+2026,4,Keep Calm and Omarion,Evan Layton,"Like a Good Naber, Maliks There",zach edenfield,164.84,156.96,W
+2026,5,Keep Calm and Omarion,Evan Layton,Saquon-Ra St. Pickens,Billy Crowder,166.14,117.02,W
+2026,6,Keep Calm and Omarion,Evan Layton,Love Dak,Tyler Edenfield,0.0,0.0,U
+2026,7,Keep Calm and Omarion,Evan Layton,Strawberry Zaiquiri,Matthew Fouch,0.0,0.0,U
+2026,8,Keep Calm and Omarion,Evan Layton,PK 12 The Puka and Kyren Show,Coleman Berra,0.0,0.0,U
+2026,9,Keep Calm and Omarion,Evan Layton,"Like a Good Naber, Maliks There",zach edenfield,0.0,0.0,U
+2026,10,Keep Calm and Omarion,Evan Layton,PK 12 The Puka and Kyren Show,Coleman Berra,0.0,0.0,U
+2026,11,Keep Calm and Omarion,Evan Layton,Love Dak,Tyler Edenfield,0.0,0.0,U
+2026,12,Keep Calm and Omarion,Evan Layton,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,0.0,0.0,U
+2026,13,Keep Calm and Omarion,Evan Layton,The Mannschaft,Ryan Levick,0.0,0.0,U
+2026,14,Keep Calm and Omarion,Evan Layton,Saquon-Ra St. Pickens,Billy Crowder,0.0,0.0,U
+2026,1,Saquon-Ra St. Pickens,Billy Crowder,PK 12 The Puka and Kyren Show,Coleman Berra,158.66,150.92,W
+2026,2,Saquon-Ra St. Pickens,Billy Crowder,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,120.68,141.88,L
+2026,3,Saquon-Ra St. Pickens,Billy Crowder,Love Dak,Tyler Edenfield,127.42,167.78,L
+2026,4,Saquon-Ra St. Pickens,Billy Crowder,The Mannschaft,Ryan Levick,138.54,126.26,W
+2026,5,Saquon-Ra St. Pickens,Billy Crowder,Keep Calm and Omarion,Evan Layton,117.02,166.14,L
+2026,6,Saquon-Ra St. Pickens,Billy Crowder,Ladd McKonkwo,Chas Hoppe,0.0,0.0,U
+2026,7,Saquon-Ra St. Pickens,Billy Crowder,Going First Pick to First Pick,Kip Hoppe,0.0,0.0,U
+2026,8,Saquon-Ra St. Pickens,Billy Crowder,"Like a Good Naber, Maliks There",zach edenfield,0.0,0.0,U
+2026,9,Saquon-Ra St. Pickens,Billy Crowder,Love Dak,Tyler Edenfield,0.0,0.0,U
+2026,10,Saquon-Ra St. Pickens,Billy Crowder,Ladd McKonkwo,Chas Hoppe,0.0,0.0,U
+2026,11,Saquon-Ra St. Pickens,Billy Crowder,Going First Pick to First Pick,Kip Hoppe,0.0,0.0,U
+2026,12,Saquon-Ra St. Pickens,Billy Crowder,Strawberry Zaiquiri,Matthew Fouch,0.0,0.0,U
+2026,13,Saquon-Ra St. Pickens,Billy Crowder,"Like a Good Naber, Maliks There",zach edenfield,0.0,0.0,U
+2026,14,Saquon-Ra St. Pickens,Billy Crowder,Keep Calm and Omarion,Evan Layton,0.0,0.0,U
+2026,1,PK 12 The Puka and Kyren Show,Coleman Berra,Saquon-Ra St. Pickens,Billy Crowder,150.92,158.66,L
+2026,2,PK 12 The Puka and Kyren Show,Coleman Berra,Love Dak,Tyler Edenfield,144.84,146.34,L
+2026,3,PK 12 The Puka and Kyren Show,Coleman Berra,Strawberry Zaiquiri,Matthew Fouch,138.3,180.48,L
+2026,4,PK 12 The Puka and Kyren Show,Coleman Berra,Going First Pick to First Pick,Kip Hoppe,206.74,181.96,W
+2026,5,PK 12 The Puka and Kyren Show,Coleman Berra,Ladd McKonkwo,Chas Hoppe,168.16,148.9,W
+2026,6,PK 12 The Puka and Kyren Show,Coleman Berra,"Like a Good Naber, Maliks There",zach edenfield,0.0,0.0,U
+2026,7,PK 12 The Puka and Kyren Show,Coleman Berra,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,0.0,0.0,U
+2026,8,PK 12 The Puka and Kyren Show,Coleman Berra,Keep Calm and Omarion,Evan Layton,0.0,0.0,U
+2026,9,PK 12 The Puka and Kyren Show,Coleman Berra,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,0.0,0.0,U
+2026,10,PK 12 The Puka and Kyren Show,Coleman Berra,Keep Calm and Omarion,Evan Layton,0.0,0.0,U
+2026,11,PK 12 The Puka and Kyren Show,Coleman Berra,Ladd McKonkwo,Chas Hoppe,0.0,0.0,U
+2026,12,PK 12 The Puka and Kyren Show,Coleman Berra,The Mannschaft,Ryan Levick,0.0,0.0,U
+2026,13,PK 12 The Puka and Kyren Show,Coleman Berra,Going First Pick to First Pick,Kip Hoppe,0.0,0.0,U
+2026,14,PK 12 The Puka and Kyren Show,Coleman Berra,Strawberry Zaiquiri,Matthew Fouch,0.0,0.0,U
+2026,1,Strawberry Zaiquiri,Matthew Fouch,Love Dak,Tyler Edenfield,136.2,78.42,W
+2026,2,Strawberry Zaiquiri,Matthew Fouch,Ladd McKonkwo,Chas Hoppe,110.9,144.58,L
+2026,3,Strawberry Zaiquiri,Matthew Fouch,PK 12 The Puka and Kyren Show,Coleman Berra,180.48,138.3,W
+2026,4,Strawberry Zaiquiri,Matthew Fouch,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,124.66,159.32,L
+2026,5,Strawberry Zaiquiri,Matthew Fouch,"Like a Good Naber, Maliks There",zach edenfield,129.14,202.88,L
+2026,6,Strawberry Zaiquiri,Matthew Fouch,The Mannschaft,Ryan Levick,0.0,0.0,U
+2026,7,Strawberry Zaiquiri,Matthew Fouch,Keep Calm and Omarion,Evan Layton,0.0,0.0,U
+2026,8,Strawberry Zaiquiri,Matthew Fouch,Going First Pick to First Pick,Kip Hoppe,0.0,0.0,U
+2026,9,Strawberry Zaiquiri,Matthew Fouch,Ladd McKonkwo,Chas Hoppe,0.0,0.0,U
+2026,10,Strawberry Zaiquiri,Matthew Fouch,"Like a Good Naber, Maliks There",zach edenfield,0.0,0.0,U
+2026,11,Strawberry Zaiquiri,Matthew Fouch,The Mannschaft,Ryan Levick,0.0,0.0,U
+2026,12,Strawberry Zaiquiri,Matthew Fouch,Saquon-Ra St. Pickens,Billy Crowder,0.0,0.0,U
+2026,13,Strawberry Zaiquiri,Matthew Fouch,Love Dak,Tyler Edenfield,0.0,0.0,U
+2026,14,Strawberry Zaiquiri,Matthew Fouch,PK 12 The Puka and Kyren Show,Coleman Berra,0.0,0.0,U
+2026,1,"Like a Good Naber, Maliks There",zach edenfield,Going First Pick to First Pick,Kip Hoppe,184.5,203.54,L
+2026,2,"Like a Good Naber, Maliks There",zach edenfield,The Mannschaft,Ryan Levick,176.4,116.32,W
+2026,3,"Like a Good Naber, Maliks There",zach edenfield,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,116.34,208.48,L
+2026,4,"Like a Good Naber, Maliks There",zach edenfield,Keep Calm and Omarion,Evan Layton,156.96,164.84,L
+2026,5,"Like a Good Naber, Maliks There",zach edenfield,Strawberry Zaiquiri,Matthew Fouch,202.88,129.14,W
+2026,6,"Like a Good Naber, Maliks There",zach edenfield,PK 12 The Puka and Kyren Show,Coleman Berra,0.0,0.0,U
+2026,7,"Like a Good Naber, Maliks There",zach edenfield,Ladd McKonkwo,Chas Hoppe,0.0,0.0,U
+2026,8,"Like a Good Naber, Maliks There",zach edenfield,Saquon-Ra St. Pickens,Billy Crowder,0.0,0.0,U
+2026,9,"Like a Good Naber, Maliks There",zach edenfield,Keep Calm and Omarion,Evan Layton,0.0,0.0,U
+2026,10,"Like a Good Naber, Maliks There",zach edenfield,Strawberry Zaiquiri,Matthew Fouch,0.0,0.0,U
+2026,11,"Like a Good Naber, Maliks There",zach edenfield,Whatchu Brockin' Bout Willis?,Jesse Wright / Crystal Wright,0.0,0.0,U
+2026,12,"Like a Good Naber, Maliks There",zach edenfield,Love Dak,Tyler Edenfield,0.0,0.0,U
+2026,13,"Like a Good Naber, Maliks There",zach edenfield,Saquon-Ra St. Pickens,Billy Crowder,0.0,0.0,U
+2026,14,"Like a Good Naber, Maliks There",zach edenfield,Going First Pick to First Pick,Kip Hoppe,0.0,0.0,U
