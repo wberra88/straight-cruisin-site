@@ -10,25 +10,33 @@
 <style>
 :root {
   --font-anthropic-sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-anthropic-serif: "Source Serif 4", Georgia, serif;
-  --color-bg: #faf9f6; --color-panel: #ffffff; --color-fg: #1f1e1d; --color-fg-muted: #6b6a66;
-  --color-border-line: #e6e3dc; --color-ok: #2f7d4f; --color-bad: #b4423a;
-  --cds-border: #dcd8cf; --cds-surface-popover: #ffffff; --cds-text-secondary: #6b6a66;
-  --cds-shadow-popover: 0 4px 16px rgba(0,0,0,.12);
-  --cds-chart-muted: #c9c4b8; --cds-chart-reference: #8a867d;
+  --font-anthropic-serif: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --color-bg: #f3f5f8; --color-panel: #ffffff; --color-fg: #111827; --color-fg-muted: #5b6676;
+  --color-border-line: #e4e8ee; --color-ok: #047857; --color-bad: #b42318;
+  --accent: #0f766e; --accent-strong: #0b5e57; --accent-soft: rgba(15, 118, 110, .14); --accent-tint: rgba(15, 118, 110, .07);
+  --gold: #b7791f; --gold-soft: rgba(214, 158, 46, .22); --bad-soft: rgba(180, 35, 24, .14);
+  --hero-a: #0f766e; --hero-b: #134e4a; --hero-fg: #ffffff;
+  --card-shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 2px 8px rgba(16, 24, 40, .05);
+  --cds-border: #dfe4ea; --cds-surface-popover: #ffffff; --cds-text-secondary: #5b6676;
+  --cds-shadow-popover: 0 8px 24px rgba(16, 24, 40, .14);
+  --cds-chart-muted: #c3cad4; --cds-chart-reference: #8a94a3; --cds-chart-grid: #edf0f4;
   --cds-font-size-caption: 13px; --cds-font-size-body: 15px; --cds-font-size-heading: 17px; --cds-font-size-title: 30px;
   --cds-font-weight-medium: 600;
   --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 16px; --cds-gap-lg: 24px;
   --cds-pad-xs: 4px; --cds-pad-sm: 8px; --cds-pad-md: 12px; --cds-pad-lg: 20px;
-  --cds-radius: 10px; --cds-dur-slow: 300ms;
+  --cds-radius: 14px; --cds-dur-slow: 300ms;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-bg: #1c1b19; --color-panel: #262522; --color-fg: #f2f0eb; --color-fg-muted: #a5a29a;
-    --color-border-line: #3a3834; --color-ok: #6cc28f; --color-bad: #ec8a80;
-    --cds-border: #45423d; --cds-surface-popover: #2e2d2a; --cds-text-secondary: #a5a29a;
-    --cds-shadow-popover: 0 4px 16px rgba(0,0,0,.5);
-    --cds-chart-muted: #55524c; --cds-chart-reference: #8f8b82;
+    --color-bg: #0b0f14; --color-panel: #141a22; --color-fg: #e8edf3; --color-fg-muted: #93a0b0;
+    --color-border-line: #232c38; --color-ok: #4ade80; --color-bad: #f87171;
+    --accent: #2dd4bf; --accent-strong: #5eead4; --accent-soft: rgba(45, 212, 191, .18); --accent-tint: rgba(45, 212, 191, .08);
+    --gold: #f2c14e; --gold-soft: rgba(242, 193, 78, .2); --bad-soft: rgba(248, 113, 113, .16);
+    --hero-a: #115e59; --hero-b: #0f2f2d; --hero-fg: #f0fdfa;
+    --card-shadow: 0 1px 2px rgba(0, 0, 0, .3);
+    --cds-border: #2a3442; --cds-surface-popover: #1b222c; --cds-text-secondary: #93a0b0;
+    --cds-shadow-popover: 0 8px 24px rgba(0, 0, 0, .5);
+    --cds-chart-muted: #3b4655; --cds-chart-reference: #6b7686; --cds-chart-grid: #1d2530;
   }
 }
 * { box-sizing: border-box; }
@@ -71,34 +79,49 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
 <div id="dash-root">
 <style>
 .sc { font-family: var(--font-anthropic-sans); color: var(--color-fg); display: grid; gap: var(--cds-gap-lg); }
-.sc-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
-.sc-head { position: relative; }
+.sc-head { position: relative; background: linear-gradient(135deg, var(--hero-a), var(--hero-b)); color: var(--hero-fg); border-radius: 20px; padding: 28px 28px 24px; overflow: hidden; }
+.sc-head::after { content: ""; position: absolute; right: -60px; top: -60px; width: 260px; height: 260px; border-radius: 50%; background: rgba(255,255,255,.06); pointer-events: none; }
+.sc-head h1 { font-weight: 700; font-size: clamp(26px, 4vw, 36px); letter-spacing: -.02em; margin: 0; }
+.sc-head .sc-kicker { font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; opacity: .75; margin-bottom: 6px; }
+.sc-head .sc-take { color: var(--hero-fg); opacity: .88; max-width: 52rem; }
+.sc-head .sc-me { color: var(--hero-fg); opacity: .95; justify-content: flex-end; position: relative; z-index: 1; }
+.sc-head .sc-me select { background: rgba(255,255,255,.14); color: var(--hero-fg); border-color: rgba(255,255,255,.3); }
+.sc-head .sc-me select option, .sc-head .sc-me select optgroup { color: #111827; }
 .sc-me { display: flex; gap: var(--cds-gap-sm); align-items: center; flex-wrap: wrap; margin-bottom: var(--cds-gap-md); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
 .sc-take { margin: var(--cds-gap-xs) 0 0; color: var(--color-fg-muted); font-size: var(--cds-font-size-body); }
-.sc-tabs { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); border-bottom: 1px solid var(--color-border-line); }
-.sc-tab { font: inherit; font-size: var(--cds-font-size-body); background: none; border: 0; border-bottom: 2px solid transparent; color: var(--color-fg-muted); padding: var(--cds-pad-sm) var(--cds-pad-md); cursor: pointer; }
-.sc-tab[aria-selected="true"] { color: var(--color-fg); border-bottom-color: var(--color-fg); }
+.sc-tabs { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 6px; background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 999px; box-shadow: var(--card-shadow); position: sticky; top: 8px; z-index: 5; }
+.sc-tabs::-webkit-scrollbar { display: none; }
+.sc-tab { font: inherit; font-size: 14px; font-weight: 500; white-space: nowrap; background: none; border: 0; border-radius: 999px; color: var(--color-fg-muted); padding: 8px 14px; cursor: pointer; transition: background .15s, color .15s; }
+.sc-tab:hover { color: var(--color-fg); background: var(--accent-tint); }
+.sc-tab[aria-selected="true"] { color: #fff; background: var(--accent); }
+@media (prefers-color-scheme: dark) { .sc-tab[aria-selected="true"] { color: #042f2e; } }
 .sc-page { display: grid; gap: var(--cds-gap-md); }
 .sc-page[hidden] { display: none; }
 .sc-grid { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
 .sc-tiles { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); }
-.sc-card { overflow: hidden; background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
-.sc-card h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.sc-card { overflow: hidden; background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; box-shadow: var(--card-shadow); }
+.sc-card h2 { font-size: var(--cds-font-size-heading); font-weight: 650; letter-spacing: -.01em; margin: 0; }
 .sc-note { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: var(--cds-gap-xs) 0 var(--cds-gap-md); }
 .sc-tile .sc-label { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
-.sc-tile .sc-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin-top: var(--cds-gap-xs); font-variant-numeric: tabular-nums; }
+.sc-tile { position: relative; }
+.sc-tile::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--accent); }
+.sc-tile .sc-big { font-weight: 700; font-size: clamp(22px, 3vw, 30px); letter-spacing: -.02em; margin-top: var(--cds-gap-xs); font-variant-numeric: tabular-nums; }
 .sc-tile .sc-sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-top: var(--cds-gap-xs); }
 .sc-scroll { overflow: auto; max-height: 34rem; max-width: 100%; }
 #records-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr)); }
 .sc td.real { background: color-mix(in srgb, var(--color-fg) 10%, transparent); font-weight: var(--cds-font-weight-medium); }
 .sc td.wrap { white-space: normal; min-width: 14rem; }
 .sc table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
-.sc th { text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); position: sticky; top: 0; background: var(--color-panel); white-space: nowrap; }
+.sc th { text-align: left; font-weight: 600; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--color-fg-muted); padding: var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); position: sticky; top: 0; background: var(--color-panel); white-space: nowrap; z-index: 1; }
 .sc th.num, .sc td.num { text-align: right; }
-.sc th button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
-.sc td { padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
-.sc tr.me td { background: color-mix(in srgb, var(--color-fg) 6%, transparent); }
-.sc td.gold { color: var(--color-ok); font-weight: var(--cds-font-weight-medium); }
+.sc th button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-transform: inherit; letter-spacing: inherit; }
+.sc td { padding: 9px var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.sc tbody tr:hover td { background-color: var(--accent-tint); }
+.sc tbody tr:last-child td { border-bottom: 0; }
+.sc tr.me td { background-color: var(--accent-soft); font-weight: 600; }
+.sc tr.me td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+.sc td.heat { text-align: center; font-weight: 600; border-radius: 6px; border: 2px solid var(--color-panel); }
+.sc td.gold { color: var(--color-ok); font-weight: 600; }
 .sc td.last { color: var(--color-bad); }
 .sc select { font: inherit; font-size: var(--cds-font-size-body); color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-sm); }
 .sc-controls { display: flex; gap: var(--cds-gap-sm); align-items: center; flex-wrap: wrap; margin-bottom: var(--cds-gap-md); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
@@ -116,6 +139,24 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
 .sc-br-team.me { background: color-mix(in srgb, var(--color-fg) 8%, transparent); font-weight: var(--cds-font-weight-medium); }
 .sc-br-seed { color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
 .sc-br-pct { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.sc-trophies { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.sc-trophy { border: 1px solid var(--color-border-line); border-radius: 12px; padding: 12px; background: linear-gradient(180deg, var(--gold-soft), transparent 70%); }
+.sc-trophy.me { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.sc-trophy .yr { font-size: 12px; font-weight: 600; color: var(--gold); letter-spacing: .06em; }
+.sc-trophy .who { font-weight: 650; margin-top: 4px; }
+.sc-trophy .tm { font-size: 12px; color: var(--color-fg-muted); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sc-trophy .meta { font-size: 12px; color: var(--color-fg-muted); margin-top: 8px; font-variant-numeric: tabular-nums; }
+.sc-matchups { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 12px; }
+.sc-mu { border: 1px solid var(--color-border-line); border-radius: 12px; padding: 12px 14px; background: var(--color-bg); }
+.sc-mu-row { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 8px; padding: 4px 0; }
+.sc-mu-row.me .sc-mu-name { color: var(--accent); }
+.sc-mu-name { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sc-mu-sub { font-size: 12px; line-height: 1.45; color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+.sc-mu-score { font-size: 24px; font-weight: 700; letter-spacing: -.02em; font-variant-numeric: tabular-nums; text-align: right; }
+.sc-mu-row.lead .sc-mu-score { color: var(--accent); }
+.sc-mu-bar { display: flex; height: 6px; border-radius: 999px; overflow: hidden; margin: 8px 0 4px; background: var(--cds-chart-muted); }
+.sc-mu-bar span { background: var(--accent); }
+.sc-mu-odds { display: flex; justify-content: space-between; font-size: 12px; color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
 .sc-pending { color: var(--color-fg-muted); font-size: var(--cds-font-size-body); line-height: 1.5; }
 [data-dash-source-state=empty] { color: transparent; }
 [data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
@@ -124,7 +165,8 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
 <div class="sc">
   <header class="sc-head">
     <div class="sc-me"><label for="me-sel">Viewing as</label><select id="me-sel" data-source="seasons"></select></div>
-    <h1>__LEAGUE__ league history</h1>
+    <div class="sc-kicker">Fantasy football · since __FIRST__</div>
+    <h1>__LEAGUE__</h1>
     <p class="sc-take dash-skeleton" id="takeaway" data-source="summary">—</p>
   </header>
 
@@ -151,8 +193,8 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
     <div class="sc-grid">
       <div class="sc-card" id="champions-card">
         <h2>Champions</h2>
-        <p class="sc-note">Seed is the regular-season finish going into the playoffs.</p>
-        <div class="sc-scroll"><table id="champions" data-source="champions" data-row-key="year"></table></div>
+        <p class="sc-note">Every title, newest first, with the champion's regular-season record and seed.</p>
+        <div class="sc-trophies" id="champions" data-source="champions"></div>
       </div>
       <div class="sc-card" id="winpct-card">
         <h2>All-time win percentage</h2>
@@ -169,7 +211,7 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
 
     <div class="sc-card" id="finishes-card">
       <h2>Final finish by season</h2>
-      <p class="sc-note">Final place after playoffs. Green is a title, red is last place.</p>
+      <p class="sc-note">Final place after playoffs. &#x1F3C6; is a title; green shades are 2nd and 3rd, red shades are the bottom three.</p>
       <div class="sc-scroll"><table id="finishes" data-source="finishgrid" data-row-key="owner"></table></div>
     </div>
   </section>
@@ -392,7 +434,7 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
     <div class="sc-card" id="live-card" hidden>
       <h2 id="live-title">Live this week</h2>
       <p class="sc-note" id="live-note"></p>
-      <div class="sc-scroll"><table id="live-table" data-source="playoff_odds" data-row-key="owner"></table></div>
+      <div class="sc-matchups" id="live-table" data-source="playoff_odds"></div>
     </div>
     <div class="sc-card" id="playoff-card">
       <h2>Playoff picture</h2>
@@ -408,6 +450,11 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
       <h2>__SEASON__ standings</h2>
       <p class="sc-note">As of the ESPN export on __EXPORTED__ (__STATUS__). Records include median results. Each &#x1F947; is a week with the league's top score.</p>
       <div class="sc-scroll"><table id="current" data-source="current" data-row-key="owner"></table></div>
+    </div>
+    <div class="sc-card" id="race-card">
+      <h2>Points race</h2>
+      <p class="sc-note">Each team's running points total compared with the league average, week by week. Above the line means scoring more than average. Hover to see any team.</p>
+      <div class="sc-chart" id="race" data-source="points_race"></div>
     </div>
     <div class="sc-card" id="season-tops-card">
       <h2>&#x1F947; Weekly top scores this season</h2>
@@ -641,6 +688,8 @@ window.scTable = (table, cols, rows, opts = {}) => {
     });
   }
   const tbody = document.createElement('tbody');
+  const maxes = {};
+  cols.forEach((c) => { if (c.bar === true) maxes[c.key] = d3.max(list, (r) => (typeof r[c.key] === 'number' ? r[c.key] : null)) || 1; });
   list.forEach((r) => {
     const tr = document.createElement('tr');
     if (opts.key) tr.dataset.key = opts.key(r);
@@ -651,6 +700,11 @@ window.scTable = (table, cols, rows, opts = {}) => {
       td.textContent = v == null ? '' : (c.fmt ? c.fmt(v, r) : v);
       if (c.num) td.classList.add('num');
       if (c.cls) { const k = c.cls(v, r); if (k) td.classList.add(k); }
+      if (c.bar && typeof v === 'number') {
+        const pct = Math.max(0, Math.min(100, (100 * v) / (c.bar === true ? maxes[c.key] : c.bar)));
+        td.style.backgroundImage = `linear-gradient(90deg, var(--accent-soft) ${pct}%, transparent ${pct}%)`;
+      }
+      if (c.heat && v != null) { const bg = c.heat(v, r); if (bg) { td.style.background = bg; td.classList.add('heat'); } }
       tr.appendChild(td);
     });
     tbody.appendChild(tr);
@@ -669,13 +723,22 @@ window.scState = (el, d) => {
 const tabs = document.querySelectorAll('.sc-tab');
 const show = (id) => {
   tabs.forEach((t) => t.setAttribute('aria-selected', String(t.dataset.tab === id)));
+  const on = Array.from(tabs).find((t) => t.dataset.tab === id), bar = on && on.parentElement;
+  if (on && bar) bar.scrollLeft = on.offsetLeft - (bar.clientWidth - on.offsetWidth) / 2;
   document.querySelectorAll('.sc-page').forEach((p) => { p.hidden = p.id !== id; });
   dash.setLink(id);
   window.scDrawChart && window.scDrawChart();
 };
 tabs.forEach((t) => t.addEventListener('click', () => show(t.dataset.tab)));
 const start = document.getElementById(location.hash.slice(1));
-if (start && start.classList.contains('sc-page')) show(start.id);
+if (start && start.classList.contains('sc-page')) {
+  show(start.id);
+  // The tab name in the address matches the section's id, so browsers jump down to it; start at the top instead.
+  try { history.scrollRestoration = 'manual'; } catch (e) {}
+  const top = () => window.scrollTo(0, 0);
+  requestAnimationFrame(top);
+  window.addEventListener('load', () => setTimeout(top, 0), { once: true });
+}
 
 }</script>
 
@@ -699,13 +762,16 @@ const drawAll = () => {
   });
 
   const c = dash.data('champions');
-  if (window.scState(champsT, c)) window.scTable(champsT, [
-    { key: 'year', label: 'Year' },
-    { key: 'owner', label: 'Champion' },
-    { key: 'team', label: 'Team' },
-    { key: 'record', label: 'Reg. record', num: true },
-    { key: 'seed', label: 'Seed', num: true },
-  ], c.data);
+  if (window.scState(champsT, c)) champsT.replaceChildren(...c.data.map((r) => {
+    const el = document.createElement('div');
+    el.className = 'sc-trophy' + (window.scWho() === r.owner ? ' me' : '');
+    const add = (cls, text) => { const d = document.createElement('div'); d.className = cls; d.textContent = text; el.appendChild(d); };
+    add('yr', '\u{1F3C6} ' + r.year);
+    add('who', r.owner);
+    add('tm', r.team);
+    add('meta', r.record + ' \u00b7 ' + (r.seed === 1 ? '1st' : r.seed === 2 ? '2nd' : r.seed === 3 ? '3rd' : r.seed + 'th') + ' seed');
+    return el;
+  }));
 
   const a = dash.data('alltime');
   if (window.scState(allT, a)) {
@@ -719,8 +785,8 @@ const drawAll = () => {
       { key: 'avg_finish', label: 'Avg finish', num: true, fmt: F.avg },
       { key: 'wins', label: 'W', num: true },
       { key: 'losses', label: 'L', num: true },
-      { key: 'win_pct', label: 'Win %', num: true, fmt: F.pct },
-      { key: 'points_for', label: 'Points for', num: true, fmt: F.pts },
+      { key: 'win_pct', label: 'Win %', num: true, fmt: F.pct, bar: true },
+      { key: 'points_for', label: 'Points for', num: true, fmt: F.pts, bar: true },
       { key: 'ppg', label: 'PPG', num: true, fmt: F.pts },
     ], a.data, { sortable: true, redraw: drawAll });
   }
@@ -729,7 +795,9 @@ const drawAll = () => {
   if (window.scState(finT, g)) {
     const years = Array.from(new Set(g.data.flatMap((r) => Object.keys(r)).filter((k) => /^\d{4}$/.test(k)))).sort();
     window.scTable(finT, [{ key: 'owner', label: 'Manager' }]
-      .concat(years.map((y) => ({ key: y, label: y, num: true, cls: (v) => (v === 1 ? 'gold' : v === 10 ? 'last' : '') })))
+      .concat(years.map((y) => ({ key: y, label: y, num: true, fmt: (v) => (v === 1 ? '\u{1F3C6}' : v),
+        heat: (v) => (v === 1 ? 'var(--gold-soft)' : v <= 3 ? `color-mix(in srgb, var(--accent) ${v === 2 ? 30 : 18}%, transparent)`
+          : v >= 8 ? `color-mix(in srgb, var(--color-bad) ${v === 10 ? 30 : v === 9 ? 20 : 12}%, transparent)` : 'transparent') })))
       .concat([{ key: 'avg', label: 'Avg', num: true, fmt: F.avg }]), g.data);
   }
 };
@@ -768,7 +836,7 @@ const draw = () => {
     .attr('fill', 'var(--color-fg)').style('font-size', 'var(--cds-font-size-caption)').text((r) => r.owner);
   g.append('rect').attr('x', x(0.3)).attr('height', barH).attr('rx', 4)
     .attr('width', (r) => Math.max(0, x(r.win_pct) - x(0.3)))
-    .attr('fill', (r) => (window.scWho() && r.owner === window.scWho() ? dash.colors[0] : 'var(--cds-chart-muted)'));
+    .attr('fill', (r) => (window.scWho() && r.owner === window.scWho() ? 'var(--accent)' : 'var(--cds-chart-muted)'));
   g.append('text').attr('x', (r) => x(r.win_pct) + 6).attr('y', barH / 2).attr('dy', '0.35em')
     .attr('fill', 'var(--color-fg-muted)').style('font-size', 'var(--cds-font-size-caption)').text((r) => F.pct(r.win_pct));
   svg.append('line').attr('x1', x(0.5)).attr('x2', x(0.5)).attr('y1', 0).attr('y2', h - bottom)
@@ -906,7 +974,7 @@ const drawC = () => {
     { key: 'team', label: 'Team', fmt: (v, r) => v + (r.top_scores ? ' ' + '\u{1F947}'.repeat(r.top_scores) : '') },
     { key: 'record', label: 'Record', num: true },
     { key: 'top_scores', label: 'Top scores', num: true, cls: (v) => (v > 0 ? 'gold' : '') },
-    { key: 'pf', label: 'Points for', num: true, fmt: F.pts },
+    { key: 'pf', label: 'Points for', num: true, fmt: F.pts, bar: true },
     { key: 'pa', label: 'Points against', num: true, fmt: F.pts },
     { key: 'diff', label: 'Diff', num: true, fmt: (v) => (v > 0 ? '+' : '') + F.pts(v), cls: (v) => (v > 0 ? 'gold' : v < 0 ? 'last' : '') },
   ], d.data);
@@ -928,7 +996,7 @@ const drawC = () => {
     const years = Array.from(new Set(t.data.flatMap((r) => Object.keys(r)).filter((k) => /^\d{4}$/.test(k)))).sort();
     window.scTable(tt, [{ key: 'owner', label: 'Manager' }]
       .concat(years.map((y) => ({ key: y, label: y, num: true })))
-      .concat([{ key: 'total', label: 'Total', num: true, fmt: (v) => '\u{1F947} ' + v, cls: () => 'gold' }]), t.data);
+      .concat([{ key: 'total', label: 'Total', num: true, fmt: (v) => '\u{1F947} ' + v, bar: true }]), t.data);
   }
 };
 dash.onData(drawC);
@@ -1987,19 +2055,19 @@ const drawPO = () => {
     return d3.format('d')(v) + '+' + (r.live && r.now > 0 ? ' (' + d3.format('d')(Math.ceil(v - r.now)) + ' more)' : '');
   };
   const cols = [
-    { key: 'today_seed', label: r0.live ? 'Seed right now' : 'Seed today', num: true },
+    { key: 'today_seed', label: 'Seed', num: true },
     { key: 'owner', label: 'Manager' },
     { key: 'record', label: 'Record', num: true },
-    { key: 'pf', label: r0.live ? 'Points incl. live' : 'Points', num: true, fmt: F.pts },
+    { key: 'pf', label: 'Points', num: true, fmt: F.pts },
     { key: 'path', label: 'In via', cls: (v) => (v === 'Out' ? 'last' : v === 'Points' ? '' : 'gold') },
-    { key: 'p_playoffs', label: 'Playoffs', num: true, fmt: pct, cls: (v) => (v >= 0.9995 ? 'gold' : v <= 0.0005 ? 'last' : '') },
-    { key: 'p_bye', label: 'Bye', num: true, fmt: pct },
-    { key: 'p_points', label: 'Via points spot', num: true, fmt: pct },
-    { key: 'gap', label: 'Behind points leader', num: true, fmt: (v) => (v > 0 ? F.pts(v) : v === 0 ? 'Leads' : '') },
+    { key: 'p_playoffs', label: 'Playoffs', num: true, fmt: pct, bar: 1, cls: (v) => (v >= 0.9995 ? 'gold' : v <= 0.0005 ? 'last' : '') },
+    { key: 'p_bye', label: 'Bye', num: true, fmt: pct, bar: 1 },
+    { key: 'p_points', label: 'Via pts spot', num: true, fmt: pct, bar: 1 },
+    { key: 'gap', label: 'Pts behind', num: true, fmt: (v) => (v > 0 ? F.pts(v) : v === 0 ? 'Leads' : '') },
   ];
   if (last) cols.push(
-    { key: 'need50', label: 'Score for 50%', num: true, fmt: needFmt },
-    { key: 'need90', label: 'Score for 90%', num: true, fmt: needFmt },
+    { key: 'need50', label: 'Need for 50%', num: true, fmt: needFmt },
+    { key: 'need90', label: 'Need for 90%', num: true, fmt: needFmt },
   );
   window.scTable(pt, cols, rows);
 
@@ -2048,18 +2116,47 @@ const drawLive = () => {
   const stamp = new Date(r0.as_of.replace(' ', 'T'));
   document.getElementById('live-note').textContent = 'Scores as of ' +
     (isNaN(stamp) ? r0.as_of : stamp.toLocaleString([], { weekday: 'short', hour: 'numeric', minute: '2-digit' })) +
-    '. Projected is the score now plus ESPN projections for starters still to play. Win and playoff chances use the same 10,000 simulations as the playoff picture. This page refreshes itself every few minutes while games are on.';
-  const cols = [
-    { key: 'owner', label: 'Manager' },
-    { key: 'now', label: 'Now', num: true, fmt: F.pts2 },
-    { key: 'proj', label: 'Projected', num: true, fmt: F.pts },
-    { key: 'left', label: 'Left to play', num: true },
-    { key: 'opp', label: 'Opponent' },
-    { key: 'p_win', label: 'Win', num: true, fmt: pct, cls: (v) => (v >= 0.5 ? 'gold' : '') },
-  ];
-  if (rows.some((r) => r.p_med != null)) cols.push({ key: 'p_med', label: 'Beat median', num: true, fmt: pct });
-  cols.push({ key: 'p_playoffs', label: 'Playoffs', num: true, fmt: pct, cls: (v) => (v >= 0.9995 ? 'gold' : v <= 0.0005 ? 'last' : '') });
-  window.scTable(lt, cols, rows.slice().sort((a, b) => b.proj - a.proj));
+    '. Big number is the score now; "proj" adds ESPN projections for starters still to play. The bar is each side\u2019s chance to win the matchup. This page refreshes itself every few minutes while games are on.';
+  const by = new Map(rows.map((r) => [r.owner, r]));
+  const seen = new Set();
+  const pairs = [];
+  rows.slice().sort((a, b) => (b.proj + (by.get(b.opp) || {}).proj || 0) - (a.proj + (by.get(a.opp) || {}).proj || 0)).forEach((r) => {
+    if (seen.has(r.owner)) return;
+    const o = by.get(r.opp);
+    seen.add(r.owner); if (o) seen.add(o.owner);
+    pairs.push(o && o.proj > r.proj ? [o, r] : [r, o]);
+  });
+  const me = window.scWho();
+  const hasMed = rows.some((r) => r.p_med != null);
+  lt.replaceChildren(...pairs.map(([a, b]) => {
+    const card = document.createElement('div'); card.className = 'sc-mu';
+    const line = (r, lead) => {
+      const row = document.createElement('div');
+      row.className = 'sc-mu-row' + (lead ? ' lead' : '') + (r && r.owner === me ? ' me' : '');
+      const left = document.createElement('div');
+      const n = document.createElement('div'); n.className = 'sc-mu-name'; n.textContent = r ? r.owner : 'TBD';
+      const sub = document.createElement('div'); sub.className = 'sc-mu-sub';
+      sub.textContent = r ? `proj ${F.pts(r.proj)} \u00b7 ${r.left} to play` : '';
+      const sub2 = document.createElement('div'); sub2.className = 'sc-mu-sub';
+      sub2.textContent = r ? (hasMed ? `beat median ${pct(r.p_med)} \u00b7 ` : '') + `playoffs ${pct(r.p_playoffs)}` : '';
+      left.append(n, sub, sub2);
+      const sc = document.createElement('div'); sc.className = 'sc-mu-score'; sc.textContent = r ? F.pts2(r.now) : '';
+      row.append(left, sc);
+      return row;
+    };
+    card.append(line(a, a && b && a.now >= b.now), line(b, a && b && b.now > a.now));
+    if (a && b) {
+      const bar = document.createElement('div'); bar.className = 'sc-mu-bar';
+      const fill = document.createElement('span'); fill.style.width = (100 * a.p_win).toFixed(1) + '%';
+      bar.appendChild(fill);
+      const odds = document.createElement('div'); odds.className = 'sc-mu-odds';
+      const l = document.createElement('span'); l.textContent = `${a.owner.split(' ')[0]} ${pct(a.p_win)}`;
+      const rr = document.createElement('span'); rr.textContent = `${pct(b.p_win)} ${b.owner.split(' ')[0]}`;
+      odds.append(l, rr);
+      card.append(bar, odds);
+    }
+    return card;
+  }));
   // Keep a live page fresh: reload every 5 minutes while the data is less than 6 hours old.
   if (!window.scLiveTimer && !isNaN(stamp) && Date.now() - stamp.getTime() < 6 * 3600 * 1000) {
     window.scLiveTimer = setTimeout(() => location.reload(), 5 * 60 * 1000);
@@ -2068,6 +2165,93 @@ const drawLive = () => {
 dash.onData(drawLive);
 }</script>
 
+<script>{
+dash.calc('points_race', {
+  inputs: ['matchups'],
+  title: 'Points race',
+  description: 'Running points total per team minus the league-average running total, latest season, regular season.',
+  fn: (matchups) => {
+    const yr = d3.max(matchups, (m) => m.year);
+    const ms = matchups.filter((m) => m.year === yr && m.phase === 'Regular season');
+    const weeks = Array.from(new Set(ms.map((m) => m.week))).sort((a, b) => a - b);
+    const run = new Map();
+    const out = [];
+    weeks.forEach((w) => {
+      const wk = ms.filter((m) => m.week === w);
+      wk.forEach((m) => run.set(m.owner, (run.get(m.owner) || 0) + m.score));
+      const avg = d3.mean(Array.from(run.values()));
+      wk.forEach((m) => out.push({ week: w, owner: m.owner, total: run.get(m.owner), score: m.score, vs_avg: run.get(m.owner) - avg }));
+    });
+    return out;
+  },
+});
+const F = window.scFmt;
+const box = document.getElementById('race');
+const drawRace = () => {
+  const d = dash.data('points_race');
+  if (d.status !== 'ok' || !d.data.length) { box.replaceChildren(); return; }
+  const w = box.clientWidth; if (!w) return;
+  const h = 340, m = { t: 12, r: 96, b: 28, l: 44 };
+  const rows = d.data;
+  const series = Array.from(d3.group(rows, (r) => r.owner), ([owner, pts]) => ({ owner, pts: pts.sort((a, b) => a.week - b.week) }));
+  const last = (s) => s.pts[s.pts.length - 1];
+  const leader = d3.greatest(series, (s) => last(s).vs_avg).owner;
+  const focus = window.scWho() && series.some((s) => s.owner === window.scWho()) ? window.scWho() : leader;
+  const x = d3.scaleLinear(d3.extent(rows, (r) => r.week), [m.l, w - m.r]);
+  const ext = d3.extent(rows, (r) => r.vs_avg);
+  const y = d3.scaleLinear([Math.min(ext[0], -10), Math.max(ext[1], 10)], [h - m.b, m.t]).nice();
+  const svg = d3.create('svg').attr('width', '100%').attr('viewBox', `0 0 ${w} ${h}`).style('display', 'block');
+  svg.append('g').selectAll('line').data(y.ticks(5)).join('line')
+    .attr('x1', m.l).attr('x2', w - m.r).attr('y1', (v) => y(v)).attr('y2', (v) => y(v))
+    .attr('stroke', (v) => (v === 0 ? 'var(--cds-chart-reference)' : 'var(--cds-chart-grid)'))
+    .attr('stroke-dasharray', (v) => (v === 0 ? '4 4' : null));
+  const yAx = svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(0).tickFormat((v) => (v > 0 ? '+' : '') + d3.format(',')(v)));
+  const xAx = svg.append('g').attr('transform', `translate(0,${h - m.b + 6})`).call(d3.axisBottom(x).tickValues((() => { const [a, b] = x.domain(); const step = Math.max(1, Math.ceil((b - a + 1) / Math.max(2, Math.floor((w - m.l - m.r) / 48)))); return d3.range(a, b + 1, step); })()).tickSize(0).tickFormat((v) => 'Wk ' + v));
+  [yAx, xAx].forEach((a) => { a.attr('font-size', null).attr('font-family', null); a.select('.domain').remove(); a.selectAll('text').attr('fill', 'var(--color-fg-muted)').style('font-size', '11px'); });
+  const line = d3.line().x((p) => x(p.week)).y((p) => y(p.vs_avg));
+  const order = series.slice().sort((a, b) => (a.owner === focus) - (b.owner === focus));
+  const paths = svg.append('g').selectAll('path').data(order).join('path')
+    .attr('d', (s) => line(s.pts)).attr('fill', 'none').attr('stroke-linejoin', 'round').attr('stroke-linecap', 'round')
+    .attr('stroke', (s) => (s.owner === focus ? 'var(--accent)' : 'var(--cds-chart-muted)'))
+    .attr('stroke-width', (s) => (s.owner === focus ? 3 : 1.5));
+  // End labels, nudged apart so they don't overlap.
+  const labels = series.map((s) => ({ s, y: y(last(s).vs_avg) })).sort((a, b) => a.y - b.y);
+  for (let i = 1; i < labels.length; i += 1) if (labels[i].y - labels[i - 1].y < 13) labels[i].y = labels[i - 1].y + 13;
+  const over = labels.length ? labels[labels.length - 1].y - (h - m.b) : 0;
+  if (over > 0) labels.forEach((l) => { l.y -= over; });
+  svg.append('g').selectAll('text').data(labels).join('text')
+    .attr('x', w - m.r + 6).attr('y', (l) => l.y).attr('dy', '0.35em').style('font-size', '11px')
+    .attr('font-weight', (l) => (l.s.owner === focus ? 700 : 400))
+    .attr('fill', (l) => (l.s.owner === focus ? 'var(--color-fg)' : 'var(--color-fg-muted)'))
+    .text((l) => l.s.owner.split(' ')[0] + ' ' + (last(l.s).vs_avg > 0 ? '+' : '') + d3.format(',.0f')(last(l.s).vs_avg));
+  const dot = svg.append('circle').attr('r', 5).attr('fill', 'var(--accent)').attr('stroke', 'var(--color-panel)').attr('stroke-width', 2).style('display', 'none');
+  box.replaceChildren(svg.node());
+  const tip = document.createElement('div'); tip.className = 'sc-tip'; tip.hidden = true; box.appendChild(tip);
+  svg.on('mousemove', (event) => {
+    const [px, py] = d3.pointer(event);
+    const wk = Math.round(x.invert(px));
+    const at = rows.filter((r) => r.week === wk);
+    if (!at.length) return;
+    const p = d3.least(at, (r) => Math.abs(y(r.vs_avg) - py));
+    paths.attr('stroke', (s) => (s.owner === p.owner ? 'var(--accent)' : s.owner === focus ? 'color-mix(in srgb, var(--accent) 45%, transparent)' : 'var(--cds-chart-muted)'))
+      .attr('stroke-width', (s) => (s.owner === p.owner ? 3 : s.owner === focus ? 2 : 1.5));
+    dot.style('display', null).attr('cx', x(p.week)).attr('cy', y(p.vs_avg));
+    tip.replaceChildren();
+    const k = document.createElement('div'); k.className = 'k'; k.textContent = 'Week ' + p.week;
+    const v = document.createElement('div'); v.textContent = `${p.owner}: ${F.pts(p.total)} total (${p.vs_avg > 0 ? '+' : ''}${F.pts(p.vs_avg)} vs avg)`;
+    const v2 = document.createElement('div'); v2.textContent = `Scored ${F.pts2(p.score)} that week`;
+    tip.append(k, v, v2); tip.hidden = false;
+    const r = box.getBoundingClientRect(), sx = r.width / w;
+    tip.style.left = Math.min(Math.max(0, x(p.week) * sx + 12), box.clientWidth - tip.offsetWidth) + 'px';
+    tip.style.top = Math.max(0, y(p.vs_avg) * sx - 50) + 'px';
+  }).on('mouseleave', () => {
+    tip.hidden = true; dot.style('display', 'none');
+    paths.attr('stroke', (s) => (s.owner === focus ? 'var(--accent)' : 'var(--cds-chart-muted)')).attr('stroke-width', (s) => (s.owner === focus ? 3 : 1.5));
+  });
+  box.style.minHeight = '';
+};
+dash.onData(drawRace);
+}</script>
 <p class="sc-foot">Data exported from ESPN on __EXPORTED__. __STATUS__.</p>
 </div>
 </body>
