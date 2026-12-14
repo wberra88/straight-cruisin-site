@@ -665,6 +665,10 @@ def main():
     data = build_datasets(cfg)
     print("\nBuilding the web page...")
     path = write_page(cfg, data)
+    if os.environ.get("DEPLOY_TARGET", "").lower() == "pages":
+        print("\nPage built; the workflow publishes it to GitHub Pages next.")
+        print("\nAll done.")
+        finish(0)
     ok = deploy_netlify(cfg, path)
     if IN_CI and not ok:
         print("\nThe page was built but not uploaded to Netlify.")
